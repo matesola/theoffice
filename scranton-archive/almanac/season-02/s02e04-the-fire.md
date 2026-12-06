@@ -11,6 +11,7 @@
 | Režie | Ken Kwapis |
 | Scénář | B. J. Novak |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 7,6 |
 
 ## Verze
 
@@ -87,17 +88,17 @@ Nedoloženo.
 ## Set a kancelář
 
 - Studio stálo v slepé průmyslové ulici u železniční trati, odtahového parkoviště a pohřebního ústavu. *(production, A · ověření C)* [src:055 · pod 00:04:10]
-- Nad parkovištěm byl natažený tenký bílý difuzní textil od střechy k chodníku proti slunci a horku. *(production, B)* [src:074]
+- Nad parkovištěm byl natažený tenký bílý difuzní textil od střechy k chodníku proti slunci a horku. *(production, A · ověření C)* [src:074 · pod 00:40:51]
 - Pod Jimovým monitorem žlutá kachnička; na Michaelově stole zelená kouzelná osmička se znakem dolaru; Meredith má růžové činky a červenou knihu. *(production, A · ověření C)* [src:055 · pod 00:13:44]
 
 ## Rekvizity (zákulisí)
 
-- Hasičská auta byla pronajatá (podle Kenta Zbornaka asi 5000 USD); hasiče hráli skuteční hasiči. *(production, B)* [src:074]
+- Hasičská auta stála podle Kenta Zbornaka celkem asi 5 000 USD; zda hasiče hráli skuteční hasiči, přepis neříká. *(production, B · ověření P)* [src:074 · pod 00:36:09]
 - Kostýmní oddělení oslovilo hasiče ve Scrantonu a podle nich znovu vytvořilo uniformy. *(production, B · ověření P)* [src:055 · pod 00:31:22]
 
 ## Improvizace
 
-- Angela improvizovala pokyny k evakuaci (paže u těla, bezpečnostní partner), ověřeno proti natáčecímu scénáři. *(production, B)* [src:074]
+- Angela improvizovala pokyny k evakuaci (paže u těla, bezpečnostní partner), ověřeno proti natáčecímu scénáři. *(production, A · ověření C)* [src:074 · pod 00:26:26]
 - Část Rainnových výstupů ve scéně požáru byla improvizovaná. *(production, B · ověření P)* [src:055 · pod 00:16:18]
 
 ## Vystřižené scény
@@ -106,13 +107,13 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Superfan verze
 
-- Superfan verze přidává asi deset minut: Ryanovo hodnocení, Michaelova pravidla 2 až 5, Dwight v kuchyni s Ryanem, Tobyho volby na ostrov, Pam líbá Roye a další. *(production, B)* [src:074]
-- Kameraman Matt Stone viditelný v původní verzi (9:20) je v Superfan verzi (16:06) z obrazu odstraněn. *(production, B)* [src:074 · ver nbc 9:20 / superfan 16:06]
+- Superfan verze přidává podle hostitelek asi deset minut; jednotlivé přidané scény přepis nevyjmenovává. *(production, B · ověření P)* [src:074 · pod 00:00:56]
+- Kameraman Matt Stone viditelný v původní verzi (9:20) je v Superfan verzi (16:06) z obrazu odstraněn. *(production, A · ověření C)* [src:074 · pod 00:50:12]
 
 ## Hudba
 
-- Dwight v autě poslouchá Everybody Hurts od R.E.M. (licence asi 14 000 USD). *(canon, A)* [src:074] [src:055 · pod 00:39:08]
-- Dwightova píseň o Ryanovi je zpívaná na melodii We Didn't Start the Fire; protože se zpívá, stačila synchronizační práva (asi 5500 USD). *(canon, B)* [src:074]
+- Dwight v autě poslouchá Everybody Hurts od R.E.M. (licence asi 14 000 USD). *(canon, A · ověření C)* [src:074 · pod 01:02:46] [src:055 · pod 00:39:08]
+- Dwightova píseň o Ryanovi je zpívaná na melodii We Didn't Start the Fire; protože se zpívá, stačila synchronizační práva (asi 5500 USD). *(canon, A · ověření C)* [src:074 · pod 01:09:33]
 - Michaelův starý telefon vyzvání melodií Mambo No. 5. *(canon, A · ověření C)* [src:055 · pod 00:43:23]
 - Parodie na We Didn't Start the Fire. *(canon, B)* [src:077]
 

@@ -11,6 +11,7 @@
 | Režie | Ken Whittingham |
 | Scénář | Gene Stupnitsky & Lee Eisenberg |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 7,8 |
 
 ## Verze
 

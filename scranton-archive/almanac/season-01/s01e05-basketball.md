@@ -11,6 +11,7 @@
 | Režie | Greg Daniels |
 | Scénář | Greg Daniels |
 | Jistota metadat | B [src:106] [src:105] |
+| Diváci USA (mil.) | 5,03 |
 
 ## Verze
 
@@ -54,8 +55,8 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Rekvizity (zákulisí)
 
-- Dwightova maska byl Gregův nápad ze scénáře; rekvizitáři koupili několik masek a vybrali tu nejbližší. *(production, B)* [src:112 · pod 00:41:05]
-- Chladicí sáčky štáb nařízl nožem a Rainn si mačkání nacvičil. *(production, B)* [src:112 · pod 00:42:03] · `per:rainn-wilson`
+- Dwightova maska byl Gregův nápad ze scénáře; rekvizitáři koupili několik masek a vybrali tu nejbližší. *(production, A · ověření C)* [src:112 · pod 00:41:05]
+- Chladicí sáčky štáb nařízl nožem a Rainn si mačkání nacvičil. *(production, A · ověření C)* [src:112 · pod 00:42:27] · `per:rainn-wilson`
 
 ## Improvizace
 

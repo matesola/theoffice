@@ -19,7 +19,8 @@
     "source": "src:001"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 8.0
  },
  "versions": [
   {
@@ -404,13 +405,19 @@
    "kind": "music",
    "text": "Creed Bratton je autorem a interpretem úvodní znělky Office Ladies Rubber Tree; v podcastu pustil ukázku své písně The Ride.",
    "layer": "trivia",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:056",
      "locator": "pod 00:46:51"
     }
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:056",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e05.016",

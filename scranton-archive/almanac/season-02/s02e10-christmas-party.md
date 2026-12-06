@@ -11,6 +11,7 @@
 | Režie | Charles McDougall |
 | Scénář | Michael Schur |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 9,7 |
 
 ## Verze
 
@@ -77,7 +78,7 @@ Nedoloženo.
 
 ## Související epizody
 
-- S09E22 A.A.R.M. (Part 1): lístek z konvice (C)
+- S09E22 A.A.R.M.: lístek z konvice (C)
 - S03E10 A Benihana Christmas: další Vánoce (A Benihana Christmas) (C)
 
 ## Produkce
@@ -113,7 +114,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Hudba
 
-- Christmas in Hollis (Run DMC) zazní jen ve vystřižené scéně, kde ji Kevin zpívá; Office Ladies o té scéně mluví jako o Kevinově rapu. Ve vysílané verzi skladba není. *(canon, B)* [src:084] [src:061]
+- Ve vystřižené scéně Kevin rapuje část písně (Office Ladies); podle Wikipedie jde o Christmas in Hollis od Run DMC. Ve vysílané verzi skladba není. *(canon, B · ověření P)* [src:084] [src:061 · pod 01:11:09]
 
 ## Kulturní reference
 

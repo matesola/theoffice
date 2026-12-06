@@ -804,19 +804,25 @@
    "id": "ann:s02e01.031",
    "episode": "ep:s02e01",
    "kind": "continuity",
-   "text": "Angelino rameno je vidět v autě ve 20:02; Oscar se během pár vteřin přesouvá mezi boxy; Creed se ve 9:53 šťourá v zubech; Angelino protočení očí v 9:58 se stalo memem.",
+   "text": "Angelino rameno je vidět v autě ve 20:02; Oscar se mezi 11:03 a 17:38 opakovaně přesouvá mezi boxy; Creed se ve 9:53 šťourá v zubech (9:58 je Angelino protočení očí).",
    "layer": "canon",
    "confidence": "B",
    "evidence": [
     {
      "source": "src:052",
-     "locator": "ep 20:02, 9:53, 9:58"
+     "locator": "ep 20:02"
     }
    ],
    "timecode": {
     "version": "ver:unknown",
     "raw": "ep 20:02, 9:53, 9:58",
     "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "P",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
    }
   },
   {

@@ -1,0 +1,61 @@
+{
+ "episode": {
+  "id": "ep:s03e02",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 2,
+  "overall_number": 30,
+  "title": "The Convention",
+  "air_date": "2006-09-28",
+  "directors": [
+   "Ken Whittingham"
+  ],
+  "writers": [
+   "Lee Eisenberg",
+   "Gene Stupnitsky"
+  ],
+  "production_code": "3006",
+  "synopsis": "Michael a Dwight jedou na veletrh do Philadelphie, Michael žárlí na stamfordského manažera Joshe a jeho večírek zůstane prázdný. Jim ho utěšuje, Pam má od Kelly nepovedenou schůzku naslepo.",
+  "confidence": "B",
+  "viewers_us_m": 7.78,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e02",
+  "episode": "ep:s03e02",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Michael a Dwight jedou na veletrh do Philadelphie, Michael žárlí na stamfordského manažera Joshe a jeho večírek zůstane prázdný. Jim ho utěšuje, Pam má od Kelly nepovedenou schůzku naslepo.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:josh-porter",
+   "chr:kelly-kapoor",
+   "chr:michael-scott",
+   "chr:pam-beesly"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 7.78
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

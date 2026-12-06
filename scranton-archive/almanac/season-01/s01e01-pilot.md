@@ -11,6 +11,7 @@
 | Režie | Ken Kwapis |
 | Scénář | Greg Daniels (adaptace Ricky Gervais & Stephen Merchant) |
 | Jistota metadat | B [src:106] [src:105] |
+| Diváci USA (mil.) | 11,23 |
 
 ## Verze
 
@@ -54,7 +55,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Rekvizity (zákulisí)
 
-- Kreslený vtip na polici za Jimovou hlavou na konci pilotu: hostitelky neznají původ a tipují, že ho tam přilepil někdo od rekvizit. *(production, B)* [src:112 · pod 00:03:02]
+- Kreslený vtip na polici za Jimovou hlavou na konci pilotu: hostitelky neznají původ a tipují, že ho tam přilepil někdo od rekvizit. *(production, A · ověření C)* [src:112 · pod 00:04:42]
 
 ## Improvizace
 

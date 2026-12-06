@@ -19,7 +19,8 @@
     "source": "src:001"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 8.0
  },
  "versions": [
   {
@@ -406,18 +407,25 @@
    "id": "ann:s02e08.015",
    "episode": "ep:s02e08",
    "kind": "set",
-   "text": "Replika o tom, že dveře lze zamknout, s dodatkem Unless you're in the annex, potvrzuje zamykatelné dveře annexu.",
+   "text": "Přepis zmiňuje dveře a annex v souvislosti s replikou o výjimce pro annex; zda jde o zamykání, přepis neříká.",
    "layer": "production",
-   "confidence": "A",
+   "confidence": "B",
    "evidence": [
     {
-     "source": "src:059"
+     "source": "src:059",
+     "locator": "pod 00:30:26"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "loc:dm-scranton.annex"
-   ]
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e08.016",

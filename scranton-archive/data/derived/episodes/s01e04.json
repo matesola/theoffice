@@ -22,7 +22,8 @@
     "source": "src:105"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 5.26
  },
  "versions": [
   {
@@ -69,18 +70,24 @@
    "kind": "production",
    "text": "V krabici byl při většině záběrů propsový mistr Phil Shea; Rainn do ní vlezl až po nasvícení a kutálení.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:109",
-     "locator": "pod 00:37:52"
+     "locator": "pod 00:36:33"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "per:phil-shea",
     "per:rainn-wilson"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:109",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e04.002",
@@ -88,7 +95,7 @@
    "kind": "production",
    "text": "Na kaskadéra nebyl rozpočet, Phil si koupil vlastní chrániče loktů a kolen.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:109",
@@ -98,7 +105,13 @@
    "added": "2026-12-06",
    "subjects": [
     "per:phil-shea"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:109",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e04.003",
@@ -106,7 +119,7 @@
    "kind": "prop",
    "text": "Phil objednal asi 100 krabic na míru od výrobce ze San Diega se čtyřdenní lhůtou; grafika se dodělala dva dny před natáčením.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:109",
@@ -116,25 +129,37 @@
    "added": "2026-12-06",
    "subjects": [
     "per:phil-shea"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:109",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e04.004",
    "episode": "ep:s01e04",
    "kind": "set",
-   "text": "Krabice na regálech skladu měly zajistit, aby ta Dwightova nevypadala nepatřičně.",
+   "text": "Krabice na regálech skladu přidali rekvizitáři pro věrohodnost skladu.",
    "layer": "production",
    "confidence": "B",
    "evidence": [
     {
      "source": "src:109",
-     "locator": "pod 00:40:47"
+     "locator": "pod 00:40:29"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "loc:dm-warehouse"
-   ]
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:109",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e04.005",
@@ -142,17 +167,23 @@
    "kind": "trivia",
    "text": "Po posledním záběru nechal štáb Phila v krabici jako žert.",
    "layer": "trivia",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:109",
-     "locator": "pod 00:42:37"
+     "locator": "pod 00:42:24"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "per:phil-shea"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:109",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e04.006",
@@ -160,17 +191,23 @@
    "kind": "prop",
    "text": "Na Dwightově stole je šest baseballových bobbleheadů.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:109",
-     "locator": "pod 00:17:26"
+     "locator": "pod 00:17:01"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "chr:dwight-schrute"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:109",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e04.007",
@@ -178,14 +215,20 @@
    "kind": "deleted",
    "text": "Vystřižené scény S1 na DVD obsahují Dwightovo heslo Frodo a tuňákový sendvič.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:109",
-     "locator": "pod 00:09:06"
+     "locator": "pod 00:08:34"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:109",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e04.008",
@@ -193,7 +236,7 @@
    "kind": "continuity",
    "text": "Angelino oblečení se liší mezi kopírkou a stolem.",
    "layer": "canon",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:109",
@@ -203,7 +246,13 @@
    "added": "2026-12-06",
    "subjects": [
     "chr:angela-martin"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:109",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e04.009",
@@ -211,17 +260,23 @@
    "kind": "production",
    "text": "Steve Carell snědl při každém záběru celý kus rekvizitního zmrzlinového dortu.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:109",
-     "locator": "pod 00:46:40"
+     "locator": "pod 00:46:37"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "per:steve-carell"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:109",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   }
  ],
  "relations": []

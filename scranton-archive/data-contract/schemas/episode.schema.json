@@ -66,6 +66,24 @@
     "stub": {
       "type": "boolean"
     },
+    "synopsis": {
+      "type": "string",
+      "minLength": 40
+    },
+    "viewers_us_m": {
+      "type": "number",
+      "minimum": 0
+    },
+    "part": {
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "combined_with": {
+      "type": "string",
+      "pattern": "^ep:[a-z0-9][a-z0-9.\\-]*$"
+    },
     "confidence": {
       "enum": [
         "A",

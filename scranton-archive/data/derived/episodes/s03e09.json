@@ -1,0 +1,60 @@
+{
+ "episode": {
+  "id": "ep:s03e09",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 9,
+  "overall_number": 37,
+  "title": "The Convict",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:105"
+   },
+   {
+    "source": "src:121"
+   }
+  ],
+  "air_date": "2006-11-30",
+  "directors": [
+   "Jeffrey Blitz"
+  ],
+  "writers": [
+   "Ricky Gervais",
+   "Stephen Merchant"
+  ],
+  "production_code": "3010",
+  "synopsis": "Michael zjistí, že převedený Martin si odseděl trest za hospodářskou kriminalitu, a uspořádá přednášku o vězení. Martin raději odejde.",
+  "viewers_us_m": 9.07
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e09",
+  "episode": "ep:s03e09",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Michael zjistí, že převedený Martin si odseděl trest za hospodářskou kriminalitu, a uspořádá přednášku o vězení. Martin raději odejde.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:martin-nash",
+   "chr:michael-scott"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 9.07
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

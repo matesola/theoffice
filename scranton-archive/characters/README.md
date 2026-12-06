@@ -1,4 +1,4 @@
-# Postavy v0.3
+# Postavy v0.4
 
 Profily napříč devíti řadami. Kariéra, vztahy a události jsou samostatné entity (`emp:`, `rel:chr.*`, `evt:`).
 

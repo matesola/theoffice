@@ -11,6 +11,7 @@
 | Režie | Bryan Gordon |
 | Scénář | Mindy Kaling |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 10,3 |
 
 ## Verze
 

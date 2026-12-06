@@ -1,4 +1,4 @@
-# Data Contract v0.3
+# Data Contract v0.4
 
 Implementační kontrakt pro Claude Code (a kohokoli, kdo bude stavět encyklopedii, 3D scénu, kolekce, časové osy a vyhledávání nad Scranton Archive).
 
@@ -142,3 +142,16 @@ Epizodové stuby S3 až S9 mají nově `overall_number` (podle seznamu epizod Wi
 Validátor nově kontroluje časovou konzistenci i u zaměstnání, vztahů, stavů lokací a layoutů, pravidla ověření a lokalizační overlay.
 
 Pořadí authoringu: `author_v02.py` (obnoví v0.2 z archivu v0.1 a obsahu S2), `author_v03.py` (aplikuje v0.3), `v03_i18n.py` (overlay s aktuálními hashi).
+
+## 10. Změny kontraktu ve v0.4 (zpětně kompatibilní)
+
+| Typ | Nové pole | Účel |
+|---|---|---|
+| `episode` | `synopsis`, `viewers_us_m`, `part` (1/2), `combined_with` | Katalogový záznam. Dvoudílné epizody zůstávají dvě ID; `combined_with` musí být oboustranné. Pole `stub` se u katalogově úplných záznamů vypouští, redakční stav určuje manifest. |
+| `event` | `occurred_after`, `occurred_before`, `revealed_in`, `subjects` | `episode` = kde je událost ukázána nebo odhalena; `occurred_*` = kdy nastala mimo obraz. `subjects` pro organizace a lokace. |
+| `character` | `personality`, `career`, `relations_text`, `family[]`, `signature[]`, `hobbies[]`, `key_episodes[]`, `gags[]` | Hloubka postavy. Strukturované vazby (zaměstnání, vztahy, události) mají přednost před textem. |
+| `claim` | predikáty `founded`, `owned_by`, `headquarters` se subjektem `org:dunder-mifflin` | Vlastnictví firmy v čase. |
+
+Redakční stav (Stub, Basic, Developed, Gold Standard, Verified) se **nezapisuje do zdrojových dat**. Počítá ho `build.py` z objektivních kritérií do `data/derived/coverage-manifest.json`, aby nemohl zastarat.
+
+Pořadí authoringu: `author_v02.py`, `author_v03.py`, `author_v04.py`, `v03_i18n.py`.

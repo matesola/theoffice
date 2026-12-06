@@ -15,6 +15,8 @@ Výběr doložených žertů, většinou na Dwighta. Žebříčky médií se li�
 | 7 | S05E11 Moroccan Christmas (`ep:s05e11`) | Zabalený Dwightův stůl se vším na něm (CinemaBlend). |
 | 8 | S06E24 The Cover-Up (`ep:s06e24`) | Morseovka před Dwightem (Ranker). |
 | 9 | Jimovy žerty na Dwighta (`gag:jim-pranks-dwight`) | Running gag. |
+| 11 | S09E04 Work Bus (`ep:s09e04`) | Zfingovaný únik radiace; Dwight přestěhuje kancelář do autobusu. [src:127] |
+| 12 | S08E10 Christmas Wishes (`ep:s08e10`) | Jim a Dwight se navzájem obviňují (Christmas Wishes). [src:126] |
 
 ## Zdroje
 
@@ -25,3 +27,6 @@ Výběr doložených žertů, většinou na Dwighta. Žebříčky médií se li�
 - `src:102` Wikipedia: Jim Halpert
 - `src:117` CinemaBlend: 32 hilarious and disastrous pranks from The Office
 - `src:118` Ranker: Hilarious Jim pranks on The Office
+- `src:126` Wikipedia: The Office (American season 8)
+- `src:127` Wikipedia: The Office (American season 9)
+- `src:135` Wikipedia: Gay Witch Hunt

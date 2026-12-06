@@ -185,7 +185,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Kontinuita
 
-- Angelino rameno je vidět v autě ve 20:02; Oscar se během pár vteřin přesouvá mezi boxy; Creed se ve 9:53 šťourá v zubech; Angelino protočení očí v 9:58 se stalo memem. *(canon, B)* [src:052 · ep 20:02, 9:53, 9:58]
+- Angelino rameno je vidět v autě ve 20:02; Oscar se mezi 11:03 a 17:38 opakovaně přesouvá mezi boxy; Creed se ve 9:53 šťourá v zubech (9:58 je Angelino protočení očí). *(canon, B · ověření P)* [src:052 · ep 20:02]
 
 ## Trivia
 

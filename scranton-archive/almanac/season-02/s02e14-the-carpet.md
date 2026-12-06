@@ -11,6 +11,7 @@
 | Režie | Victor Nelli, Jr. |
 | Scénář | Paul Lieberstein |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 8,6 |
 
 ## Verze
 

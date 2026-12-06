@@ -96,6 +96,19 @@ for r in [x for f in TIMED for x in records.get(f, [])]:
     if a and b and a > b:
         errors.append(f"[cas] {r['id']} valid_from po valid_to")
 
+# v0.4: udalosti (nastalo mimo obraz <= odhaleni) a uplnost katalogu
+for r in records.get("events.jsonl", []):
+    a, b, e = order.get(r.get("occurred_after")), order.get(r.get("occurred_before")), order.get(r["episode"])
+    if a and b and a > b: errors.append(f"[cas] {r['id']} occurred_after po occurred_before")
+    if a and e and a > e: errors.append(f"[cas] {r['id']} occurred_after po epizode odhaleni")
+    if b and e and b > e: errors.append(f"[cas] {r['id']} occurred_before po epizode odhaleni")
+ov = sorted(r.get("overall_number") or 0 for r in records.get("episodes.jsonl", []))
+if ov != list(range(1, len(ov) + 1)):
+    errors.append("[katalog] celkove poradi epizod neni souvisla rada 1..N")
+for r in records.get("episodes.jsonl", []):
+    if r.get("combined_with") and records and next((x for x in records["episodes.jsonl"] if x["id"] == r["combined_with"]), {}).get("combined_with") != r["id"]:
+        errors.append(f"[katalog] {r['id']} combined_with neni oboustranne")
+
 # v0.3: overeni anotaci musi odpovidat jistote
 for r in records.get("annotations.jsonl", []):
     v = r.get("verification")
@@ -145,7 +158,8 @@ lines = ["# Validation Report", "", f"Výsledek: **{'PROŠLO' if ok else 'NEPRO�
          "4. Typografie: žádné dlouhé ani střední pomlčky.", "5. Teorie smí mít jen jistotu D.", "6. Jistota A (u kánonu, anotací a tvrzení) potřebuje zdroj T0 nebo T1 (varování).",
          "7. Jistota A/B bez evidence (varování).", "8. Časová konzistence `valid_from` ≤ `valid_to` podle vysílacího pořadí (obsazení, umístění, zaměstnání, vztahy, stavy lokací, layouty).",
          "9. Ověření anotací (v0.3): status C vyžaduje jistotu A (varování), P a X nesmí mít A, ověřovací zdroj musí být v evidence.",
-         "10. Lokalizační overlay (v0.3): schéma, existence `ref` a textového pole, jedinečnost, aktuálnost `source_hash` (varování), typografie.", "",
+         "10. Lokalizační overlay (v0.3): schéma, existence `ref` a textového pole, jedinečnost, aktuálnost `source_hash` (varování), typografie.", "11. Události (v0.4): `occurred_after` ≤ `occurred_before` ≤ epizoda odhalení. Katalog: celkové pořadí 1..N souvislé, `combined_with` oboustranné.",
+         "",
          "## Počty záznamů", "", "| Soubor | Záznamů |", "|---|---|"]
 lines += [f"| {k} | {v} |" for k, v in sorted(stats.items())]
 lines += ["", "## Rozložení jistoty", "", "| Jistota | Počet |", "|---|---|"] + [f"| {k} | {v} |" for k, v in sorted(conf_dist.items())]

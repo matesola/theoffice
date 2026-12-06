@@ -11,6 +11,7 @@
 | Režie | Paul Feig |
 | Scénář | Jennifer Celotta |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 8,3 |
 
 ## Verze
 

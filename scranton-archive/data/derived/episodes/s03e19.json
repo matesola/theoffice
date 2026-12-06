@@ -1,0 +1,62 @@
+{
+ "episode": {
+  "id": "ep:s03e19",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 19,
+  "overall_number": 47,
+  "title": "The Negotiation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:105"
+   },
+   {
+    "source": "src:121"
+   }
+  ],
+  "air_date": "2007-04-05",
+  "directors": [
+   "Jeffrey Blitz"
+  ],
+  "writers": [
+   "Michael Schur"
+  ],
+  "production_code": "3019",
+  "synopsis": "Roy v kanceláři napadne Jima, Dwight ho zpacifikuje pepřovým sprejem a Roy je vyhozen. Michael a Darryl jedou do New Yorku vyjednat zvýšení platů.",
+  "viewers_us_m": 6.74
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e19",
+  "episode": "ep:s03e19",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Roy v kanceláři napadne Jima, Dwight ho zpacifikuje pepřovým sprejem a Roy je vyhozen. Michael a Darryl jedou do New Yorku vyjednat zvýšení platů.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:darryl-philbin",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:michael-scott",
+   "chr:roy-anderson"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 6.74
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

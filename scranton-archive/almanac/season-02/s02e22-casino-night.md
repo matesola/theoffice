@@ -11,6 +11,7 @@
 | Režie | Ken Kwapis |
 | Scénář | Steve Carell |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 7,7 |
 
 ## Verze
 
@@ -85,21 +86,21 @@ Nedoloženo.
 ## Produkce
 
 - Sklad přestavěla firma pronajímající kasino; její zaměstnanci hráli krupiéry. *(production, A · ověření C)* [src:072 · pod 00:08:05]
-- Polibek v kanceláři: šero, prázdný set, jen kamera z kuchyňky, jeden nepřerušený záběr; tři takes, Daniels vybral poslední (komentář DVD). *(production, B)* [src:072 · pod 01:23:43]
-- Pamin telefonát s matkou: na druhé straně nikdo nebyl, Jenna text vymyslela. *(production, B)* [src:072 · pod 01:27:58]
-- Polibek se točil večer před scénou na parkovišti; noční exteriéry se šetřily na pátek. *(production, B)* [src:085 · pod 00:50:49] · `per:ken-kwapis`
-- Kwapis herce záměrně držel v nejistotě. *(production, B)* [src:085 · pod 00:53:04] · `per:ken-kwapis`
-- Randall Einhorn byl proti druhé kameře při polibku: kamera má být Pam. *(production, B)* [src:085 · pod 00:53:47] · `per:randall-einhorn`
-- Pamina reakce se v létě přetáčela. *(production, B)* [src:085 · pod 00:55:49]
-- Jan a Jim opření o auto byli naaranžováni. *(production, B)* [src:085 · pod 00:45:20]
-- Melora Hardin zvedla tašku na Kwapisův pokyn. *(production, B)* [src:085 · pod 00:46:47] · `per:melora-hardin`
-- Kwapis hercům nedával značky na podlaze. *(production, B)* [src:085 · pod 00:29:08]
+- Polibek v kanceláři: šero, prázdný set, jen kamera z kuchyňky, jeden nepřerušený záběr; tři takes, Daniels vybral poslední (komentář DVD). *(production, A · ověření C)* [src:072 · pod 01:23:43]
+- Pamin telefonát s matkou: na druhé straně nikdo nebyl, Jenna text vymyslela. *(production, A · ověření C)* [src:072 · pod 01:28:17]
+- Polibek se točil večer před scénou na parkovišti; noční exteriéry se šetřily na pátek. *(production, A · ověření C)* [src:085 · pod 00:50:49] · `per:ken-kwapis`
+- Kwapis herce záměrně držel v nejistotě. *(production, A · ověření C)* [src:085 · pod 00:53:04] · `per:ken-kwapis`
+- Randall Einhorn byl proti druhé kameře při polibku; záběr má diváka postavit do Paminy pozice. *(production, B · ověření P)* [src:085 · pod 00:55:44] · `per:randall-einhorn`
+- Pamina reakce se v létě přetáčela. *(production, A · ověření C)* [src:085 · pod 00:55:49]
+- Opření Jan a Jima o auto možná nebylo naaranžované; Kwapis připouští, že na něj herci přišli sami. *(production, B · ověření P)* [src:085 · pod 00:45:20]
+- Melora Hardin zvedla tašku na Kwapisův pokyn. *(production, A · ověření C)* [src:085 · pod 00:46:47] · `per:melora-hardin`
+- Kwapis hercům obvykle nedával značky na podlaze; kvůli světlu se ale použít mohly. *(production, B · ověření P)* [src:085 · pod 00:30:22]
 - Vysílací stopáž 28:20, první prodloužená epizoda seriálu; prodloužení předcházela fanouškovská petice. *(production, B)* [src:099]
 
 ## Set a kancelář
 
 - Účetní stáli v řadě za kopírkou, aby se dostali do záběru bullpenu. *(production, A · ověření C)* [src:072 · pod 00:17:08]
-- Na recepci přibyla nová květina v květináči. *(production, C)* [src:072 · ep ~3:01]
+- Na recepci přibyla nová žlutě kvetoucí květina v květináči. *(production, A · ověření C)* [src:072 · pod 00:03:01]
 
 ## Rekvizity (zákulisí)
 
@@ -108,8 +109,8 @@ Nedoloženo.
 ## Improvizace
 
 - Krasinski improvizoval Afghanistanis; Angelin pohled do kamery po facce byl improvizovaný. *(production, A · ověření C)* [src:072 · pod 00:20:42]
-- Steve si odchod ze záběru naaranžoval sám. *(production, B)* [src:085 · pod 00:49:07] · `per:steve-carell`
-- Creed měl žetony v rukávu a domluvený signál rukou. *(production, B)* [src:085 · pod 00:50:22] · `chr:creed-bratton`
+- Steve si odchod ze záběru naaranžoval sám. *(production, A · ověření C)* [src:085 · pod 00:49:07] · `per:steve-carell`
+- Creed měl žetony v rukávu a domluvený signál rukou. *(production, A · ověření C)* [src:085 · pod 00:49:38] · `chr:creed-bratton`
 
 ## Vystřižené scény
 
@@ -134,7 +135,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Obsazení a hosté
 
-- Podle komentáře DVD se v této epizodě Melora Hardin a David Denman stali stálými členy obsazení. *(production, B)* [src:072 · pod 01:30:48] · `cnf:ensemble-promotion`
+- Podle komentáře DVD se v této epizodě Melora Hardin a David Denman stali stálými členy obsazení. *(production, A · ověření C)* [src:072 · pod 01:30:58] · `cnf:ensemble-promotion`
 
 ## Vznik scénáře
 
@@ -142,12 +143,12 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Kontinuita
 
-- Angela dala Rainnovi asi třináct facek, zarudlá tvář je vidět. *(canon, B)* [src:072 · ep ~18:51]
-- Úvod Gay Witch Hunt (S3) scénu znovu vytvořil. *(canon, B)* [src:085 · pod 00:56:12] · `ep:s03e01`
+- Angela dala Rainnovi asi třináct facek, zarudlá tvář je vidět. *(canon, A · ověření C)* [src:072 · pod 00:18:51]
+- Úvod Gay Witch Hunt (S3) scénu znovu vytvořil. *(canon, A · ověření C)* [src:085 · pod 00:56:12] · `ep:s03e01`
 
 ## Trivia
 
-- Postřeh fanouška: večírek pořádá Scranton Business Park. *(trivia, B)* [src:085 · pod 00:03:10] · `loc:scranton-business-park`
+- Postřeh fanouška: večírek pořádá Scranton Business Park. *(trivia, A · ověření C)* [src:085 · pod 00:02:49] · `loc:scranton-business-park`
 
 ## Rozpory
 

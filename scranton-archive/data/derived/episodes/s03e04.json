@@ -1,0 +1,59 @@
+{
+ "episode": {
+  "id": "ep:s03e04",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 4,
+  "overall_number": 32,
+  "title": "Grief Counseling",
+  "air_date": "2006-10-12",
+  "directors": [
+   "Roger Nygard"
+  ],
+  "writers": [
+   "Jennifer Celotta"
+  ],
+  "production_code": "3003",
+  "synopsis": "Zemře bývalý šéf Ed Truck a Michael, na rozdíl od kolegů, přemýšlí o smrti; nakonec pohřbí ptáka, který narazil do okna. Ve Stamfordu Jim s Karen shánějí její oblíbené chipsy.",
+  "confidence": "B",
+  "viewers_us_m": 8.83,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e04",
+  "episode": "ep:s03e04",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Zemře bývalý šéf Ed Truck a Michael, na rozdíl od kolegů, přemýšlí o smrti; nakonec pohřbí ptáka, který narazil do okna. Ve Stamfordu Jim s Karen shánějí její oblíbené chipsy.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:ed-truck",
+   "chr:jim-halpert",
+   "chr:karen-filippelli",
+   "chr:michael-scott"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-stamford"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.83
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

@@ -11,6 +11,7 @@
 | Režie | Ken Kwapis |
 | Scénář | Gene Stupnitsky & Lee Eisenberg |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 7,9 |
 
 ## Verze
 

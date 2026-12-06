@@ -1,0 +1,60 @@
+{
+ "episode": {
+  "id": "ep:s03e18",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 18,
+  "overall_number": 46,
+  "title": "Cocktails",
+  "air_date": "2007-02-22",
+  "directors": [
+   "J. J. Abrams"
+  ],
+  "writers": [
+   "Paul Lieberstein"
+  ],
+  "production_code": "3018",
+  "synopsis": "Na večírku u Davida Wallace Jan zkouší Michaela svést v koupelně. Jim se sbližuje s Wallacem přes basketbal; Pam řekne Royovi o Jimově polibku a Roy v baru vyhrožuje, že Jima zabije.",
+  "confidence": "B",
+  "viewers_us_m": 8.25,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e18",
+  "episode": "ep:s03e18",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Na večírku u Davida Wallace Jan zkouší Michaela svést v koupelně. Jim se sbližuje s Wallacem přes basketbal; Pam řekne Royovi o Jimově polibku a Roy v baru vyhrožuje, že Jima zabije.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:david-wallace",
+   "chr:jan-levinson",
+   "chr:jim-halpert",
+   "chr:michael-scott",
+   "chr:pam-beesly",
+   "chr:roy-anderson"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.25
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

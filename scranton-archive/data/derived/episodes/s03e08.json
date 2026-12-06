@@ -1,0 +1,402 @@
+{
+ "episode": {
+  "id": "ep:s03e08",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 8,
+  "overall_number": 36,
+  "title": "The Merger",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:105"
+   },
+   {
+    "source": "src:121"
+   }
+  ],
+  "air_date": "2006-11-16",
+  "directors": [
+   "Ken Whittingham"
+  ],
+  "writers": [
+   "Brent Forrester"
+  ],
+  "production_code": "3008",
+  "synopsis": "Do Scrantonu přichází šest lidí ze Stamfordu včetně Jima, Karen a Andyho. Michael poníží Tonyho, který dá výpověď, a Michael ho místo toho vyhodí; Pam se dozví, že Jim chodí s Karen.",
+  "viewers_us_m": 8.43
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e08",
+  "episode": "ep:s03e08",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   },
+   {
+    "source": "src:134"
+   }
+  ],
+  "summary": "Do Scrantonu přichází šest lidí ze Stamfordu včetně Jima, Karen a Andyho. Michael poníží Tonyho, který dá výpověď, a Michael ho místo toho vyhodí; Pam se dozví, že Jim chodí s Karen.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:andy-bernard",
+   "chr:jim-halpert",
+   "chr:karen-filippelli",
+   "chr:michael-scott",
+   "chr:pam-beesly",
+   "chr:tony-gardner"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-stamford"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.43,
+  "beats": [
+   {
+    "text": "Pobočky se slučují, Jim zmíní, že chodí s Karen.",
+    "source": "src:134",
+    "confidence": "B"
+   },
+   {
+    "text": "Andy chce být číslem dvě a soupeří s Dwightem.",
+    "source": "src:134",
+    "confidence": "B"
+   },
+   {
+    "text": "Michael vyhodí Tonyho, který chtěl odejít sám, takže dostane odstupné.",
+    "source": "src:134",
+    "confidence": "B"
+   },
+   {
+    "text": "Michael vypustí všem pneumatiky a svede to na Vance Refrigeration; jeho vlastní zůstanou celé.",
+    "source": "src:134",
+    "confidence": "B"
+   }
+  ],
+  "open_questions": [
+   "Přesné umístění nových stolů po sloučení; geometrie se bez snímkové inventury nemění."
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s03e08.001",
+   "episode": "ep:s03e08",
+   "kind": "set",
+   "text": "Ken Whittingham a Greg Daniels procházeli set a plánovali zasedání; Ryan si mezitím vzal Jimův starý stůl.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:04:51"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:ryan-howard",
+    "loc:dm-scranton.bullpen.ws-jim"
+   ]
+  },
+  {
+   "id": "ann:s03e08.002",
+   "episode": "ep:s03e08",
+   "kind": "set",
+   "text": "Jim sedí naproti Dwightovi mezi Karen a Pam; Andy mezi Kevinem a Angelou v Dwightově zorném poli, později se přesune ke Karenině stolu.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:04:51"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:jim-halpert",
+    "chr:andy-bernard"
+   ]
+  },
+  {
+   "id": "ann:s03e08.003",
+   "episode": "ep:s03e08",
+   "kind": "set",
+   "text": "Tony sedí vzadu u Tobyho u nenápadného stolu.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:04:51"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:tony-gardner"
+   ]
+  },
+  {
+   "id": "ann:s03e08.004",
+   "episode": "ep:s03e08",
+   "kind": "set",
+   "text": "Ostrůvky stolů se rozšiřují ze dvou míst na tři.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:04:51"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "loc:dm-scranton.bullpen"
+   ]
+  },
+  {
+   "id": "ann:s03e08.005",
+   "episode": "ep:s03e08",
+   "kind": "set",
+   "text": "Oscarův stůl byl volný, protože byl na placené dovolené, a Andy si ho vzal.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:07:09"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "loc:dm-scranton.bullpen.ws-oscar"
+   ]
+  },
+  {
+   "id": "ann:s03e08.006",
+   "episode": "ep:s03e08",
+   "kind": "casting",
+   "text": "Hannah je formálně účetní.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:07:21"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:hannah"
+   ]
+  },
+  {
+   "id": "ann:s03e08.007",
+   "episode": "ep:s03e08",
+   "kind": "continuity",
+   "text": "Studená úvodní scéna se točila pravděpodobně jiný den, proto se liší rostlina.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:17:20"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e08.008",
+   "episode": "ep:s03e08",
+   "kind": "production",
+   "text": "Rainn si běh zkrátil přes sklad.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:20:09"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:rainn-wilson"
+   ]
+  },
+  {
+   "id": "ann:s03e08.009",
+   "episode": "ep:s03e08",
+   "kind": "prop",
+   "text": "Nákupní tašky jsou z tuhého materiálu, aby mikrofon nesnímal šustění.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:22:55"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e08.010",
+   "episode": "ep:s03e08",
+   "kind": "costume",
+   "text": "Pamin svetr byl koupený a upravený, přibyl velký knoflík.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:25:38"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:pam-beesly"
+   ]
+  },
+  {
+   "id": "ann:s03e08.011",
+   "episode": "ep:s03e08",
+   "kind": "production",
+   "text": "Stamfordské a scrantonské obsazení se točilo v jiné dny a na jiných zvukových scénách.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:35:48"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "loc:dm-stamford"
+   ]
+  },
+  {
+   "id": "ann:s03e08.012",
+   "episode": "ep:s03e08",
+   "kind": "production",
+   "text": "Konferenční místnost byla přeplněná: dva kameramani, dva mikrofonisté a první asistent režie.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:43:32"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "loc:dm-scranton.conference"
+   ]
+  },
+  {
+   "id": "ann:s03e08.013",
+   "episode": "ep:s03e08",
+   "kind": "production",
+   "text": "Whittingham posadil pobočky na opačné strany, Karen zůstala sama na scrantonské straně.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:43:46"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e08.014",
+   "episode": "ep:s03e08",
+   "kind": "deleted",
+   "text": "Natočen byl i další materiál k videu Lazy Scranton a vystřižený karetní trik.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:49:13"
+    },
+    {
+     "source": "src:138",
+     "locator": "pod 00:52:04"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e08.015",
+   "episode": "ep:s03e08",
+   "kind": "production",
+   "text": "Verze na iTunes obsahuje vloženou reklamu na skartovačku Staples, Netflix a DVD ji nemají; na DVD chybí i celá vedlejší linka se skartovačkou.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:138",
+     "locator": "pod 00:40:09"
+    },
+    {
+     "source": "src:134"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e08.016",
+   "episode": "ep:s03e08",
+   "kind": "music",
+   "text": "Michaelův rap Lazy Scranton.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:134"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "gag:michael-song-parodies"
+   ]
+  },
+  {
+   "id": "ann:s03e08.017",
+   "episode": "ep:s03e08",
+   "kind": "production",
+   "text": "Vysíláno jako prodloužená 40minutová epizoda; asi 8,63 mil. diváků.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:134"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e08.018",
+   "episode": "ep:s03e08",
+   "kind": "writing",
+   "text": "První scénář Brenta Forrestera pro seriál.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:134"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": []
+}

@@ -11,6 +11,7 @@
 | Režie | Greg Daniels |
 | Scénář | Michael Schur |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 8,95 |
 
 ## Verze
 

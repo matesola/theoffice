@@ -1,0 +1,58 @@
+{
+ "episode": {
+  "id": "ep:s03e13",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 13,
+  "overall_number": 41,
+  "title": "Traveling Salesmen",
+  "air_date": "2007-01-11",
+  "directors": [
+   "Greg Daniels"
+  ],
+  "writers": [
+   "Michael Schur",
+   "Lee Eisenberg",
+   "Gene Stupnitsky"
+  ],
+  "production_code": "3012",
+  "synopsis": "Prodejci vyrážejí ve dvojicích ke klientům a Andy tvrdí, že Dwight kuje pikle. Dwight ve skutečnosti vezl Angeliny daňové výkazy do New Yorku a raději odejde, než by prozradil vztah s Angelou.",
+  "confidence": "B",
+  "viewers_us_m": 10.15,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e13",
+  "episode": "ep:s03e13",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Prodejci vyrážejí ve dvojicích ke klientům a Andy tvrdí, že Dwight kuje pikle. Dwight ve skutečnosti vezl Angeliny daňové výkazy do New Yorku a raději odejde, než by prozradil vztah s Angelou.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:andy-bernard",
+   "chr:dwight-schrute"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 10.15
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

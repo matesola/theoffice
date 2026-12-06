@@ -1,5 +1,44 @@
 # Changelog · Scranton Archive
 
+## v0.4 · 2026-12-06 · Work Order 005 „The Deep Archive“
+
+Frontend ani 3D modely nevznikly. Geometrie se nezměnila. Žádné ID nebylo odstraněno. Plošný překlad neproběhl (jen aktualizace tří existujících konceptů EN, aby odpovídaly opraveným CS textům).
+
+### P0 · The Complete Skeleton
+- **Complete Episode Catalog** (`catalog/README.md`, `data/derived/catalog.json`): všech 201 epizod. Stabilní ID, oficiální název, řada a díl, celkové pořadí, premiéra, režie, scénář, produkční kód, sledovanost, český souhrn, zdroje a redakční stav z manifestu.
+- Řady 3 až 9 (173 záznamů) z tabulek řad na Wikipedii (src:121 až src:127), jistota B. Dvoudílné epizody mají dál dvě ID (`part`, oboustranné `combined_with`); názvy jsou nově oficiální (bez „Part 1“), u The Delivery režie a scénář po dílech.
+- 36 dosavadních stubů doplněno, 137 záznamů nových. Katalogový záznam není dossier: bez dossieru má epizoda úroveň Basic.
+
+### P0 · Editorial Quality
+- **Character Chronology Audit** (`reports/character-chronology-audit.md`): 12 nálezů, opraveny chyby v0.3 (zasnoubení Michaela a Holly, odhalení Phillipova otcovství, Jim a Pam: začátek vztahu, sňatek a narození Cece ve správné části dvoudílné epizody, chybějící Dwight jako regionální manažer v S9, konec Jimova spolumanažerství).
+- Událost odděluje, kdy nastala (`occurred_after`, `occurred_before`) a kde byla odhalena (`episode`, `revealed_in`).
+- Kariéra: 33 úseků zaměstnání (nově Andy, Ryan, Darryl, Nellie, Kevin, Stanley, Meredith, Creed, Toby, Erin). Události: 104 (nově 72). Vztahy postav: 45 (nově 14) a 7 opravených.
+- Vlastnictví firmy jako tvrzení s platností v čase (veřejná firma, Sabre, David Wallace).
+- **Ověření S1 a S2 dokončeno** pro anotace se zdrojem T1: 84 dalších anotací prošlo druhým čtením (68 potvrzeno, 15 zpřesněno, 1 opravena). Nově opraveno: datum natáčení Booze Cruise (leden je čas děje, natáčelo se v prosinci 2005), muž, který skočil do vody (oknem, mimo záběr), Creedova první replika, náklady na hasičská auta, replika o annexu (z A na B). Zbylých 107 neověřených anotací S2 má jen zdroj T2 (Wikipedia), proti podcastu je ověřit nelze.
+- Rozpory: 5 nových (`cnf:michael-holly-engagement` vyřešen, `cnf:athlead-name`, `cnf:andy-exit`, `cnf:toby-exit`, `cnf:jessica-breakup`), `cnf:booze-cruise-shoot-date` vyřešen.
+
+### P1 · Season 3: The Merger
+- **Season 3 Almanac** (`almanac/season-03/`): 25 stránek, dossier u každé epizody, 39 anotací (Gay Witch Hunt, Branch Closing, The Merger, The Job), doložený děj u tří klíčových epizod.
+- Přepisy Office Ladies k The Merger a Branch Closing (src:138, src:139): zasedací pořádek po sloučení, trojmístné ostrůvky, Stamford točený jiné dny na jiných scénách, producentská verze Branch Closing.
+- Historické konfigurace `layout:s03-stamford-era` a `layout:s03-merged` **bez geometrie**, 3 stavy lokací, 2 záznamy obsazení (Ryan na Jimově místě, Andy na Oscarově).
+- Příchody a odchody S3 jako události (Stamford, Tony, Martin, Oscar, Dwight, Roy, Andy, Ryan, Jan).
+
+### P1 · Thematic Encyclopedia
+- 8 nových kolekcí: Jídlo a pití, Vánoce ve Scrantonu, Michaelovy podnikatelské pokusy, Firemní dějiny Dunder Mifflin, Technologické muzeum, Kancelářské romance, Auta, Dokumentární štáb. Čtyři stávající rozšířeny. Celkem 116 položek, každá odkazuje na existující entitu (epizoda, anotace, událost, vztah, tvrzení, postava) a nese zdroj.
+
+### P2 · Character Depth
+- 13 vedlejších postav rozšířeno (povaha, kariéra, rodina, vztahy, předměty, záliby, running gags, důležité epizody); hlavní čtyři doplněny o rodinu, předměty a klíčové epizody. 14 nových postav (Josh Porter, Tony, Hannah, Martin, Charles Miner, Jo Bennett, Deangelo, Robert Lipton, zvukař Brian a další).
+
+### P2 · Editorial Coverage Manifest
+- `data/derived/coverage-manifest.json` a `reports/editorial-coverage.md`: úroveň Stub, Basic, Developed, Gold Standard podle objektivních kritérií (metadata, souhrn, dossier, aspoň 8 anotací ve 4 kategoriích, zdroj T0/T1, gold záznam) a nezávislý příznak Verified (aspoň 90 % anotací se zdrojem T0/T1 ověřeno). Stav: 174 Basic, 26 Developed, 1 Gold Standard, 25 Verified.
+
+### Nástroje
+- `schemas_src.py`: katalogová pole epizody, hloubka postavy, časové roviny události. `validate.py`: souvislé pořadí 1..201, oboustranné `combined_with`, pořadí `occurred_*`. `build.py`: katalog, S3 almanach, manifest, rozšířené profily a kolekce.
+- Authoring: `author_v04.py`, `v04_catalog.py`, `v04_content.py`, `v04_chrono.py`, `v04_collections.py`.
+
+### Validace
+- 0 chyb, 0 varování.
+
 ## v0.3 · 2026-12-06 · Work Order 004 „The Knowledge Expansion“
 
 Frontend ani grafika nevznikly. Geometrie se nezměnila (žádné nové prostorové důkazy). Prázdná pole se nevyplňují odhadem.

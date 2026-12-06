@@ -1,0 +1,172 @@
+{
+ "episode": {
+  "id": "ep:s03e01",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 1,
+  "title": "Gay Witch Hunt",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:105"
+   },
+   {
+    "source": "src:121"
+   }
+  ],
+  "note": "Pahýl pro referenční integritu; plný záznam vznikne v pracovním balíčku dané řady.",
+  "overall_number": 29,
+  "air_date": "2006-09-21",
+  "directors": [
+   "Ken Kwapis"
+  ],
+  "writers": [
+   "Greg Daniels"
+  ],
+  "production_code": "3001",
+  "synopsis": "Několik měsíců po Casino Night je Jim ve Stamfordu a Pam zrušila zasnoubení. Michael vyoutuje Oscara a na poradě ho na usmířenou políbí; Oscar dostane placenou dovolenou, Jim se ve Stamfordu potýká s Andym a Karen.",
+  "viewers_us_m": 9.11
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e01",
+  "episode": "ep:s03e01",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Několik měsíců po Casino Night je Jim ve Stamfordu a Pam zrušila zasnoubení. Michael vyoutuje Oscara a na poradě ho na usmířenou políbí; Oscar dostane placenou dovolenou, Jim se ve Stamfordu potýká s Andym a Karen.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:andy-bernard",
+   "chr:jim-halpert",
+   "chr:karen-filippelli",
+   "chr:michael-scott",
+   "chr:oscar-martinez",
+   "chr:pam-beesly"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-stamford"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 9.11,
+  "open_questions": [
+   "Kde byl postaven a natáčen set stamfordské pobočky (OL The Merger: jiné dny a jiné zvukové scény)."
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s03e01.001",
+   "episode": "ep:s03e01",
+   "kind": "continuity",
+   "text": "Jim ve Stamfordu zalije do želé Andyho kalkulačku, ozvěna sešívačky z pilotu; Andy reaguje vztekem.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:135"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:andy-bernard",
+    "gag:jim-pranks-dwight"
+   ]
+  },
+  {
+   "id": "ann:s03e01.002",
+   "episode": "ep:s03e01",
+   "kind": "continuity",
+   "text": "Závěr: Jim Dwightovi namluví, že detektor kovů je gaydar.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:135"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "gag:jim-pranks-dwight"
+   ]
+  },
+  {
+   "id": "ann:s03e01.003",
+   "episode": "ep:s03e01",
+   "kind": "continuity",
+   "text": "Flashback po polibku z Casino Night: Pam potvrzuje svatbu s Royem; v přítomnosti už je zrušená.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:135"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "ep:s02e22"
+   ]
+  },
+  {
+   "id": "ann:s03e01.004",
+   "episode": "ep:s03e01",
+   "kind": "casting",
+   "text": "Rashida Jones (Karen) a Ed Helms (Andy) jsou uvedeni jako hosté; Charles Esten hraje Joshe.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:135"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:karen-filippelli",
+    "chr:andy-bernard",
+    "chr:josh-porter"
+   ]
+  },
+  {
+   "id": "ann:s03e01.005",
+   "episode": "ep:s03e01",
+   "kind": "trivia",
+   "text": "Greg Daniels za scénář získal Emmy; Ken Kwapis byl nominován za režii.",
+   "layer": "trivia",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:135"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:greg-daniels",
+    "per:ken-kwapis"
+   ]
+  },
+  {
+   "id": "ann:s03e01.006",
+   "episode": "ep:s03e01",
+   "kind": "trivia",
+   "text": "Asi 9,1 mil. diváků, o 23 procent víc než premiéra S2.",
+   "layer": "trivia",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:135"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": []
+}

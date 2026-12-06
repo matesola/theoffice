@@ -11,6 +11,7 @@
 | Režie | Charles McDougall |
 | Scénář | Paul Lieberstein |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 8,4 |
 
 ## Verze
 

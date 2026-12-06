@@ -1,0 +1,57 @@
+{
+ "episode": {
+  "id": "ep:s03e20",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 20,
+  "overall_number": 48,
+  "title": "Safety Training",
+  "air_date": "2007-04-12",
+  "directors": [
+   "Harold Ramis"
+  ],
+  "writers": [
+   "B. J. Novak"
+  ],
+  "production_code": "3020",
+  "synopsis": "Michael se po posměchu skladníků snaží předvést nebezpečnost kancelářské práce fingovanou sebevraždou a kolegové ho přemlouvají ze střechy. Andy se po kurzu zvládání hněvu snaží spřátelit s Dwightem.",
+  "confidence": "B",
+  "viewers_us_m": 7.71,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e20",
+  "episode": "ep:s03e20",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Michael se po posměchu skladníků snaží předvést nebezpečnost kancelářské práce fingovanou sebevraždou a kolegové ho přemlouvají ze střechy. Andy se po kurzu zvládání hněvu snaží spřátelit s Dwightem.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:andy-bernard",
+   "chr:dwight-schrute",
+   "chr:michael-scott"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 7.71
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

@@ -69,6 +69,25 @@
         }
       }
     },
+    "occurred_after": {
+      "type": "string",
+      "pattern": "^ep:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "occurred_before": {
+      "type": "string",
+      "pattern": "^ep:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "revealed_in": {
+      "type": "string",
+      "pattern": "^ep:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(ser|sea|ep|ver|story|chr|per|org|loc|lst|layout|shell|plc|occ|obj|app|evt|rel|emp|gag|mus|ref|err|ann|epc|gold|thy|col|src|clm|cnf|wsr|web|node):[a-z0-9][a-z0-9.\\-]*$"
+      }
+    },
     "confidence": {
       "enum": [
         "A",

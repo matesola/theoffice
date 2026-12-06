@@ -35,6 +35,47 @@
     "billing": {
       "type": "string"
     },
+    "personality": {
+      "type": "string"
+    },
+    "career": {
+      "type": "string"
+    },
+    "relations_text": {
+      "type": "string"
+    },
+    "family": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "signature": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "hobbies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "key_episodes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^ep:[a-z0-9][a-z0-9.\\-]*$"
+      }
+    },
+    "gags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^gag:[a-z0-9][a-z0-9.\\-]*$"
+      }
+    },
     "confidence": {
       "enum": [
         "A",

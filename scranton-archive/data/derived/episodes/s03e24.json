@@ -1,0 +1,153 @@
+{
+ "episode": {
+  "id": "ep:s03e24",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 24,
+  "overall_number": 52,
+  "title": "The Job",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:105"
+   },
+   {
+    "source": "src:121"
+   }
+  ],
+  "air_date": "2007-05-17",
+  "directors": [
+   "Ken Kwapis"
+  ],
+  "writers": [
+   "Paul Lieberstein",
+   "Michael Schur"
+  ],
+  "production_code": "3023",
+  "synopsis": "Michael, Jim a Karen jdou na pohovor do New Yorku na místo uvolněné po propuštění Jan. Michael jmenuje Dwighta nástupcem, místo ale dostane Ryan; Jim se vrátí a pozve Pam na večeři.",
+  "viewers_us_m": 7.88,
+  "part": 1,
+  "combined_with": "ep:s03e25"
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e24",
+  "episode": "ep:s03e24",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   },
+   {
+    "source": "src:137"
+   }
+  ],
+  "summary": "Michael, Jim a Karen jdou na pohovor do New Yorku na místo uvolněné po propuštění Jan. Michael jmenuje Dwighta nástupcem, místo ale dostane Ryan; Jim se vrátí a pozve Pam na večeři.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:dwight-schrute",
+   "chr:jan-levinson",
+   "chr:jim-halpert",
+   "chr:karen-filippelli",
+   "chr:michael-scott",
+   "chr:pam-beesly",
+   "chr:ryan-howard"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 7.88,
+  "beats": [
+   {
+    "text": "Michael jmenuje Dwighta nástupcem, Dwight dělá z Andyho číslo dvě a z Pam tajnou asistentku.",
+    "source": "src:137",
+    "confidence": "B"
+   },
+   {
+    "text": "Jan je propuštěna; místo v New Yorku dostane Ryan a rozejde se s Kelly.",
+    "source": "src:137",
+    "confidence": "B"
+   },
+   {
+    "text": "Jim přizná, že se nikdy pořádně nevrátil, a pozve Pam na večeři.",
+    "source": "src:137",
+    "confidence": "B"
+   }
+  ],
+  "open_questions": [
+   "Kdy a jak odchází Karen do Uticy (S4 ji ukazuje jako manažerku Uticy)."
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s03e24.001",
+   "episode": "ep:s03e24",
+   "kind": "production",
+   "text": "Hrubý sestřih měl 1 h 12 min a byl zkrácen na 42 minut; natáčení skončilo v dubnu 2007.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:137"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e24.002",
+   "episode": "ep:s03e24",
+   "kind": "production",
+   "text": "Natočeno bylo více konců a herci nevěděli, jak řada skončí.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:137"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e24.003",
+   "episode": "ep:s03e24",
+   "kind": "continuity",
+   "text": "Jima při pohovoru rozhodí Pamin vzkaz a medaile z víčka od jogurtu, odkaz na Office Olympics.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:137"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "ep:s02e03"
+   ]
+  },
+  {
+   "id": "ann:s03e24.004",
+   "episode": "ep:s03e24",
+   "kind": "trivia",
+   "text": "Scénář získal cenu WGA a střih cenu Emmy; Jenna Fischer byla nominována na Emmy.",
+   "layer": "trivia",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:137"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:jenna-fischer"
+   ]
+  }
+ ],
+ "relations": []
+}

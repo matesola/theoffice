@@ -11,6 +11,7 @@
 | Režie | Bryan Gordon |
 | Scénář | Michael Schur |
 | Jistota metadat | B [src:106] [src:105] |
+| Diváci USA (mil.) | 5,26 |
 
 ## Verze
 
@@ -46,18 +47,18 @@ Nedoloženo.
 
 ## Produkce
 
-- V krabici byl při většině záběrů propsový mistr Phil Shea; Rainn do ní vlezl až po nasvícení a kutálení. *(production, B)* [src:109 · pod 00:37:52] · `per:phil-shea, per:rainn-wilson`
-- Na kaskadéra nebyl rozpočet, Phil si koupil vlastní chrániče loktů a kolen. *(production, B)* [src:109 · pod 00:38:05] · `per:phil-shea`
-- Steve Carell snědl při každém záběru celý kus rekvizitního zmrzlinového dortu. *(production, B)* [src:109 · pod 00:46:40] · `per:steve-carell`
+- V krabici byl při většině záběrů propsový mistr Phil Shea; Rainn do ní vlezl až po nasvícení a kutálení. *(production, A · ověření C)* [src:109 · pod 00:36:33] · `per:phil-shea, per:rainn-wilson`
+- Na kaskadéra nebyl rozpočet, Phil si koupil vlastní chrániče loktů a kolen. *(production, A · ověření C)* [src:109 · pod 00:38:05] · `per:phil-shea`
+- Steve Carell snědl při každém záběru celý kus rekvizitního zmrzlinového dortu. *(production, A · ověření C)* [src:109 · pod 00:46:37] · `per:steve-carell`
 
 ## Set a kancelář
 
-- Krabice na regálech skladu měly zajistit, aby ta Dwightova nevypadala nepatřičně. *(production, B)* [src:109 · pod 00:40:47] · `loc:dm-warehouse`
+- Krabice na regálech skladu přidali rekvizitáři pro věrohodnost skladu. *(production, B · ověření P)* [src:109 · pod 00:40:29] · `loc:dm-warehouse`
 
 ## Rekvizity (zákulisí)
 
-- Phil objednal asi 100 krabic na míru od výrobce ze San Diega se čtyřdenní lhůtou; grafika se dodělala dva dny před natáčením. *(production, B)* [src:109 · pod 00:40:08] · `per:phil-shea`
-- Na Dwightově stole je šest baseballových bobbleheadů. *(production, B)* [src:109 · pod 00:17:26] · `chr:dwight-schrute`
+- Phil objednal asi 100 krabic na míru od výrobce ze San Diega se čtyřdenní lhůtou; grafika se dodělala dva dny před natáčením. *(production, A · ověření C)* [src:109 · pod 00:40:08] · `per:phil-shea`
+- Na Dwightově stole je šest baseballových bobbleheadů. *(production, A · ověření C)* [src:109 · pod 00:17:01] · `chr:dwight-schrute`
 
 ## Improvizace
 
@@ -65,7 +66,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Vystřižené scény
 
-- Vystřižené scény S1 na DVD obsahují Dwightovo heslo Frodo a tuňákový sendvič. *(production, B)* [src:109 · pod 00:09:06]
+- Vystřižené scény S1 na DVD obsahují Dwightovo heslo Frodo a tuňákový sendvič. *(production, A · ověření C)* [src:109 · pod 00:08:34]
 
 ## Superfan verze
 
@@ -93,11 +94,11 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Kontinuita
 
-- Angelino oblečení se liší mezi kopírkou a stolem. *(canon, B)* [src:109 · pod 00:19:23] · `chr:angela-martin`
+- Angelino oblečení se liší mezi kopírkou a stolem. *(canon, A · ověření C)* [src:109 · pod 00:19:23] · `chr:angela-martin`
 
 ## Trivia
 
-- Po posledním záběru nechal štáb Phila v krabici jako žert. *(trivia, B)* [src:109 · pod 00:42:37] · `per:phil-shea`
+- Po posledním záběru nechal štáb Phila v krabici jako žert. *(trivia, A · ověření C)* [src:109 · pod 00:42:24] · `per:phil-shea`
 
 ## Zdroje
 

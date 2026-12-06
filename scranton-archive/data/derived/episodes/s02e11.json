@@ -19,7 +19,8 @@
     "source": "src:001"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 8.7
  },
  "versions": [
   {
@@ -115,7 +116,7 @@
   "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
   "viewers_us_m": 8.7,
   "open_questions": [
-   "Kdy se Booze Cruise natáčela a v kolik hodin (cnf:booze-cruise-shoot-date, cnf:booze-cruise-shoot-hours)."
+   "Rozsah natáčecí noci: Wikipedia 18 až 6 h, deník Angely 14:30 až 5 h (cnf:booze-cruise-shoot-hours)."
   ]
  },
  "gold": null,
@@ -366,7 +367,7 @@
    "kind": "casting",
    "text": "Rob Riggle (kapitán Jack) je veterán námořní pěchoty USA.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:062",
@@ -377,13 +378,19 @@
    "subjects": [
     "per:rob-riggle",
     "chr:captain-jack"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e11.014",
    "episode": "ep:s02e11",
    "kind": "prop",
-   "text": "Falešné zvratky byly z minestrony.",
+   "text": "Na falešné zvratky byla na výběr krémová houbová polévka a minestrone; Angela zvolila minestrone.",
    "layer": "production",
    "confidence": "B",
    "evidence": [
@@ -392,7 +399,13 @@
      "locator": "pod 00:40:45"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "P",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e11.015",
@@ -400,22 +413,28 @@
    "kind": "production",
    "text": "Skutečný kapitán lodi potíral Jenně olejem místa za ušima proti mořské nemoci.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:062",
      "locator": "pod 00:41:36"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e11.016",
    "episode": "ep:s02e11",
    "kind": "production",
-   "text": "Kent Zbornak natáčel celkový záběr lodi z člunu.",
+   "text": "Kent Zbornak natočil celkový záběr lodi sám z člunu Zodiac.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:062",
@@ -425,13 +444,19 @@
    "added": "2026-12-06",
    "subjects": [
     "per:kent-zbornak"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e11.017",
    "episode": "ep:s02e11",
    "kind": "production",
-   "text": "Jeden z komparzistů během natáčení skočil z lodi.",
+   "text": "Jeden muž mimo obsazení Dunder Mifflin vyskočil oknem do ledové vody; nebylo to na záběru a vylovili ho.",
    "layer": "production",
    "confidence": "B",
    "evidence": [
@@ -440,7 +465,13 @@
      "locator": "pod 01:13:28"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "P",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e11.018",
@@ -448,7 +479,7 @@
    "kind": "writing",
    "text": "Greg Daniels chtěl touto epizodou udělat Michaela sympatičtějším.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:062",
@@ -458,39 +489,52 @@
    "added": "2026-12-06",
    "subjects": [
     "per:greg-daniels"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e11.019",
    "episode": "ep:s02e11",
    "kind": "production",
-   "text": "Podle Wikipedie se točilo v noci od 18 do 6 hodin; Office Ladies mluví o začátku odpoledne a konci kolem páté ráno.",
+   "text": "Podle Angelina deníku začínalo natáčení ve 14:30 a končilo kolem 5:00; Wikipedia uvádí 18:00 až 6:00.",
    "layer": "production",
-   "confidence": "X",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:090"
     },
     {
-     "source": "src:062"
+     "source": "src:062",
+     "locator": "pod 00:12:29"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "cnf:booze-cruise-shoot-hours"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e11.020",
    "episode": "ep:s02e11",
    "kind": "production",
-   "text": "Datum natáčení: Greg Daniels uvádí leden, Jenna Fischer prosinec 2005.",
+   "text": "Natáčelo se v prosinci 2005 (Jenna Fischer). Leden, o kterém mluví Greg Daniels, je čas děje epizody, ne natáčení. (Opraveno: v0.3 to vedlo jako rozpor.)",
    "layer": "production",
-   "confidence": "X",
+   "confidence": "B",
    "evidence": [
     {
      "source": "src:062",
-     "locator": "pod 00:27:08"
+     "locator": "pod 00:38:24"
     },
     {
      "source": "src:062",
@@ -500,7 +544,13 @@
    "added": "2026-12-06",
    "subjects": [
     "cnf:booze-cruise-shoot-date"
-   ]
+   ],
+   "verification": {
+    "status": "X",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e11.021",

@@ -11,6 +11,7 @@
 | Režie | Dennie Gordon |
 | Scénář | Lee Eisenberg & Gene Stupnitsky |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 8,7 |
 
 ## Verze
 
@@ -73,7 +74,7 @@ Nedoloženo.
 ## Související epizody
 
 - S03E01 Gay Witch Hunt: Oscar a Gil v Gay Witch Hunt (C)
-- S04E05 Launch Party (Part 1): rozpor v tom, kdo nastoupil dřív (Launch Party) (C)
+- S04E05 Launch Party: rozpor v tom, kdo nastoupil dřív (Launch Party) (C)
 
 ## Produkce
 

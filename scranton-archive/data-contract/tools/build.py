@@ -1,7 +1,7 @@
 """Build odvozenych (prezentacnich) dat ze zdrojovych JSONL.
 Nikdy needituj soubory v data/derived ani almanac/ rucne: generuji se odsud.
 python3 -I data-contract/tools/build.py <koren-archivu>"""
-import json, os, sys
+import json, os, sys, re
 from collections import defaultdict
 root = sys.argv[1]
 SRC = os.path.join(root, "data", "source")
@@ -43,7 +43,10 @@ def render(eid, out_dir):
           f"| Řada / díl | {e['season'].split(':')[1].upper()} / {e['number']} |", f"| Celkové pořadí | {e.get('overall_number')} |",
           f"| Produkční kód | {e.get('production_code')} |", f"| Premiéra (NBC) | {e.get('air_date')} |",
           f"| Režie | {', '.join(e.get('directors', []))} |", f"| Scénář | {', '.join(e.get('writers', []))} |",
-          f"| Jistota metadat | {e['confidence']} {srcs(e.get('evidence', []))} |", ""]
+          f"| Jistota metadat | {e['confidence']} {srcs(e.get('evidence', []))} |"]
+    if e.get("part"): L.append(f"| Dvoudílná epizoda | část {e['part']}, druhá část `{e['combined_with']}` |")
+    if e.get("viewers_us_m"): L.append(f"| Diváci USA (mil.) | {str(e['viewers_us_m']).replace('.', ',')} |")
+    L.append("")
     L += ["## Verze", "", "| ID verze | Typ | Stopáž | Poznámka |", "|---|---|---|---|"]
     for v in sorted(vers[eid], key=lambda v: v["type"]):
         L.append(f"| `{v['id']}` | {v['type']} | {str(v.get('runtime_min')) + ' min' if v.get('runtime_min') else 'neověřeno'} | {v.get('note', '')} {srcs(v.get('evidence', []))} |")
@@ -105,7 +108,8 @@ def render(eid, out_dir):
     used = sorted({e2["source"] for a in anns[eid] for e2 in a["evidence"]} | {e2["source"] for e2 in e.get("evidence", [])} | ({e2["source"] for e2 in c["evidence"]} if c else set()))
     L += ["## Zdroje", ""] + [f"- `{s}` {name(s)} · {by.get(s, {}).get('url', '')}" for s in used] + [""]
     L += ["---", "", "*Vygenerováno nástrojem `data-contract/tools/build.py` ze `data/source`. Needitovat ručně.*", ""]
-    fn = f"{code(eid).lower()}-{e['title'].lower().replace(' ', '-').replace(chr(39), '')}.md"
+    slug = re.sub(r"[^a-z0-9]+", "-", e['title'].lower().replace(chr(39), "")).strip("-")
+    fn = f"{code(eid).lower()}-{slug}" + (f"-part-{e['part']}" if e.get("part") else "") + ".md"
     open(os.path.join(out_dir, fn), "w", encoding="utf-8").write("\n".join(L))
     derived = {"episode": e, "versions": vers[eid], "content": c, "gold": g, "annotations": anns[eid], "relations": rels[eid]}
     os.makedirs(os.path.join(root, "data", "derived", "episodes"), exist_ok=True)
@@ -119,6 +123,15 @@ for n in range(1, 7):
 open(os.path.join(alm1, "README.md"), "w", encoding="utf-8").write("\n".join(["# Season 1 Almanac v0.3", "",
     "Šest epizod natočených ve skutečných kancelářích v Culver City. Historická konfigurace `layout:s01` je evidována bez geometrie.", "",
     "| Kód | Název | Anotací | Stránka |", "|---|---|---|---|"] + [f"| {code(e)} | {t} | {k} | [{f}]({f}) |" for e, t, f, k in rows1]) + "\n")
+alm3 = os.path.join(root, "almanac", "season-03"); os.makedirs(alm3, exist_ok=True)
+rows3 = []
+for n in range(1, 26):
+    e3 = f"ep:s03e{n:02d}"
+    if e3 in content:
+        fn3, k3 = render(e3, alm3); rows3.append((e3, eps[e3]["title"] + (f" (část {eps[e3]['part']})" if eps[e3].get("part") else ""), fn3, k3))
+open(os.path.join(alm3, "README.md"), "w", encoding="utf-8").write("\n".join(["# Season 3 Almanac v0.4", "",
+    "Řada sloučení: Stamford, příchody a odchody, nové zasedání. Historické konfigurace `layout:s03-stamford-era` a `layout:s03-merged` jsou evidovány bez geometrie.", "",
+    "| Kód | Název | Anotací | Stránka |", "|---|---|---|---|"] + [f"| {code(e)} | {t} | {k} | [{f}]({f}) |" for e, t, f, k in rows3]) + "\n")
 alm = os.path.join(root, "almanac", "season-02"); os.makedirs(alm, exist_ok=True)
 rows = []
 for n in range(1, 23):
@@ -140,11 +153,17 @@ emp = load("employment.jsonl"); evt = load("events.jsonl"); cols = load("collect
 crel = [r for r in load("relations.jsonl") if r["id"].startswith("rel:chr.")]
 def epl(i): return f"{code(i)} {name(i)}" if i else "?"
 chd = os.path.join(root, "characters"); os.makedirs(chd, exist_ok=True)
-prof = [c for c in load("characters.jsonl") if c.get("summary")]
+prof = [c for c in load("characters.jsonl") if c.get("summary") or c.get("career")]
 for c in prof:
     L = [f"# {c['name']}", "", f"`{c['id']}` · hraje {name(c['portrayed_by']) if c.get('portrayed_by') else 'neuvedeno'} · {c.get('billing', '')}", ""]
     if c.get("based_on"): L += [f"Předloha z britské verze: {c['based_on']}.", ""]
     L += ["## Profil", "", c["summary"], "", f"*Jistota {c['confidence']} {srcs(c['evidence'])}*", ""]
+    for k, lab in (("personality", "Povaha"), ("career", "Kariéra v kostce"), ("relations_text", "Vztahy v kostce")):
+        if c.get(k): L += [f"## {lab}", "", c[k], ""]
+    for k, lab in (("family", "Rodina"), ("signature", "Charakteristické předměty"), ("hobbies", "Záliby")):
+        if c.get(k): L += [f"## {lab}", ""] + [f"- {x}" for x in c[k]] + [""]
+    if c.get("gags"): L += ["## Running gags", ""] + [f"- {name(g)} (`{g}`)" for g in c["gags"]] + [""]
+    if c.get("key_episodes"): L += ["## Důležité epizody", ""] + [f"- {epl(x)}" for x in sorted(c["key_episodes"], key=lambda x: eps[x]["overall_number"])] + [""]
     E = [x for x in emp if x["character"] == c["id"]]
     if E:
         L += ["## Kariéra", "", "| Od | Do | Role | Organizace | Jistota |", "|---|---|---|---|---|"]
@@ -155,12 +174,17 @@ for c in prof:
         L += ["## Vztahy", ""] + [f"- {r['type']}: {name(r['to'] if r['from'] == c['id'] else r['from'])} ({epl(r.get('valid_from')) if r.get('valid_from') else 'od ?'} až {epl(r.get('valid_to')) if r.get('valid_to') else '?'}) {r.get('reason', '')} ({r['confidence']}) {srcs(r['evidence'])}" for r in R] + [""]
     V2 = sorted([x for x in evt if c["id"] in x.get("participants", [])], key=lambda x: eps[x["episode"]]["overall_number"])
     if V2:
-        L += ["## Události", "", "| Epizoda | Událost | Jistota |", "|---|---|---|"] + [f"| {epl(x['episode'])} | {x['title']}{(' (' + x['note'] + ')') if x.get('note') else ''} | {x['confidence']} {srcs(x['evidence'])} |" for x in V2] + [""]
+        def when(x):
+            w = epl(x["episode"])
+            if x.get("occurred_after") or x.get("occurred_before"):
+                w += f" (nastalo mezi {code(x['occurred_after']) if x.get('occurred_after') else '?'} a {code(x['occurred_before']) if x.get('occurred_before') else code(x['episode'])})"
+            return w
+        L += ["## Události", "", "*Epizoda = kde je událost ukázána nebo odhalena; v závorce období, kdy nastala mimo obraz.*", "", "| Epizoda | Událost | Jistota |", "|---|---|---|"] + [f"| {when(x)} | {x['title']}{(' (' + x['note'] + ')') if x.get('note') else ''} | {x['confidence']} {srcs(x['evidence'])} |" for x in V2] + [""]
     K = [k for k in cols if any(it["ref"] == c["id"] for it in k["items"])]
     if K: L += ["## V kolekcích", ""] + [f"- [{k['title']}](../collections/{k['id'].split(':')[1]}.md)" for k in K] + [""]
     L += ["---", "", "*Vygenerováno nástrojem `data-contract/tools/build.py`. Needitovat ručně.*", ""]
     open(os.path.join(chd, c["id"].split(":")[1] + ".md"), "w", encoding="utf-8").write("\n".join(L))
-open(os.path.join(chd, "README.md"), "w", encoding="utf-8").write("\n".join(["# Postavy v0.3", "", "Profily napříč devíti řadami. Kariéra, vztahy a události jsou samostatné entity (`emp:`, `rel:chr.*`, `evt:`).", "",
+open(os.path.join(chd, "README.md"), "w", encoding="utf-8").write("\n".join(["# Postavy v0.4", "", "Profily napříč devíti řadami. Kariéra, vztahy a události jsou samostatné entity (`emp:`, `rel:chr.*`, `evt:`).", "",
     "| Postava | Herec | Obsazení |", "|---|---|---|"] + [f"| [{c['name']}]({c['id'].split(':')[1]}.md) | {name(c['portrayed_by']) if c.get('portrayed_by') else ''} | {c.get('billing', '')} |" for c in sorted(prof, key=lambda c: c['name'])]) + "\n")
 
 # ---- kolekce (v0.3)
@@ -169,9 +193,84 @@ for k in cols:
     L = [f"# {k['title']}", "", k.get("editorial", ""), "", f"*`{k['id']}` · vrstva {k['layer']} · jistota {k.get('confidence', '?')} · {k.get('note', '')}*", "",
          "| # | Odkaz | Poznámka |", "|---|---|---|"]
     for it in sorted(k["items"], key=lambda x: x.get("order", 0)):
-        r = it["ref"]; lab = epl(r) if r.startswith("ep:") else name(r)
+        r = it["ref"]; lab = epl(r) if r.startswith("ep:") else (by[r]["text"][:60] + "…" if r.startswith("ann:") else name(r))
         L.append(f"| {it.get('order', '')} | {lab} (`{r}`) | {it.get('text', '')} |")
     L += ["", "## Zdroje", ""] + [f"- `{e['source']}` {name(e['source'])}" for e in k.get("evidence", [])] + [""]
     open(os.path.join(cod, k["id"].split(":")[1] + ".md"), "w", encoding="utf-8").write("\n".join(L))
-open(os.path.join(cod, "README.md"), "w", encoding="utf-8").write("\n".join(["# Tematické kolekce v0.3", ""] + [f"- [{k['title']}]({k['id'].split(':')[1]}.md) ({len(k['items'])} položek)" for k in cols]) + "\n")
+open(os.path.join(cod, "README.md"), "w", encoding="utf-8").write("\n".join(["# Tematická encyklopedie v0.4", ""] + [f"- [{k['title']}]({k['id'].split(':')[1]}.md) ({len(k['items'])} položek)" for k in cols]) + "\n")
 print("profily", len(prof), "kolekce", len(cols))
+
+# ---- katalog a coverage manifest (v0.4)
+src_tier = {r["id"]: r["tier"] for r in load("sources.jsonl")}
+allann = load("annotations.jsonl")
+def ep_cov(e):
+    eid = e["id"]; c = content.get(eid); A = anns[eid]
+    t1 = [a for a in A if any(src_tier.get(x["source"]) in ("T0", "T1") for x in a["evidence"])]
+    ver = [a for a in t1 if a.get("verification")]
+    kinds = {a["kind"] for a in A}
+    crit = {
+     "metadata": all([e.get("title"), e.get("number"), e.get("overall_number"), e.get("air_date"), e.get("directors"), e.get("writers"), e.get("evidence")]),
+     "summary": bool(e.get("synopsis") or (c and c.get("summary"))),
+     "dossier": bool(c),
+     "annotations_8_kinds_4": len(A) >= 8 and len(kinds) >= 4,
+     "participant_source": len(t1) >= 1,
+     "gold": eid in golds,
+     "verified_ratio": round(len(ver) / len(t1), 2) if t1 else 0.0,
+    }
+    lvl = "stub"
+    if crit["metadata"] and crit["summary"]: lvl = "basic"
+    if lvl == "basic" and crit["dossier"] and crit["annotations_8_kinds_4"] and crit["participant_source"]: lvl = "developed"
+    if lvl == "developed" and crit["gold"]: lvl = "gold_standard"
+    verified = lvl in ("developed", "gold_standard") and crit["verified_ratio"] >= 0.9
+    return {"id": eid, "code": code(eid), "title": e["title"], "part": e.get("part"), "level": lvl, "verified": verified,
+            "frontend_complete": verified, "annotations": len(A), "annotation_kinds": len(kinds), "t1_annotations": len(t1), "criteria": crit}
+order_eps = sorted(eps.values(), key=lambda x: x["overall_number"])
+cov = [ep_cov(e) for e in order_eps]
+def ch_cov(c):
+    has_emp = any(x["character"] == c["id"] for x in emp)
+    has_rel = any(c["id"] in (r["from"], r["to"]) for r in crel)
+    depth = sum(bool(c.get(k)) for k in ("personality", "family", "signature", "hobbies", "gags"))
+    crit = {"summary_or_career": bool(c.get("summary") or c.get("career")), "key_episodes": bool(c.get("key_episodes")), "employment": has_emp,
+            "relations": has_rel, "depth_fields": depth, "sourced": bool(c.get("evidence"))}
+    lvl = "stub"
+    if crit["summary_or_career"] and crit["sourced"]: lvl = "basic"
+    if lvl == "basic" and crit["key_episodes"] and depth >= 2 and (has_rel or has_emp): lvl = "developed"
+    return {"id": c["id"], "name": c["name"], "level": lvl, "criteria": crit}
+chcov = [ch_cov(c) for c in load("characters.jsonl")]
+from collections import Counter
+manifest = {"version": "0.4", "generated_by": "data-contract/tools/build.py",
+  "levels": {"stub": "chybí metadata nebo souhrn", "basic": "úplná katalogová metadata a souhrn se zdrojem",
+             "developed": "basic + dossier + aspoň 8 anotací ve 4 kategoriích + aspoň jeden zdroj T0/T1",
+             "gold_standard": "developed + záznam gold standardu"},
+  "verified": "úroveň developed nebo vyšší a aspoň 90 % anotací se zdrojem T0/T1 prošlo ověřením (pole verification)",
+  "frontend_complete": "verified; obsah lze prezentovat jako dokončený, ostatní je pracovní archiv",
+  "summary": {"episodes": dict(Counter(x["level"] for x in cov)), "episodes_verified": sum(x["verified"] for x in cov),
+              "characters": dict(Counter(x["level"] for x in chcov))},
+  "episodes": cov, "characters": chcov, "collections": [{"id": k["id"], "title": k["title"], "items": len(k["items"])} for k in cols]}
+os.makedirs(os.path.join(root, "data", "derived"), exist_ok=True)
+json.dump(manifest, open(os.path.join(root, "data", "derived", "coverage-manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+LV = {"stub": "Stub", "basic": "Basic", "developed": "Developed", "gold_standard": "Gold Standard"}
+R = ["# Editorial Coverage Manifest v0.4", "", "Strojová verze: `data/derived/coverage-manifest.json` (generuje `build.py`, needitovat).", "",
+     "## Kritéria", "", "| Úroveň | Podmínka |", "|---|---|"] + [f"| {LV[k]} | {v} |" for k, v in manifest["levels"].items()] + \
+    [f"| Verified (příznak) | {manifest['verified']} |", "", "Úroveň a příznak Verified jsou nezávislé: gold standard nemusí být plně ověřený a ověřená epizoda nemusí být gold standard.", "",
+     "## Souhrn", "", "| Stav | Epizod |", "|---|---|"] + [f"| {LV[k]} | {manifest['summary']['episodes'].get(k, 0)} |" for k in LV] + \
+    [f"| Verified | {manifest['summary']['episodes_verified']} |", "", "| Stav postav | Počet |", "|---|---|"] + [f"| {LV[k]} | {manifest['summary']['characters'].get(k, 0)} |" for k in ("stub", "basic", "developed")] + \
+    ["", "## Epizody", "", "| Kód | Název | Úroveň | Verified | Anotací | Kategorií | Podíl ověřených T1 |", "|---|---|---|---|---|---|---|"] + \
+    [f"| {x['code']} | {x['title']}{(' (' + str(x['part']) + ')') if x['part'] else ''} | {LV[x['level']]} | {'ano' if x['verified'] else ''} | {x['annotations']} | {x['annotation_kinds']} | {x['criteria']['verified_ratio']} |" for x in cov] + \
+    ["", "## Postavy (developed a basic)", "", "| Postava | Úroveň |", "|---|---|"] + [f"| {x['name']} | {LV[x['level']]} |" for x in chcov if x["level"] != "stub"] + [""]
+open(os.path.join(root, "reports", "editorial-coverage.md"), "w", encoding="utf-8").write("\n".join(R))
+covmap = {x["id"]: x for x in cov}
+C = ["# Complete Episode Catalog v0.4", "", "Všech 201 epizod v pořadí vysílání NBC; dvoudílné epizody mají dvě ID (konvence archivu). Metadata a souhrny řad 3 až 9 z tabulek řad na Wikipedii (T2, jistota B). "
+     "Katalogový záznam není dossier: úroveň Basic znamená jen úplná metadata a souhrn.", ""]
+for sn in range(1, 10):
+    C += [f"## Řada {sn}", "", "| # | Kód | Název | Premiéra | Režie | Scénář | Prod. kód | Diváci (mil.) | Stav |", "|---|---|---|---|---|---|---|---|---|"]
+    for e in order_eps:
+        if e["season"] != f"sea:s{sn:02d}": continue
+        x = covmap[e["id"]]
+        C.append(f"| {e['overall_number']} | {code(e['id'])} | {e['title']}{(' (' + str(e['part']) + ')') if e.get('part') else ''} | {e.get('air_date', '')} | {', '.join(e.get('directors', []))} | {', '.join(e.get('writers', []))} | {e.get('production_code') or ''} | {str(e.get('viewers_us_m', '')).replace('.', ',')} | {LV[x['level']]}{' + Verified' if x['verified'] else ''} |")
+    C.append("")
+os.makedirs(os.path.join(root, "catalog"), exist_ok=True)
+open(os.path.join(root, "catalog", "README.md"), "w", encoding="utf-8").write("\n".join(C) + "\n")
+json.dump([dict(e, editorial_level=covmap[e["id"]]["level"], verified=covmap[e["id"]]["verified"]) for e in order_eps],
+          open(os.path.join(root, "data", "derived", "catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("manifest", manifest["summary"])

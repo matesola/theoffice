@@ -1,0 +1,62 @@
+{
+ "episode": {
+  "id": "ep:s03e06",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 6,
+  "overall_number": 34,
+  "title": "Diwali",
+  "air_date": "2006-11-02",
+  "directors": [
+   "Miguel Arteta"
+  ],
+  "writers": [
+   "Mindy Kaling"
+  ],
+  "production_code": "3004",
+  "synopsis": "Na Kellyině oslavě Diwali Michael impulzivně požádá Carol o ruku a dostane košem, pak se neúspěšně pokusí políbit Pam. Ve Stamfordu Jim a Andy pijí po práci a Karen odveze opilého Jima domů.",
+  "confidence": "B",
+  "viewers_us_m": 8.81,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e06",
+  "episode": "ep:s03e06",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Na Kellyině oslavě Diwali Michael impulzivně požádá Carol o ruku a dostane košem, pak se neúspěšně pokusí políbit Pam. Ve Stamfordu Jim a Andy pijí po práci a Karen odveze opilého Jima domů.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:andy-bernard",
+   "chr:carol-stills",
+   "chr:jim-halpert",
+   "chr:karen-filippelli",
+   "chr:kelly-kapoor",
+   "chr:michael-scott",
+   "chr:pam-beesly"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-stamford"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.81
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

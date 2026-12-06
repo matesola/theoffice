@@ -1,0 +1,59 @@
+{
+ "episode": {
+  "id": "ep:s03e15",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 15,
+  "overall_number": 43,
+  "title": "Ben Franklin",
+  "air_date": "2007-02-01",
+  "directors": [
+   "Randall Einhorn"
+  ],
+  "writers": [
+   "Mindy Kaling"
+  ],
+  "production_code": "3015",
+  "synopsis": "Na Phyllisinu rozlučku a Bobovu loučku se svobodou objedná Dwight striptérku a Jim herce v roli Benjamina Franklina; za vším stojí Todd Packer.",
+  "confidence": "B",
+  "viewers_us_m": 10.01,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e15",
+  "episode": "ep:s03e15",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Na Phyllisinu rozlučku a Bobovu loučku se svobodou objedná Dwight striptérku a Jim herce v roli Benjamina Franklina; za vším stojí Todd Packer.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:bob-vance",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:phyllis-lapin",
+   "chr:todd-packer"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 10.01
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

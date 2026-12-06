@@ -40,12 +40,17 @@ SCHEMAS = {
      "title": t(S), "url": t(S), "accessed": t(S), "published": t(S), "extraction": t(S), "derived_from": idp("src"), "license_note": t(S)}, ()),
  "episode": schema("episode", "ep", ["series", "season", "number", "title"], {
      "series": idp("ser"), "season": idp("sea"), "number": t(I), "overall_number": nullable(I), "production_code": nullable(S), "title": t(S),
-     "air_date": t(S), "directors": arr(t(S)), "writers": arr(t(S)), "story": idp("story"), "stub": t("boolean")}),
+     "air_date": t(S), "directors": arr(t(S)), "writers": arr(t(S)), "story": idp("story"), "stub": t("boolean"),
+     # v0.4: katalog (doplnkove); redakcni stav se nepise sem, pocita ho build do coverage manifestu
+     "synopsis": {"type": "string", "minLength": 40}, "viewers_us_m": {"type": "number", "minimum": 0}, "part": {"enum": [1, 2]}, "combined_with": idp("ep")}),
  "episode_version": schema("episode_version", "ver", ["episode", "type"], {
      "episode": idp("ep"), "type": {"enum": ["nbc", "dvd", "stream", "superfan", "deleted"]}, "platform": t(S), "runtime_min": nullable(I),
      "release_date": nullable(S), "assembled_by": idp("per"), "segment_map": arr({"type": "object"})}, ()),
  "character": schema("character", "chr", ["name"], {"name": t(S), "portrayed_by": idp("per"), "aliases": arr(t(S)),
-     "summary": t(S), "based_on": t(S), "billing": t(S)}, ()),
+     "summary": t(S), "based_on": t(S), "billing": t(S),
+     # v0.4: hloubka postavy
+     "personality": t(S), "career": t(S), "relations_text": t(S), "family": arr(t(S)), "signature": arr(t(S)), "hobbies": arr(t(S)),
+     "key_episodes": arr(idp("ep")), "gags": arr(idp("gag"))}, ()),
  "person": schema("person", "per", ["name"], {"name": t(S), "roles": arr({"type": "object"})}),
  "location": schema("location", "loc", ["name", "kind", "layer"], {
      "name": t(S), "parent": {"anyOf": [idp("loc"), {"type": "null"}]}, "kind": {"enum": ["building", "suite", "zone", "room", "pod", "workstation", "exterior", "offsite", "production_site"]},
@@ -92,7 +97,9 @@ SCHEMAS = {
  "collection": schema("collection", "col", ["title", "items"], {"title": t(S), "editorial": t(S), "items": arr({"type": "object", "required": ["ref"], "additionalProperties": False, "properties": {"ref": ANY_ID, "order": t(I), "text": t(S)}})}, ()),
  "music_track": schema("music_track", "mus", ["title"], {"title": t(S), "artist": t(S), "licensed": t("boolean")}),
  "cultural_reference": schema("cultural_reference", "ref", ["title"], {"title": t(S), "domain": t(S), "url": t(S)}),
- "event": schema("event", "evt", ["episode", "title", "layer"], {"episode": idp("ep"), "title": t(S), "participants": arr(idp("chr")), "location": idp("loc"), "objects": arr(idp("obj")), "timecode": TIME}),
+ "event": schema("event", "evt", ["episode", "title", "layer"], {"episode": idp("ep"), "title": t(S), "participants": arr(idp("chr")), "location": idp("loc"), "objects": arr(idp("obj")), "timecode": TIME,
+     # v0.4: episode = kde je udalost ukazana nebo odhalena; occurred_* = kdy nastala mimo obraz
+     "occurred_after": idp("ep"), "occurred_before": idp("ep"), "revealed_in": idp("ep"), "subjects": arr(ANY_ID)}),
  "employment": schema("employment", "emp", ["character", "org", "role", "valid_from"], {"character": idp("chr"), "org": idp("org"), "branch": idp("loc"), "role": t(S), "valid_from": idp("ep"), "valid_to": idp("ep")}),
  "location_state": schema("location_state", "lst", ["location", "attribute", "value", "valid_from"], {"location": idp("loc"), "attribute": t(S), "value": {}, "valid_from": idp("ep"), "valid_to": idp("ep")}),
 }

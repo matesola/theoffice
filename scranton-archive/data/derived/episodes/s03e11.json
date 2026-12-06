@@ -1,0 +1,61 @@
+{
+ "episode": {
+  "id": "ep:s03e11",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 11,
+  "overall_number": 39,
+  "title": "A Benihana Christmas",
+  "air_date": "2006-12-14",
+  "directors": [
+   "Harold Ramis"
+  ],
+  "writers": [
+   "Jennifer Celotta"
+  ],
+  "production_code": "3014",
+  "synopsis": "Carol se s Michaelem rozejde před cestou na Jamajku. Andy ho vezme do Benihany a přivedou servírky na večírek; Karen a Pam spojí svůj večírek s Angeliným a Michael si nakonec na Jamajku přece najde doprovod.",
+  "confidence": "B",
+  "viewers_us_m": 8.44,
+  "part": 2,
+  "combined_with": "ep:s03e10",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e11",
+  "episode": "ep:s03e11",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Carol se s Michaelem rozejde před cestou na Jamajku. Andy ho vezme do Benihany a přivedou servírky na večírek; Karen a Pam spojí svůj večírek s Angeliným a Michael si nakonec na Jamajku přece najde doprovod.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:andy-bernard",
+   "chr:carol-stills",
+   "chr:karen-filippelli",
+   "chr:michael-scott",
+   "chr:pam-beesly"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.44
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

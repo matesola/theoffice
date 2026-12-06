@@ -1,0 +1,58 @@
+{
+ "episode": {
+  "id": "ep:s03e22",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 22,
+  "overall_number": 50,
+  "title": "Women's Appreciation",
+  "air_date": "2007-05-03",
+  "directors": [
+   "Tucker Gates"
+  ],
+  "writers": [
+   "Gene Stupnitsky",
+   "Lee Eisenberg"
+  ],
+  "production_code": "3021",
+  "synopsis": "Phyllis se na parkovišti stane obětí exhibicionisty a Michael pořádá seminář pro ženy, které ho v obchodním centru přemluví k rozchodu s Jan. Nechá jí vzkaz a Jan přijede do kanceláře.",
+  "confidence": "B",
+  "viewers_us_m": 6.99,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e22",
+  "episode": "ep:s03e22",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Phyllis se na parkovišti stane obětí exhibicionisty a Michael pořádá seminář pro ženy, které ho v obchodním centru přemluví k rozchodu s Jan. Nechá jí vzkaz a Jan přijede do kanceláře.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:jan-levinson",
+   "chr:michael-scott",
+   "chr:phyllis-lapin"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 6.99
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

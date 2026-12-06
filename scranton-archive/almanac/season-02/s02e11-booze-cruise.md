@@ -11,6 +11,7 @@
 | Režie | Ken Kwapis |
 | Scénář | Greg Daniels |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 8,7 |
 
 ## Verze
 
@@ -78,11 +79,11 @@ Michael Scott (`chr:michael-scott`), Dwight Schrute (`chr:dwight-schrute`), Jim 
 
 - Natáčelo se na skutečné lodi v přístavu Long Beach tři dny (dva u mola, jeden na vodě), od odpoledne do zhruba páté ráno. *(production, A · ověření C)* [src:062 · pod 00:11:38]
 - Podle hostitelek první epizoda vysílaná ve čtvrtek večer. *(production, A · ověření C)* [src:062 · pod 00:01:15]
-- Skutečný kapitán lodi potíral Jenně olejem místa za ušima proti mořské nemoci. *(production, B)* [src:062 · pod 00:41:36]
-- Kent Zbornak natáčel celkový záběr lodi z člunu. *(production, B)* [src:062 · pod 01:01:35] · `per:kent-zbornak`
-- Jeden z komparzistů během natáčení skočil z lodi. *(production, B)* [src:062 · pod 01:13:28]
-- Podle Wikipedie se točilo v noci od 18 do 6 hodin; Office Ladies mluví o začátku odpoledne a konci kolem páté ráno. *(production, X)* [src:090] [src:062] · `cnf:booze-cruise-shoot-hours`
-- Datum natáčení: Greg Daniels uvádí leden, Jenna Fischer prosinec 2005. *(production, X)* [src:062 · pod 00:27:08] [src:062 · pod 00:38:24] · `cnf:booze-cruise-shoot-date`
+- Skutečný kapitán lodi potíral Jenně olejem místa za ušima proti mořské nemoci. *(production, A · ověření C)* [src:062 · pod 00:41:36]
+- Kent Zbornak natočil celkový záběr lodi sám z člunu Zodiac. *(production, A · ověření C)* [src:062 · pod 01:01:35] · `per:kent-zbornak`
+- Jeden muž mimo obsazení Dunder Mifflin vyskočil oknem do ledové vody; nebylo to na záběru a vylovili ho. *(production, B · ověření P)* [src:062 · pod 01:13:28]
+- Podle Angelina deníku začínalo natáčení ve 14:30 a končilo kolem 5:00; Wikipedia uvádí 18:00 až 6:00. *(production, A · ověření C)* [src:090] [src:062 · pod 00:12:29] · `cnf:booze-cruise-shoot-hours`
+- Natáčelo se v prosinci 2005 (Jenna Fischer). Leden, o kterém mluví Greg Daniels, je čas děje epizody, ne natáčení. (Opraveno: v0.3 to vedlo jako rozpor.) *(production, B · ověření X)* [src:062 · pod 00:38:24] [src:062 · pod 00:38:24] · `cnf:booze-cruise-shoot-date`
 
 ## Set a kancelář
 
@@ -91,7 +92,7 @@ Michael Scott (`chr:michael-scott`), Dwight Schrute (`chr:dwight-schrute`), Jim 
 ## Rekvizity (zákulisí)
 
 - Dwightovy věci v automatu: rámeček s fotkou Rainnových příbuzných, bobblehead hráče Phillies (v přepisu trenér i chytač); Jim pak dává Dwightovi pytlík niklů. *(production, B · ověření P)* [src:062 · pod 00:28:08]
-- Falešné zvratky byly z minestrony. *(production, B)* [src:062 · pod 00:40:45]
+- Na falešné zvratky byla na výběr krémová houbová polévka a minestrone; Angela zvolila minestrone. *(production, B · ověření P)* [src:062 · pod 00:40:45]
 
 ## Improvizace
 
@@ -123,12 +124,12 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 - Amy Adams (Katy) se objevuje naposledy, ještě před nominací na Oscara. *(production, A · ověření C)* [src:062 · pod 00:03:58]
 - Brenda Withers a Mindy Kaling tvořily před The Office autorskou dvojici. *(production, B · ověření P)* [src:062 · pod 00:09:42]
-- Rob Riggle (kapitán Jack) je veterán námořní pěchoty USA. *(production, B)* [src:062 · pod 00:05:18] · `per:rob-riggle, chr:captain-jack`
+- Rob Riggle (kapitán Jack) je veterán námořní pěchoty USA. *(production, A · ověření C)* [src:062 · pod 00:05:18] · `per:rob-riggle, chr:captain-jack`
 
 ## Vznik scénáře
 
 - Michaelova rada Jimovi vychází podle Grega Danielse z Churchillova projevu. *(production, A · ověření C)* [src:062 · pod 01:15:33]
-- Greg Daniels chtěl touto epizodou udělat Michaela sympatičtějším. *(production, B)* [src:062 · pod 01:15:33] · `per:greg-daniels`
+- Greg Daniels chtěl touto epizodou udělat Michaela sympatičtějším. *(production, A · ověření C)* [src:062 · pod 01:15:33] · `per:greg-daniels`
 
 ## Kontinuita
 
@@ -140,9 +141,9 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Rozpory
 
-**Kdy se natáčela Booze Cruise** (`cnf:booze-cruise-shoot-date`, open)
+**Kdy se natáčela Booze Cruise** (`cnf:booze-cruise-shoot-date`, resolved)
 
-- [src:062] leden (Greg Daniels, pod 00:27:08)
+- [src:062] leden (Greg Daniels; čas děje, ne natáčení)
 - [src:062] prosinec 2005 (Jenna Fischer, pod 00:38:24)
 
 **Rozsah natáčecí noci Booze Cruise** (`cnf:booze-cruise-shoot-hours`, open)
@@ -152,7 +153,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Otevřené otázky
 
-- Kdy se Booze Cruise natáčela a v kolik hodin (cnf:booze-cruise-shoot-date, cnf:booze-cruise-shoot-hours).
+- Rozsah natáčecí noci: Wikipedia 18 až 6 h, deník Angely 14:30 až 5 h (cnf:booze-cruise-shoot-hours).
 
 ## Zdroje
 

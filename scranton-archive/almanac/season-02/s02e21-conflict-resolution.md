@@ -11,6 +11,7 @@
 | Režie | Charles McDougall |
 | Scénář | Greg Daniels |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 7,4 |
 
 ## Verze
 

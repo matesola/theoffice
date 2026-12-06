@@ -1,6 +1,20 @@
-# THE OFFICE ATLAS · Scranton Archive v0.3
+# THE OFFICE ATLAS · Scranton Archive v0.4
 
 Produkční a znalostní podklad pro autorský almanach The Office Atlas (studio MATESOLA). Bez frontendu a bez finálních 3D modelů.
+
+## Novinky Work Order 005 (v0.4)
+
+| Deliverable | Kde |
+|---|---|
+| Complete Episode Catalog (201 epizod) | `catalog/README.md`, `data/derived/catalog.json` |
+| Season 3 Almanac | `almanac/season-03/README.md` |
+| Character Chronology Audit | `reports/character-chronology-audit.md` |
+| Expanded Thematic Collections (12) | `collections/README.md` |
+| Editorial Coverage Manifest | `data/derived/coverage-manifest.json`, `reports/editorial-coverage.md` |
+| Validation Report | `reports/validation-report.md` |
+| Changelog, Open Questions & Blockers | `CHANGELOG.md`, `reports/open-questions-and-blockers.md` |
+
+Pro frontend: dokončený obsah je ten, který má v manifestu `frontend_complete: true`. Vše ostatní je pracovní archiv.
 
 ## Novinky Work Order 004 (v0.3)
 
@@ -43,7 +57,7 @@ Jistota A až X a vrstvy canon / production / trivia / theory / interpretation v
 pip install jsonschema
 python3 -I data-contract/tools/schemas_src.py
 # authoring (jen při změně obsahu): author_v02.py, pak author_v03.py, pak v03_i18n.py
-python3 -I data-contract/authoring/author_v02.py . && python3 -I data-contract/authoring/author_v03.py . && python3 -I data-contract/authoring/v03_i18n.py .
+python3 -I data-contract/authoring/author_v02.py . && python3 -I data-contract/authoring/author_v03.py . && python3 -I data-contract/authoring/author_v04.py . && python3 -I data-contract/authoring/v03_i18n.py .
 python3 -I data-contract/tools/validate.py . --report reports/validation-report.md
 python3 -I data-contract/tools/build.py .
 python3 -I visual-reconstruction/tools/render_floorplan.py .

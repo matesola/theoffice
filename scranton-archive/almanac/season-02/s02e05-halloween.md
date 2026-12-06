@@ -11,6 +11,7 @@
 | Režie | Paul Feig |
 | Scénář | Greg Daniels |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 8,0 |
 
 ## Verze
 
@@ -107,7 +108,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Hudba
 
-- Creed Bratton je autorem a interpretem úvodní znělky Office Ladies Rubber Tree; v podcastu pustil ukázku své písně The Ride. *(trivia, B)* [src:056 · pod 00:46:51]
+- Creed Bratton je autorem a interpretem úvodní znělky Office Ladies Rubber Tree; v podcastu pustil ukázku své písně The Ride. *(trivia, A · ověření C)* [src:056 · pod 00:46:51]
 
 ## Kulturní reference
 

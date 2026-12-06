@@ -16,58 +16,59 @@ Varování: 0
 8. Časová konzistence `valid_from` ≤ `valid_to` podle vysílacího pořadí (obsazení, umístění, zaměstnání, vztahy, stavy lokací, layouty).
 9. Ověření anotací (v0.3): status C vyžaduje jistotu A (varování), P a X nesmí mít A, ověřovací zdroj musí být v evidence.
 10. Lokalizační overlay (v0.3): schéma, existence `ref` a textového pole, jedinečnost, aktuálnost `source_hash` (varování), typografie.
+11. Události (v0.4): `occurred_after` ≤ `occurred_before` ≤ epizoda odhalení. Katalog: celkové pořadí 1..N souvislé, `combined_with` oboustranné.
 
 ## Počty záznamů
 
 | Soubor | Záznamů |
 |---|---|
-| annotations.jsonl | 416 |
+| annotations.jsonl | 455 |
 | appearances.jsonl | 94 |
-| characters.jsonl | 65 |
-| claims.jsonl | 67 |
-| collections.jsonl | 4 |
-| conflicts.jsonl | 10 |
-| employment.jsonl | 14 |
-| episode_content.jsonl | 28 |
+| characters.jsonl | 79 |
+| claims.jsonl | 72 |
+| collections.jsonl | 12 |
+| conflicts.jsonl | 15 |
+| employment.jsonl | 33 |
+| episode_content.jsonl | 53 |
 | episode_versions.jsonl | 72 |
-| episodes.jsonl | 64 |
-| events.jsonl | 32 |
+| episodes.jsonl | 201 |
+| events.jsonl | 104 |
 | gags.jsonl | 31 |
 | gold.jsonl | 1 |
 | i18n:data/i18n/en/characters.jsonl | 4 |
 | i18n:data/i18n/en/collections.jsonl | 8 |
-| layouts.jsonl | 2 |
-| location_states.jsonl | 5 |
+| layouts.jsonl | 4 |
+| location_states.jsonl | 8 |
 | locations.jsonl | 68 |
 | objects.jsonl | 120 |
-| occupancy.jsonl | 17 |
-| people.jsonl | 60 |
+| occupancy.jsonl | 19 |
+| people.jsonl | 61 |
 | placements.jsonl | 16 |
-| relations.jsonl | 82 |
+| relations.jsonl | 96 |
 | scene:spatial-model-s02.json | 16 |
 | seasons.jsonl | 9 |
 | series.jsonl | 1 |
-| sources.jsonl | 120 |
+| sources.jsonl | 149 |
 | webisode_series.jsonl | 6 |
 
 ## Rozložení jistoty
 
 | Jistota | Počet |
 |---|---|
-| A | 279 |
-| B | 739 |
-| C | 132 |
+| A | 344 |
+| B | 1001 |
+| C | 134 |
 | D | 17 |
-| X | 9 |
+| X | 7 |
 
 ## Rozložení vrstev
 
 | Vrstva | Počet |
 |---|---|
-| canon | 317 |
-| interpretation | 78 |
-| production | 381 |
-| trivia | 16 |
+| canon | 435 |
+| interpretation | 111 |
+| production | 416 |
+| trivia | 19 |
 
 ## Pokrytí S2 anotacemi
 
@@ -100,10 +101,10 @@ Varování: 0
 
 | Stav | Počet |
 |---|---|
-| C | 225 |
-| P | 37 |
-| X | 2 |
-| neověřeno | 107 |
+| C | 252 |
+| P | 48 |
+| X | 3 |
+| neověřeno | 68 |
 
 C potvrzeno, P částečně (text opraven), X v rozporu (text opraven), N nenalezeno.
 

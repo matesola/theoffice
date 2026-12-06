@@ -11,6 +11,7 @@
 | Režie | Ken Whittingham |
 | Scénář | Paul Lieberstein |
 | Jistota metadat | B [src:106] [src:105] |
+| Diváci USA (mil.) | 5,83 |
 
 ## Verze
 
@@ -46,20 +47,20 @@ Nedoloženo.
 
 ## Produkce
 
-- Natočena jako šestá, tedy poslední epizoda S1, i když se vysílala jako třetí. *(production, B)* [src:108]
+- Natočena jako šestá, tedy poslední epizoda S1, i když se vysílala jako třetí. *(production, A · ověření C)* [src:108]
 
 ## Set a kancelář
 
-- Cedulka na okně konferenční místnosti odkazuje na Garethovu linku z britské verze. *(production, B)* [src:108]
+- Cedulka na okně konferenční místnosti odkazuje na Garethovu linku z britské verze. *(production, A · ověření C)* [src:108]
 
 ## Rekvizity (zákulisí)
 
-- Na Jimově stole stojí panenka E.T. *(production, B)* [src:108 · ep ~14:35] · `chr:jim-halpert`
+- Na Jimově stole stojí panenka E.T. *(production, A · ověření C)* [src:108 · ep ~14:35] · `chr:jim-halpert`
 
 ## Improvizace
 
-- Rozhovor v účtárně byl improvizovaný; kameraman Matt Sohn navrhl ho zkrátit. *(production, B)* [src:108]
-- Nemoc hot dog fingers vymyslel Kevin Isola, Rainnův kamarád na návštěvě; improvizovaná byla i Rainnova replika o vagíně. *(production, B)* [src:108] · `per:rainn-wilson`
+- Rozhovor v účtárně byl improvizovaný; kameraman Matt Sohn navrhl ho zkrátit. *(production, A · ověření C)* [src:108]
+- Nemoc hot dog fingers vymyslel Kevin Isola, Rainnův kamarád na návštěvě; improvizovaná byla i Rainnova replika o vagíně. *(production, A · ověření C)* [src:108] · `per:rainn-wilson`
 
 ## Vystřižené scény
 
@@ -83,7 +84,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Obsazení a hosté
 
-- Creedův hlas v telefonu je jeho první mluvená role; první skutečnou repliku improvizoval už v Diversity Day. *(production, B)* [src:108] · `chr:creed-bratton`
+- Creedova první replika vůbec padla v Diversity Day (improvizovaná); hlas v telefonu v Health Care byl až druhý. *(production, B · ověření P)* [src:108] · `chr:creed-bratton`
 
 ## Vznik scénáře
 
@@ -91,7 +92,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Kontinuita
 
-- Devon a Creed jsou tu poprvé vidět u svých stolů. *(canon, B)* [src:108] · `chr:devon-white, chr:creed-bratton`
+- Devon a Creed jsou tu poprvé vidět u svých stolů. *(canon, A · ověření C)* [src:108] · `chr:devon-white, chr:creed-bratton`
 
 ## Trivia
 

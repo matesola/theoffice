@@ -1,0 +1,64 @@
+{
+ "episode": {
+  "id": "ep:s03e25",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 25,
+  "overall_number": 53,
+  "title": "The Job",
+  "air_date": "2007-05-17",
+  "directors": [
+   "Ken Kwapis"
+  ],
+  "writers": [
+   "Paul Lieberstein",
+   "Michael Schur"
+  ],
+  "production_code": "3024",
+  "synopsis": "Michael, Jim a Karen jdou na pohovor do New Yorku na místo uvolněné po propuštění Jan. Michael jmenuje Dwighta nástupcem, místo ale dostane Ryan; Jim se vrátí a pozve Pam na večeři.",
+  "confidence": "B",
+  "viewers_us_m": 7.88,
+  "part": 2,
+  "combined_with": "ep:s03e24",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e25",
+  "episode": "ep:s03e25",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Michael, Jim a Karen jdou na pohovor do New Yorku na místo uvolněné po propuštění Jan. Michael jmenuje Dwighta nástupcem, místo ale dostane Ryan; Jim se vrátí a pozve Pam na večeři.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:dwight-schrute",
+   "chr:jan-levinson",
+   "chr:jim-halpert",
+   "chr:karen-filippelli",
+   "chr:michael-scott",
+   "chr:pam-beesly",
+   "chr:ryan-howard"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 7.88
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

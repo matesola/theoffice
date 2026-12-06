@@ -19,7 +19,8 @@
     "source": "src:001"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 9.7
  },
  "versions": [
   {
@@ -346,7 +347,7 @@
    "id": "ann:s02e10.012",
    "episode": "ep:s02e10",
    "kind": "music",
-   "text": "Christmas in Hollis (Run DMC) zazní jen ve vystřižené scéně, kde ji Kevin zpívá; Office Ladies o té scéně mluví jako o Kevinově rapu. Ve vysílané verzi skladba není.",
+   "text": "Ve vystřižené scéně Kevin rapuje část písně (Office Ladies); podle Wikipedie jde o Christmas in Hollis od Run DMC. Ve vysílané verzi skladba není.",
    "layer": "canon",
    "confidence": "B",
    "evidence": [
@@ -354,9 +355,16 @@
      "source": "src:084"
     },
     {
-     "source": "src:061"
+     "source": "src:061",
+     "locator": "pod 01:11:09"
     }
-   ]
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:061",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e10.013",

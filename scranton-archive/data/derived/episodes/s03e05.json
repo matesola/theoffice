@@ -1,0 +1,59 @@
+{
+ "episode": {
+  "id": "ep:s03e05",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 5,
+  "overall_number": 33,
+  "title": "Initiation",
+  "air_date": "2006-10-19",
+  "directors": [
+   "Randall Einhorn"
+  ],
+  "writers": [
+   "B. J. Novak"
+  ],
+  "production_code": "3005",
+  "synopsis": "Dwight vezme Ryana na řepnou farmu k zasvěcení před první obchodní schůzkou, kterou Ryan pokazí. Jan pověří Pam dokumentovat Michaelův den, který stráví čekáním na pretzel zdarma.",
+  "confidence": "B",
+  "viewers_us_m": 8.46,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e05",
+  "episode": "ep:s03e05",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Dwight vezme Ryana na řepnou farmu k zasvěcení před první obchodní schůzkou, kterou Ryan pokazí. Jan pověří Pam dokumentovat Michaelův den, který stráví čekáním na pretzel zdarma.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:dwight-schrute",
+   "chr:jan-levinson",
+   "chr:michael-scott",
+   "chr:pam-beesly",
+   "chr:ryan-howard"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.46
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

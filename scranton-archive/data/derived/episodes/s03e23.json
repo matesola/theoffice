@@ -1,0 +1,59 @@
+{
+ "episode": {
+  "id": "ep:s03e23",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 23,
+  "overall_number": 51,
+  "title": "Beach Games",
+  "air_date": "2007-05-10",
+  "directors": [
+   "Harold Ramis"
+  ],
+  "writers": [
+   "Jennifer Celotta",
+   "Greg Daniels"
+  ],
+  "production_code": "3022",
+  "synopsis": "David Wallace řekne Michaelovi, že je kandidátem na místo v New Yorku, a Michael vybírá nástupce v plážových hrách. Pam řekne Jimovi, že kvůli němu zrušila svatbu.",
+  "confidence": "B",
+  "viewers_us_m": 7.17,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e23",
+  "episode": "ep:s03e23",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "David Wallace řekne Michaelovi, že je kandidátem na místo v New Yorku, a Michael vybírá nástupce v plážových hrách. Pam řekne Jimovi, že kvůli němu zrušila svatbu.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:david-wallace",
+   "chr:jim-halpert",
+   "chr:michael-scott",
+   "chr:pam-beesly"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 7.17
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

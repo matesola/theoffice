@@ -1,0 +1,58 @@
+{
+ "episode": {
+  "id": "ep:s03e17",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 17,
+  "overall_number": 45,
+  "title": "Business School",
+  "air_date": "2007-02-15",
+  "directors": [
+   "Joss Whedon"
+  ],
+  "writers": [
+   "Brent Forrester"
+  ],
+  "production_code": "3017",
+  "synopsis": "Ryan pozve Michaela přednášet na obchodní škole a představí ho jako neschopného manažera. Dwight loví v kanceláři netopýra a Michael dorazí pozdě na Paminu výstavu a koupí její obraz.",
+  "confidence": "B",
+  "viewers_us_m": 8.84,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e17",
+  "episode": "ep:s03e17",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Ryan pozve Michaela přednášet na obchodní škole a představí ho jako neschopného manažera. Dwight loví v kanceláři netopýra a Michael dorazí pozdě na Paminu výstavu a koupí její obraz.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:dwight-schrute",
+   "chr:michael-scott",
+   "chr:pam-beesly",
+   "chr:ryan-howard"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.84
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

@@ -22,7 +22,8 @@
     "source": "src:105"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 11.23
  },
  "versions": [
   {
@@ -69,14 +70,20 @@
    "kind": "prop",
    "text": "Kreslený vtip na polici za Jimovou hlavou na konci pilotu: hostitelky neznají původ a tipují, že ho tam přilepil někdo od rekvizit.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:112",
-     "locator": "pod 00:03:02"
+     "locator": "pod 00:04:42"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:112",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   }
  ],
  "relations": []

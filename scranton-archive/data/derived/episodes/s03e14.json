@@ -1,0 +1,66 @@
+{
+ "episode": {
+  "id": "ep:s03e14",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 14,
+  "overall_number": 42,
+  "title": "The Return",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:105"
+   },
+   {
+    "source": "src:121"
+   }
+  ],
+  "air_date": "2007-01-18",
+  "directors": [
+   "Greg Daniels"
+  ],
+  "writers": [
+   "Lee Eisenberg",
+   "Gene Stupnitsky",
+   "Michael Schur"
+  ],
+  "production_code": "3013",
+  "synopsis": "Oscar se vrací a Michael pořádá mexický večírek; Jim a Pam vyvedou Andymu žert s telefonem a Andy prorazí zeď. Michael přivede Dwighta zpět ze Staples a Jim přizná Karen city k Pam.",
+  "viewers_us_m": 9.32
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e14",
+  "episode": "ep:s03e14",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Oscar se vrací a Michael pořádá mexický večírek; Jim a Pam vyvedou Andymu žert s telefonem a Andy prorazí zeď. Michael přivede Dwighta zpět ze Staples a Jim přizná Karen city k Pam.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:andy-bernard",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:karen-filippelli",
+   "chr:michael-scott",
+   "chr:oscar-martinez",
+   "chr:pam-beesly"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 9.32
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

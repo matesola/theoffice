@@ -19,7 +19,8 @@
     "source": "src:001"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 7.7
  },
  "versions": [
   {
@@ -175,13 +176,19 @@
    "kind": "production",
    "text": "Polibek v kanceláři: šero, prázdný set, jen kamera z kuchyňky, jeden nepřerušený záběr; tři takes, Daniels vybral poslední (komentář DVD).",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:072",
      "locator": "pod 01:23:43"
     }
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.004",
@@ -189,13 +196,19 @@
    "kind": "production",
    "text": "Pamin telefonát s matkou: na druhé straně nikdo nebyl, Jenna text vymyslela.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:072",
-     "locator": "pod 01:27:58"
+     "locator": "pod 01:28:17"
     }
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.005",
@@ -226,19 +239,25 @@
    "id": "ann:s02e22.006",
    "episode": "ep:s02e22",
    "kind": "set",
-   "text": "Na recepci přibyla nová květina v květináči.",
+   "text": "Na recepci přibyla nová žlutě kvetoucí květina v květináči.",
    "layer": "production",
-   "confidence": "C",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:072",
-     "locator": "ep ~3:01"
+     "locator": "pod 00:03:01"
     }
    ],
    "timecode": {
     "version": "ver:unknown",
     "raw": "ep ~3:01",
     "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
    }
   },
   {
@@ -362,16 +381,22 @@
    "kind": "casting",
    "text": "Podle komentáře DVD se v této epizodě Melora Hardin a David Denman stali stálými členy obsazení.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:072",
-     "locator": "pod 01:30:48"
+     "locator": "pod 01:30:58"
     }
    ],
    "subjects": [
     "cnf:ensemble-promotion"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.013",
@@ -379,17 +404,23 @@
    "kind": "continuity",
    "text": "Angela dala Rainnovi asi třináct facek, zarudlá tvář je vidět.",
    "layer": "canon",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:072",
-     "locator": "ep ~18:51"
+     "locator": "pod 00:18:51"
     }
    ],
    "timecode": {
     "version": "ver:unknown",
     "raw": "ep ~18:51",
     "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
    }
   },
   {
@@ -411,7 +442,7 @@
    "kind": "production",
    "text": "Polibek se točil večer před scénou na parkovišti; noční exteriéry se šetřily na pátek.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:085",
@@ -421,7 +452,13 @@
    "added": "2026-12-06",
    "subjects": [
     "per:ken-kwapis"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.016",
@@ -429,7 +466,7 @@
    "kind": "production",
    "text": "Kwapis herce záměrně držel v nejistotě.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:085",
@@ -439,25 +476,37 @@
    "added": "2026-12-06",
    "subjects": [
     "per:ken-kwapis"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.017",
    "episode": "ep:s02e22",
    "kind": "production",
-   "text": "Randall Einhorn byl proti druhé kameře při polibku: kamera má být Pam.",
+   "text": "Randall Einhorn byl proti druhé kameře při polibku; záběr má diváka postavit do Paminy pozice.",
    "layer": "production",
    "confidence": "B",
    "evidence": [
     {
      "source": "src:085",
-     "locator": "pod 00:53:47"
+     "locator": "pod 00:55:44"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "per:randall-einhorn"
-   ]
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.018",
@@ -465,14 +514,20 @@
    "kind": "production",
    "text": "Pamina reakce se v létě přetáčela.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:085",
      "locator": "pod 00:55:49"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.019",
@@ -480,7 +535,7 @@
    "kind": "continuity",
    "text": "Úvod Gay Witch Hunt (S3) scénu znovu vytvořil.",
    "layer": "canon",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:085",
@@ -490,13 +545,19 @@
    "added": "2026-12-06",
    "subjects": [
     "ep:s03e01"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.020",
    "episode": "ep:s02e22",
    "kind": "production",
-   "text": "Jan a Jim opření o auto byli naaranžováni.",
+   "text": "Opření Jan a Jima o auto možná nebylo naaranžované; Kwapis připouští, že na něj herci přišli sami.",
    "layer": "production",
    "confidence": "B",
    "evidence": [
@@ -505,7 +566,13 @@
      "locator": "pod 00:45:20"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "P",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.021",
@@ -513,7 +580,7 @@
    "kind": "production",
    "text": "Melora Hardin zvedla tašku na Kwapisův pokyn.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:085",
@@ -523,7 +590,13 @@
    "added": "2026-12-06",
    "subjects": [
     "per:melora-hardin"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.022",
@@ -531,7 +604,7 @@
    "kind": "improv",
    "text": "Steve si odchod ze záběru naaranžoval sám.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:085",
@@ -541,7 +614,13 @@
    "added": "2026-12-06",
    "subjects": [
     "per:steve-carell"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.023",
@@ -549,32 +628,44 @@
    "kind": "improv",
    "text": "Creed měl žetony v rukávu a domluvený signál rukou.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:085",
-     "locator": "pod 00:50:22"
+     "locator": "pod 00:49:38"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "chr:creed-bratton"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.024",
    "episode": "ep:s02e22",
    "kind": "production",
-   "text": "Kwapis hercům nedával značky na podlaze.",
+   "text": "Kwapis hercům obvykle nedával značky na podlaze; kvůli světlu se ale použít mohly.",
    "layer": "production",
    "confidence": "B",
    "evidence": [
     {
      "source": "src:085",
-     "locator": "pod 00:29:08"
+     "locator": "pod 00:30:22"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "P",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.025",
@@ -582,17 +673,23 @@
    "kind": "trivia",
    "text": "Postřeh fanouška: večírek pořádá Scranton Business Park.",
    "layer": "trivia",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:085",
-     "locator": "pod 00:03:10"
+     "locator": "pod 00:02:49"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "loc:scranton-business-park"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:085",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e22.026",

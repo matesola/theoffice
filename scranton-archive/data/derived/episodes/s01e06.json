@@ -22,7 +22,8 @@
     "source": "src:105"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 4.83
  },
  "versions": [
   {
@@ -69,7 +70,7 @@
    "kind": "writing",
    "text": "První epizoda Mindy Kaling; celkem jich napsala 22.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:110",
@@ -79,7 +80,13 @@
    "added": "2026-12-06",
    "subjects": [
     "per:mindy-kaling"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.002",
@@ -87,14 +94,20 @@
    "kind": "writing",
    "text": "Pracovní název Purse Girl, první verze měla 39 stran.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:110",
      "locator": "pod 00:03:26"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.003",
@@ -102,7 +115,7 @@
    "kind": "casting",
    "text": "Amy Adams točila ještě před premiérou filmu Junebug a později se vrátila ve dvou epizodách.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:110",
@@ -113,7 +126,13 @@
    "subjects": [
     "per:amy-adams",
     "chr:katy-moore"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.004",
@@ -121,17 +140,23 @@
    "kind": "casting",
    "text": "Roli Katy nejdřív celý den hrála jiná herečka, která nesedla; nahradila ji Amy Adams.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:111",
-     "locator": "pod ~00:02:26"
+     "locator": "pod 00:02:26"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "chr:katy-moore"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:111",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.005",
@@ -139,17 +164,23 @@
    "kind": "prop",
    "text": "Kabelky koupil Phil Shea v centru Los Angeles; Angela věří, že se kvůli rozpočtu vracely.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:110",
-     "locator": "pod 00:17:05"
+     "locator": "pod 00:17:12"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "per:phil-shea"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.006",
@@ -157,14 +188,20 @@
    "kind": "prop",
    "text": "Kávovar byl zapůjčen od Starbucks a vrácen.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:110",
      "locator": "pod 00:49:37"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.007",
@@ -172,7 +209,7 @@
    "kind": "prop",
    "text": "Panenka E.T. na Jimově stole zůstává nevysvětlená.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:110",
@@ -182,7 +219,13 @@
    "added": "2026-12-06",
    "subjects": [
     "chr:jim-halpert"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.008",
@@ -190,17 +233,23 @@
    "kind": "improv",
    "text": "Scéna, kdy Jim a Pam komentují dění, byla improvizovaná, nápad Johna Krasinského.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:110",
-     "locator": "pod 00:35:00"
+     "locator": "pod 00:34:55"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "per:john-krasinski"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.009",
@@ -208,17 +257,23 @@
    "kind": "improv",
    "text": "Angela improvizovala repliku o šedé, tmavě šedé a antracitové.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:110",
-     "locator": "pod 00:41:29"
+     "locator": "pod 00:41:27"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "per:angela-kinsey"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.010",
@@ -226,14 +281,20 @@
    "kind": "writing",
    "text": "Scéna, kdy Ryan myje Michaelovo auto, byla ve scénáři.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:110",
      "locator": "pod 00:42:29"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.011",
@@ -251,7 +312,13 @@
    "added": "2026-12-06",
    "subjects": [
     "loc:prod.century-studio"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.012",
@@ -259,7 +326,7 @@
    "kind": "continuity",
    "text": "V montáži mluvících hlav je jako Meredith jiná herečka (Henriette) ze záběrů pilotu před příchodem Kate Flannery.",
    "layer": "canon",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:110",
@@ -269,7 +336,13 @@
    "added": "2026-12-06",
    "subjects": [
     "chr:meredith-palmer"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:110",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.013",
@@ -277,28 +350,41 @@
    "kind": "superfan",
    "text": "Superfan verze přidává delší improvizaci Amy Adams na recepci, Dwighta a Kevina zírající na Katy, schůzku na chodbě, Michaelův rýpanec do Tobyho, Dwighta kupujícího kabelku, vyzváněcí tón Mambo No. 5 a Michaelovu mluvící hlavu o mapách.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:111",
-     "locator": "pod ~00:20:58"
+     "locator": "pod 00:07:52"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:111",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.014",
    "episode": "ep:s01e06",
    "kind": "set",
-   "text": "Za Dwightem visí obraz Mount Rushmore a v Michaelově kanceláři chybí příborník známý z pozdějších řad.",
+   "text": "Za Dwightem visí obraz Mount Rushmore a v Michaelově kanceláři v S1 chybí příborník.",
    "layer": "production",
    "confidence": "B",
    "evidence": [
     {
-     "source": "src:111"
+     "source": "src:111",
+     "locator": "pod 00:12:41"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "P",
+    "against": "src:111",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e06.015",
@@ -306,16 +392,23 @@
    "kind": "set",
    "text": "Chodba za konferenční místností byla skutečný prostor budovy.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
-     "source": "src:111"
+     "source": "src:111",
+     "locator": "pod 00:21:34"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "loc:prod.century-studio"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:111",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   }
  ],
  "relations": []

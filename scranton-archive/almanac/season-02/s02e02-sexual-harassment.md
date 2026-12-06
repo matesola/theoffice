@@ -11,6 +11,7 @@
 | Režie | Ken Kwapis |
 | Scénář | B. J. Novak |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 7,13 |
 
 ## Verze
 

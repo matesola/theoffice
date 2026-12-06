@@ -1,0 +1,266 @@
+{
+ "episode": {
+  "id": "ep:s03e07",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 7,
+  "overall_number": 35,
+  "title": "Branch Closing",
+  "air_date": "2006-11-09",
+  "directors": [
+   "Tucker Gates"
+  ],
+  "writers": [
+   "Michael Schur"
+  ],
+  "production_code": "3007",
+  "synopsis": "Jan oznámí, že Scranton zanikne a připojí se ke Stamfordu. Michael a Dwight marně čekají u Davida Wallace; Josh odejde ke Staples, takže nakonec Scranton pohltí Stamford.",
+  "confidence": "B",
+  "viewers_us_m": 8.05,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e07",
+  "episode": "ep:s03e07",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   },
+   {
+    "source": "src:136"
+   }
+  ],
+  "summary": "Jan oznámí, že Scranton zanikne a připojí se ke Stamfordu. Michael a Dwight marně čekají u Davida Wallace; Josh odejde ke Staples, takže nakonec Scranton pohltí Stamford.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:david-wallace",
+   "chr:dwight-schrute",
+   "chr:jan-levinson",
+   "chr:josh-porter",
+   "chr:michael-scott"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-stamford"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.05,
+  "beats": [
+   {
+    "text": "Jan oznámí zánik Scrantonu; Michael a Dwight prosí Davida Wallace u něj doma.",
+    "source": "src:136",
+    "confidence": "B"
+   },
+   {
+    "text": "Josh Porter odchází ke Staples, Jan zavře Stamford a nabídne Jimovi místo čísla dvě ve Scrantonu; Jim navrhne, aby šla Karen s ním.",
+    "source": "src:136",
+    "confidence": "B"
+   }
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s03e07.001",
+   "episode": "ep:s03e07",
+   "kind": "production",
+   "text": "NBC odvysílala kratší verzi; delší producentská verze (asi 30 minut) byla první webovou exkluzivitou.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:03:14"
+    },
+    {
+     "source": "src:136"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e07.002",
+   "episode": "ep:s03e07",
+   "kind": "casting",
+   "text": "Charles Esten hrál Joshe v osmi epizodách, tato je poslední; s Rainnem se znal z nevydaného pilotu.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:42:13"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:josh-porter"
+   ]
+  },
+  {
+   "id": "ann:s03e07.003",
+   "episode": "ep:s03e07",
+   "kind": "improv",
+   "text": "Loučení v kuchyňce, kde se projeví Andyho vztek, navrhl Charles Esten.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:56:28"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:andy-bernard"
+   ]
+  },
+  {
+   "id": "ann:s03e07.004",
+   "episode": "ep:s03e07",
+   "kind": "prop",
+   "text": "Phyllisino pletení je jen rekvizita; košík s pletením stál u jejího stolu.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:18:51"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:phyllis-lapin"
+   ]
+  },
+  {
+   "id": "ann:s03e07.005",
+   "episode": "ep:s03e07",
+   "kind": "costume",
+   "text": "Pam má připínací nízký culík.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:14:54"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:pam-beesly"
+   ]
+  },
+  {
+   "id": "ann:s03e07.006",
+   "episode": "ep:s03e07",
+   "kind": "set",
+   "text": "Na tabuli je rýpnutí na Steva kvůli Emmy.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:22:21"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e07.007",
+   "episode": "ep:s03e07",
+   "kind": "production",
+   "text": "Dýně na place pocházely z natáčení v srpnu.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:39:01"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e07.008",
+   "episode": "ep:s03e07",
+   "kind": "production",
+   "text": "Dům Davida Wallace se natáčel v Pasadeně; rohožka nese písmeno H.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:39:44"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:david-wallace"
+   ]
+  },
+  {
+   "id": "ann:s03e07.009",
+   "episode": "ep:s03e07",
+   "kind": "improv",
+   "text": "Rozvedení názvu knihy vzniklo na place mezi Rainnem a Mikem Schurem; Michaelovo zavolání Tobyho nebylo ve scénáři.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:19:59"
+    },
+    {
+     "source": "src:139",
+     "locator": "pod 00:25:40"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e07.010",
+   "episode": "ep:s03e07",
+   "kind": "deleted",
+   "text": "Producentská verze vrací Meredithin slib, Creeda prodávajícího kancelářské vybavení a Dwighta prohledávajícího odpadky se psem.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:30:00"
+    },
+    {
+     "source": "src:136"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s03e07.011",
+   "episode": "ep:s03e07",
+   "kind": "production",
+   "text": "Smlouvy obsazení byly obnoveny na celou S3.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:139",
+     "locator": "pod 00:27:03"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": []
+}

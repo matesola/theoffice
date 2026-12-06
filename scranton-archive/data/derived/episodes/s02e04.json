@@ -19,7 +19,8 @@
     "source": "src:001"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 7.6
  },
  "versions": [
   {
@@ -204,12 +205,19 @@
    "kind": "set",
    "text": "Nad parkovištěm byl natažený tenký bílý difuzní textil od střechy k chodníku proti slunci a horku.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
-     "source": "src:074"
+     "source": "src:074",
+     "locator": "pod 00:40:51"
     }
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:074",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e04.006",
@@ -240,14 +248,21 @@
    "id": "ann:s02e04.007",
    "episode": "ep:s02e04",
    "kind": "prop",
-   "text": "Hasičská auta byla pronajatá (podle Kenta Zbornaka asi 5000 USD); hasiče hráli skuteční hasiči.",
+   "text": "Hasičská auta stála podle Kenta Zbornaka celkem asi 5 000 USD; zda hasiče hráli skuteční hasiči, přepis neříká.",
    "layer": "production",
    "confidence": "B",
    "evidence": [
     {
-     "source": "src:074"
+     "source": "src:074",
+     "locator": "pod 00:36:09"
     }
-   ]
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:074",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e04.008",
@@ -278,13 +293,20 @@
    "confidence": "A",
    "evidence": [
     {
-     "source": "src:074"
+     "source": "src:074",
+     "locator": "pod 01:02:46"
     },
     {
      "source": "src:055",
      "locator": "pod 00:39:08"
     }
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:074",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e04.010",
@@ -292,12 +314,19 @@
    "kind": "music",
    "text": "Dwightova píseň o Ryanovi je zpívaná na melodii We Didn't Start the Fire; protože se zpívá, stačila synchronizační práva (asi 5500 USD).",
    "layer": "canon",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
-     "source": "src:074"
+     "source": "src:074",
+     "locator": "pod 01:09:33"
     }
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:074",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e04.011",
@@ -325,12 +354,19 @@
    "kind": "improv",
    "text": "Angela improvizovala pokyny k evakuaci (paže u těla, bezpečnostní partner), ověřeno proti natáčecímu scénáři.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
-     "source": "src:074"
+     "source": "src:074",
+     "locator": "pod 00:26:26"
     }
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:074",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e04.013",
@@ -376,14 +412,21 @@
    "id": "ann:s02e04.015",
    "episode": "ep:s02e04",
    "kind": "superfan",
-   "text": "Superfan verze přidává asi deset minut: Ryanovo hodnocení, Michaelova pravidla 2 až 5, Dwight v kuchyni s Ryanem, Tobyho volby na ostrov, Pam líbá Roye a další.",
+   "text": "Superfan verze přidává podle hostitelek asi deset minut; jednotlivé přidané scény přepis nevyjmenovává.",
    "layer": "production",
    "confidence": "B",
    "evidence": [
     {
-     "source": "src:074"
+     "source": "src:074",
+     "locator": "pod 00:00:56"
     }
-   ]
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:074",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e04.016",
@@ -391,13 +434,19 @@
    "kind": "superfan",
    "text": "Kameraman Matt Stone viditelný v původní verzi (9:20) je v Superfan verzi (16:06) z obrazu odstraněn.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:074",
-     "locator": "ver nbc 9:20 / superfan 16:06"
+     "locator": "pod 00:50:12"
     }
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:074",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e04.017",

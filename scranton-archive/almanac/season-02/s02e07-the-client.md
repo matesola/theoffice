@@ -11,6 +11,7 @@
 | Režie | Greg Daniels |
 | Scénář | Paul Lieberstein |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 7,5 |
 
 ## Verze
 

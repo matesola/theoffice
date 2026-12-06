@@ -11,6 +11,7 @@
 | Režie | Ken Kwapis |
 | Scénář | B. J. Novak |
 | Jistota metadat | B [src:106] [src:105] |
+| Diváci USA (mil.) | 5,95 |
 
 ## Verze
 
@@ -50,17 +51,17 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Set a kancelář
 
-- Pam měla za stolem průmyslovou skartovačku velikosti kopírky; štáb se přel o její přesun a skoro se nepoužívala. *(production, B)* [src:107] · `chr:pam-beesly`
-- Ve skutečné kanceláři S1 nesměl štáb hýbat zdmi, okny ani nábytkem; přesunout šel jen fíkus. *(production, B)* [src:107] · `loc:prod.century-studio`
-- Konferenční stůl se pro scény odstraňoval, ale nikdy se neukáže, kam se uklízí; Angela tomu říká velká záhada. *(production, B)* [src:107]
-- Počítače neměly internet až do července 2006 a většina byla plastová maketa; skutečné měly v pilotu Jenna, John a Rainn. *(production, B)* [src:107]
+- Pam měla za stolem průmyslovou skartovačku velikosti kopírky; štáb se přel o její přesun a skoro se nepoužívala. *(production, A · ověření C)* [src:107] · `chr:pam-beesly`
+- Ve skutečné kanceláři S1 nesměl štáb hýbat zdmi, okny ani nábytkem; výjimkou byl fíkus a podle Angely i konferenční stůl. *(production, B · ověření P)* [src:107] · `loc:prod.century-studio`
+- Konferenční stůl se pro scény odstraňoval, ale nikdy se neukáže, kam se uklízí; Angela tomu říká velká záhada. *(production, A · ověření C)* [src:107]
+- Počítače neměly internet až do července 2006 a většina byla plastová maketa; skutečné měly v pilotu Jenna, John a Rainn. *(production, A · ověření C)* [src:107]
 
 ## Rekvizity (zákulisí)
 
-- V úvodním záběru je u Phyllisina stolu panenka Homera Simpsona jako pozdrav Grega Danielse. *(production, B)* [src:107] · `per:greg-daniels`
-- Na Kevinově přepážce visí žlutá pozvánka se sypáním, kterou nakreslila Angela. *(production, B)* [src:107 · ep 6:40] · `per:angela-kinsey`
-- Na dveřích Michaelovy kanceláře je přilepený neidentifikovaný kreslený vtip. *(production, B)* [src:107 · ep 8:30]
-- Rainn strčil do skartovačky falešnou platební kartu a skoro ji rozbil. *(production, B)* [src:107] · `per:rainn-wilson`
+- V úvodním záběru je u Phyllisina stolu panenka Homera Simpsona jako pozdrav Grega Danielse. *(production, A · ověření C)* [src:107] · `per:greg-daniels`
+- Na Kevinově přepážce visí žlutá pozvánka se sypáním, kterou nakreslila Angela. *(production, A · ověření C)* [src:107 · ep 6:40] · `per:angela-kinsey`
+- Na dveřích Michaelovy kanceláře je přilepený neidentifikovaný kreslený vtip. *(production, A · ověření C)* [src:107 · ep 8:30]
+- Rainn strčil do skartovačky falešnou platební kartu a skoro ji rozbil. *(production, A · ověření C)* [src:107] · `per:rainn-wilson`
 
 ## Improvizace
 
@@ -68,8 +69,8 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Vystřižené scény
 
-- Vystřiženo: Jim Dwightovi podstrčí kartičku s nápisem Dwight. *(production, B)* [src:107] · `gag:jim-pranks-dwight`
-- Vystřižen Pamin vtip se zkratkou incest. *(production, B)* [src:107]
+- Vystřiženo: Jim Dwightovi podstrčí kartičku s nápisem Dwight. *(production, A · ověření C)* [src:107] · `gag:jim-pranks-dwight`
+- Vystřižen Pamin vtip se zkratkou incest. *(production, A · ověření C)* [src:107]
 
 ## Superfan verze
 
@@ -93,7 +94,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Vznik scénáře
 
-- Kartičky na čele byly ve scénáři, ne improvizace. *(production, B)* [src:107]
+- Kartičky na čele byly ve scénáři, ne improvizace. *(production, A · ověření C)* [src:107]
 
 ## Kontinuita
 

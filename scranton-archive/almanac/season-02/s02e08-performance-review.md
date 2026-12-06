@@ -11,6 +11,7 @@
 | Režie | Paul Feig |
 | Scénář | Larry Wilmore |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 8,0 |
 
 ## Verze
 
@@ -88,7 +89,7 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 - Cedule obchodního parku: WB Jones Heating and Air (v přepisu Suite 110 i 120), Dunder Mifflin Suite 200, Vance Refrigeration Suite 210. *(canon, B · ověření P)* [src:059 · ep ~18:00]
 - Stěny setu jsou tenký sádrokarton; mechanismus výtahu (lanko) zůstává z prvního čtení neověřen. *(production, B · ověření P)* [src:059]
 - Schodiště vede nahoru do kanceláří scenáristů; střižny byly v chodbě u jeho paty. *(production, A · ověření C)* [src:059 · pod ~00:46:00]
-- Replika o tom, že dveře lze zamknout, s dodatkem Unless you're in the annex, potvrzuje zamykatelné dveře annexu. *(production, A)* [src:059] · `loc:dm-scranton.annex`
+- Přepis zmiňuje dveře a annex v souvislosti s replikou o výjimce pro annex; zda jde o zamykání, přepis neříká. *(production, B · ověření P)* [src:059 · pod 00:30:26] · `loc:dm-scranton.annex`
 
 ## Rekvizity (zákulisí)
 

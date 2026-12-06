@@ -1,0 +1,60 @@
+{
+ "episode": {
+  "id": "ep:s03e03",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 3,
+  "overall_number": 31,
+  "title": "The Coup",
+  "air_date": "2006-10-05",
+  "directors": [
+   "Greg Daniels"
+  ],
+  "writers": [
+   "Paul Lieberstein"
+  ],
+  "production_code": "3002",
+  "synopsis": "Angela a Dwight chystají Michaelovo svržení, Jan ho ale varuje. Michael naoko jmenuje Dwighta manažerem a pak ho konfrontuje; ve Stamfordu Jim zaostává při teambuildingu v Call of Duty.",
+  "confidence": "B",
+  "viewers_us_m": 8.89,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e03",
+  "episode": "ep:s03e03",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Angela a Dwight chystají Michaelovo svržení, Jan ho ale varuje. Michael naoko jmenuje Dwighta manažerem a pak ho konfrontuje; ve Stamfordu Jim zaostává při teambuildingu v Call of Duty.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:angela-martin",
+   "chr:dwight-schrute",
+   "chr:jan-levinson",
+   "chr:jim-halpert",
+   "chr:michael-scott"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-stamford"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.89
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

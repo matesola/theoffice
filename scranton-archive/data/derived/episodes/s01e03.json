@@ -22,7 +22,8 @@
     "source": "src:105"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 5.83
  },
  "versions": [
   {
@@ -68,13 +69,19 @@
    "kind": "production",
    "text": "Natočena jako šestá, tedy poslední epizoda S1, i když se vysílala jako třetí.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:108"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:108",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e03.002",
@@ -82,13 +89,19 @@
    "kind": "set",
    "text": "Cedulka na okně konferenční místnosti odkazuje na Garethovu linku z britské verze.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:108"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:108",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e03.003",
@@ -96,7 +109,7 @@
    "kind": "continuity",
    "text": "Devon a Creed jsou tu poprvé vidět u svých stolů.",
    "layer": "canon",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:108"
@@ -106,7 +119,13 @@
    "subjects": [
     "chr:devon-white",
     "chr:creed-bratton"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:108",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e03.004",
@@ -114,7 +133,7 @@
    "kind": "prop",
    "text": "Na Jimově stole stojí panenka E.T.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:108",
@@ -129,6 +148,12 @@
     "version": "ver:unknown",
     "raw": "~14:35",
     "note": "Časový kód z podcastu, verze epizody neurčena."
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:108",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
    }
   },
   {
@@ -137,13 +162,19 @@
    "kind": "improv",
    "text": "Rozhovor v účtárně byl improvizovaný; kameraman Matt Sohn navrhl ho zkrátit.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:108"
     }
    ],
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "verification": {
+    "status": "C",
+    "against": "src:108",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e03.006",
@@ -151,7 +182,7 @@
    "kind": "improv",
    "text": "Nemoc hot dog fingers vymyslel Kevin Isola, Rainnův kamarád na návštěvě; improvizovaná byla i Rainnova replika o vagíně.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:108"
@@ -160,13 +191,19 @@
    "added": "2026-12-06",
    "subjects": [
     "per:rainn-wilson"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:108",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s01e03.007",
    "episode": "ep:s01e03",
    "kind": "casting",
-   "text": "Creedův hlas v telefonu je jeho první mluvená role; první skutečnou repliku improvizoval už v Diversity Day.",
+   "text": "Creedova první replika vůbec padla v Diversity Day (improvizovaná); hlas v telefonu v Health Care byl až druhý.",
    "layer": "production",
    "confidence": "B",
    "evidence": [
@@ -177,7 +214,13 @@
    "added": "2026-12-06",
    "subjects": [
     "chr:creed-bratton"
-   ]
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:108",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   }
  ],
  "relations": []

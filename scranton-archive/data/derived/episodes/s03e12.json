@@ -1,0 +1,59 @@
+{
+ "episode": {
+  "id": "ep:s03e12",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 12,
+  "overall_number": 40,
+  "title": "Back from Vacation",
+  "air_date": "2007-01-04",
+  "directors": [
+   "Julian Farino"
+  ],
+  "writers": [
+   "Justin Spitzer"
+  ],
+  "production_code": "3011",
+  "synopsis": "Michael přizná, že byl na Jamajce s Jan, a omylem pošle do skladu její odhalenou fotku, která se rozšíří po firmě. Pam smiřuje Jima a Karen v hádce o byt a Jan Michaelovi řekne, že chce vztah.",
+  "confidence": "B",
+  "viewers_us_m": 8.8,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e12",
+  "episode": "ep:s03e12",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Michael přizná, že byl na Jamajce s Jan, a omylem pošle do skladu její odhalenou fotku, která se rozšíří po firmě. Pam smiřuje Jima a Karen v hádce o byt a Jan Michaelovi řekne, že chce vztah.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:jan-levinson",
+   "chr:jim-halpert",
+   "chr:karen-filippelli",
+   "chr:michael-scott",
+   "chr:pam-beesly"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.8
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

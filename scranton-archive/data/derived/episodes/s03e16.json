@@ -1,0 +1,58 @@
+{
+ "episode": {
+  "id": "ep:s03e16",
+  "series": "ser:the-office-us",
+  "season": "sea:s03",
+  "number": 16,
+  "overall_number": 44,
+  "title": "Phyllis' Wedding",
+  "air_date": "2007-02-08",
+  "directors": [
+   "Ken Whittingham"
+  ],
+  "writers": [
+   "Caroline Williams"
+  ],
+  "production_code": "3016",
+  "synopsis": "Michael na Phyllisině svatbě strhne pozornost na sebe. Pam pozná své plány ze zrušené svatby s Royem a po rozhovoru s ním odchází s Royem.",
+  "confidence": "B",
+  "viewers_us_m": 8.84,
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ]
+ },
+ "versions": [],
+ "content": {
+  "id": "epc:s03e16",
+  "episode": "ep:s03e16",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:121"
+   }
+  ],
+  "summary": "Michael na Phyllisině svatbě strhne pozornost na sebe. Pam pozná své plány ze zrušené svatby s Royem a po rozhovoru s ním odchází s Royem.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:michael-scott",
+   "chr:pam-beesly",
+   "chr:phyllis-lapin",
+   "chr:roy-anderson"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "note": "Souhrn přeložen a zkrácen z tabulky řady; postavy odvozeny ze jmen v souhrnu.",
+  "added": "2026-12-06",
+  "viewers_us_m": 8.84
+ },
+ "gold": null,
+ "annotations": [],
+ "relations": []
+}

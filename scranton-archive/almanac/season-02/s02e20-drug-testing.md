@@ -11,6 +11,7 @@
 | Režie | Greg Daniels |
 | Scénář | Jennifer Celotta |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 7,8 |
 
 ## Verze
 
@@ -105,8 +106,8 @@ Nedoloženo.
 ## Vystřižené scény
 
 - Vystřižen Dwight odevzdávající uniformu na šerifské stanici a Janin hlas v hlasitém odposlechu. *(production, A · ověření C)* [src:070 · pod 00:59:31]
-- Vystřiženo: Brenda volá Jimovi na recepci. *(production, B)* [src:070 · pod 01:08:49] · `chr:brenda`
-- Vystřiženo: Lee a Gene jako Gino a Leo z Vance Refrigeration odklepnou jointa. *(production, B)* [src:070 · pod 01:10:34] · `gag:bob-vance-vance-refrigeration`
+- Vystřiženo: Brenda volá Jimovi na recepci. *(production, A · ověření C)* [src:070 · pod 01:08:32] · `chr:brenda`
+- Vystřiženo: Lee a Gene jako Gino a Leo z Vance Refrigeration odklepnou jointa. *(production, A · ověření C)* [src:070 · pod 01:10:34] · `gag:bob-vance-vance-refrigeration`
 
 ## Superfan verze
 
@@ -139,8 +140,8 @@ Nedohledáno. Pole se nevyplňuje odhadem.
 
 ## Trivia
 
-- Přebrept: Angela v mluvící hlavě o plavání. *(trivia, B)* [src:070 · pod 01:09:24] · `chr:angela-martin`
-- Přebrept: Dwight s modlitbou k Thorovi. *(trivia, B)* [src:070 · pod 01:10:22] · `chr:dwight-schrute`
+- Přebrept: Angela v mluvící hlavě o plavání. *(trivia, A · ověření C)* [src:070 · pod 01:09:24] · `chr:angela-martin`
+- Dwightova mluvící hlava s modlitbou k Thorovi je ve vystřižených scénách i v přebreptech. *(trivia, B · ověření P)* [src:070 · pod 01:10:06] · `chr:dwight-schrute`
 
 ## Zdroje
 

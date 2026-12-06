@@ -11,6 +11,7 @@
 | Režie | Dennie Gordon |
 | Scénář | B. J. Novak |
 | Jistota metadat | A [src:001] |
+| Diváci USA (mil.) | 9,21 |
 
 ## Verze
 

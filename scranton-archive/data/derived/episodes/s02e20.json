@@ -19,7 +19,8 @@
     "source": "src:001"
    }
   ],
-  "series": "ser:the-office-us"
+  "series": "ser:the-office-us",
+  "viewers_us_m": 7.8
  },
  "versions": [
   {
@@ -368,17 +369,23 @@
    "kind": "deleted",
    "text": "Vystřiženo: Brenda volá Jimovi na recepci.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:070",
-     "locator": "pod 01:08:49"
+     "locator": "pod 01:08:32"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "chr:brenda"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e20.014",
@@ -386,7 +393,7 @@
    "kind": "trivia",
    "text": "Přebrept: Angela v mluvící hlavě o plavání.",
    "layer": "trivia",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:070",
@@ -396,25 +403,37 @@
    "added": "2026-12-06",
    "subjects": [
     "chr:angela-martin"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e20.015",
    "episode": "ep:s02e20",
    "kind": "trivia",
-   "text": "Přebrept: Dwight s modlitbou k Thorovi.",
+   "text": "Dwightova mluvící hlava s modlitbou k Thorovi je ve vystřižených scénách i v přebreptech.",
    "layer": "trivia",
    "confidence": "B",
    "evidence": [
     {
      "source": "src:070",
-     "locator": "pod 01:10:22"
+     "locator": "pod 01:10:06"
     }
    ],
    "added": "2026-12-06",
    "subjects": [
     "chr:dwight-schrute"
-   ]
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e20.016",
@@ -422,7 +441,7 @@
    "kind": "deleted",
    "text": "Vystřiženo: Lee a Gene jako Gino a Leo z Vance Refrigeration odklepnou jointa.",
    "layer": "production",
-   "confidence": "B",
+   "confidence": "A",
    "evidence": [
     {
      "source": "src:070",
@@ -432,7 +451,13 @@
    "added": "2026-12-06",
    "subjects": [
     "gag:bob-vance-vance-refrigeration"
-   ]
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu s požadavkem na časový kód (WO005); citace se neukládají.",
+    "date": "2026-12-06"
+   }
   },
   {
    "id": "ann:s02e20.017",
