@@ -1,0 +1,68 @@
+{"id": "loc:booze-cruise-boat", "name": "Booze cruise boat, Lake Wallenpaupack", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:062"}], "filmed_at": "loc:prod.long-beach-boat"}
+{"id": "loc:chilis-scranton", "name": "Chili's (Scranton, in-universe)", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:075"}], "filmed_at": "loc:prod.former-chilis-panorama-city"}
+{"id": "loc:dm-corporate-nyc", "name": "Dunder Mifflin corporate, New York", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:067"}]}
+{"id": "loc:dm-scranton", "name": "Dunder Mifflin Scranton, Suite 200", "parent": "loc:scranton-business-park", "kind": "suite", "layer": "canon", "confidence": "C", "evidence": [], "filmed_at": "loc:prod.chandler-valley"}
+{"id": "loc:dm-scranton.annex", "name": "Annex", "parent": "loc:dm-scranton", "kind": "zone", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.annex.ws-kelly", "name": "Kelly's desk", "parent": "loc:dm-scranton.annex", "kind": "workstation", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.annex.ws-ryan", "name": "Ryan's desk (S2)", "parent": "loc:dm-scranton.annex", "kind": "workstation", "confidence": "C", "layer": "canon", "evidence": []}
+{"id": "loc:dm-scranton.annex.ws-toby", "name": "Toby's desk", "parent": "loc:dm-scranton.annex", "kind": "workstation", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.annex.ws-vacant", "name": "Vacant desk next to Kelly", "parent": "loc:dm-scranton.annex", "kind": "workstation", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.break-room", "name": "Break room", "parent": "loc:dm-scranton", "kind": "room", "confidence": "C", "layer": "canon", "evidence": []}
+{"id": "loc:dm-scranton.bullpen", "name": "Main bullpen", "parent": "loc:dm-scranton", "kind": "zone", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.pod-accounting", "name": "Pod: Accounting", "parent": "loc:dm-scranton.bullpen", "kind": "pod", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.pod-creed-devon", "name": "Pod: Creed / Devon", "parent": "loc:dm-scranton.bullpen", "kind": "pod", "valid_to": "ep:s06e03", "note": "Na jeho místě vzniká kancelář (The Promotion), zdroj src:018, jistota C", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.pod-sales-a", "name": "Pod: Jim / Dwight", "parent": "loc:dm-scranton.bullpen", "kind": "pod", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.pod-sales-b", "name": "Pod: Phyllis / Stanley", "parent": "loc:dm-scranton.bullpen", "kind": "pod", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.ws-angela", "name": "Angela's desk", "parent": "loc:dm-scranton.bullpen.pod-accounting", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.ws-creed", "name": "Creed's desk", "parent": "loc:dm-scranton.bullpen.pod-creed-devon", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.ws-devon", "name": "Devon's desk", "parent": "loc:dm-scranton.bullpen.pod-creed-devon", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.ws-dwight", "name": "Dwight's desk", "parent": "loc:dm-scranton.bullpen.pod-sales-a", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.ws-jim", "name": "Jim's desk", "parent": "loc:dm-scranton.bullpen.pod-sales-a", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.ws-kevin", "name": "Kevin's desk", "parent": "loc:dm-scranton.bullpen.pod-accounting", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.ws-meredith", "name": "Meredith's desk", "parent": "loc:dm-scranton.bullpen", "kind": "workstation", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.ws-oscar", "name": "Oscar's desk", "parent": "loc:dm-scranton.bullpen.pod-accounting", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.ws-phyllis", "name": "Phyllis's desk", "parent": "loc:dm-scranton.bullpen.pod-sales-b", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": []}
+{"id": "loc:dm-scranton.bullpen.ws-stanley", "name": "Stanley's desk", "parent": "loc:dm-scranton.bullpen.pod-sales-b", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": []}
+{"id": "loc:dm-scranton.conference", "name": "Conference room", "parent": "loc:dm-scranton", "kind": "room", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.hallway-closet", "name": "Hallway closet (later Ryan's office)", "parent": "loc:scranton-business-park", "kind": "room", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:057"}]}
+{"id": "loc:dm-scranton.jim-office", "name": "Office built in The Promotion (Jim, later Darryl)", "parent": "loc:dm-scranton", "kind": "room", "valid_from": "ep:s06e03", "confidence": "B", "evidence": [{"source": "src:023"}], "layer": "canon", "note": "Sníženo z A na B pravidlem v0.2: chybí zdroj T0/T1."}
+{"id": "loc:dm-scranton.kitchen", "name": "Kitchen", "parent": "loc:dm-scranton", "kind": "room", "confidence": "C", "layer": "canon", "evidence": []}
+{"id": "loc:dm-scranton.michael-office", "name": "Michael's office", "parent": "loc:dm-scranton", "kind": "room", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.michael-office.ws-michael", "name": "Michael's desk", "parent": "loc:dm-scranton.michael-office", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:010"}], "note": "Sníženo z A na B pravidlem v0.2: chybí zdroj T0/T1."}
+{"id": "loc:dm-scranton.reception", "name": "Reception", "parent": "loc:dm-scranton", "kind": "zone", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.reception.ws-pam", "name": "Reception desk (Pam)", "parent": "loc:dm-scranton.reception", "kind": "workstation", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:003"}], "note": "Sníženo z A na B pravidlem v0.2: chybí zdroj T0/T1."}
+{"id": "loc:dm-scranton.restrooms", "name": "Restrooms", "parent": "loc:dm-scranton", "kind": "room", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-scranton.roof", "name": "Roof", "parent": "loc:scranton-business-park", "kind": "exterior", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:dm-stamford", "name": "Dunder Mifflin Stamford", "parent": null, "kind": "suite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:102"}], "valid_to": "ep:s03e08", "note": "Pobočka zaniká sloučením se Scrantonem."}
+{"id": "loc:dm-warehouse", "name": "Warehouse", "parent": "loc:scranton-business-park", "kind": "zone", "layer": "canon", "confidence": "C", "evidence": [], "filmed_at": "loc:prod.chandler-valley"}
+{"id": "loc:dm-warehouse.darryl-office", "name": "Darryl's warehouse office", "parent": "loc:dm-warehouse", "kind": "room", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:066"}]}
+{"id": "loc:dm-warehouse.stairwell", "name": "Warehouse stairwell", "parent": "loc:dm-warehouse", "kind": "zone", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:066"}]}
+{"id": "loc:dojo", "name": "Dwight's dojo", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:057"}]}
+{"id": "loc:hooters", "name": "Hooters", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:064"}], "filmed_at": "loc:prod.hooters-burbank"}
+{"id": "loc:hospital", "name": "Hospital", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:063"}]}
+{"id": "loc:hotel-convention", "name": "Hotel convention ballroom", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:068"}], "filmed_at": "loc:prod.sheraton"}
+{"id": "loc:ice-rink", "name": "Ice rink", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:069"}], "filmed_at": "loc:prod.pickwick-ice"}
+{"id": "loc:improv-class", "name": "Michael's improv class", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:060"}]}
+{"id": "loc:jim-house", "name": "Jim's house", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:060"}]}
+{"id": "loc:michael-condo", "name": "Michael's condo", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:054"}]}
+{"id": "loc:nyc-streets", "name": "New York streets", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:067"}]}
+{"id": "loc:oscar-house", "name": "Oscar's house", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:064"}]}
+{"id": "loc:prod.century-studio", "name": "Century Studio Corporation, 3322 La Cienega Pl, Culver City", "parent": null, "kind": "production_site", "layer": "production", "valid_to": "ep:s01e06", "confidence": "B", "evidence": [{"source": "src:002"}, {"source": "src:004"}]}
+{"id": "loc:prod.chandler-valley", "name": "Chandler Valley Center Studios, 13927 Saticoy St, Los Angeles", "parent": null, "kind": "production_site", "layer": "production", "valid_from": "ep:s02e01", "confidence": "A", "evidence": [{"source": "src:005"}, {"source": "src:007"}], "aliases": ["Van Nuys", "Panorama City", "Quixote Chandler Studios"]}
+{"id": "loc:prod.chandler-valley.stage-two", "name": "Stage Two behind warehouse (sheriff interiors)", "parent": "loc:prod.chandler-valley", "kind": "production_site", "layer": "production", "confidence": "B", "evidence": [{"source": "src:070"}]}
+{"id": "loc:prod.former-chilis-panorama-city", "name": "Former Chili's, Panorama City (filming)", "parent": null, "kind": "production_site", "layer": "production", "confidence": "B", "evidence": [{"source": "src:075"}]}
+{"id": "loc:prod.hooters-burbank", "name": "Hooters Burbank, closed (filming)", "parent": null, "kind": "production_site", "layer": "production", "confidence": "B", "evidence": [{"source": "src:064"}]}
+{"id": "loc:prod.long-beach-boat", "name": "Boat, Long Beach Harbor (filming)", "parent": null, "kind": "production_site", "layer": "production", "confidence": "B", "evidence": [{"source": "src:062"}]}
+{"id": "loc:prod.pickwick-ice", "name": "Pickwick Ice, Burbank (filming)", "parent": null, "kind": "production_site", "layer": "production", "confidence": "B", "evidence": [{"source": "src:069"}]}
+{"id": "loc:prod.sheraton", "name": "Sheraton hotel ballroom (filming)", "parent": null, "kind": "production_site", "layer": "production", "confidence": "B", "evidence": [{"source": "src:068"}]}
+{"id": "loc:prod.van-nuys-courthouse", "name": "Van Nuys courthouse exterior (filming)", "parent": null, "kind": "production_site", "layer": "production", "confidence": "B", "evidence": [{"source": "src:070"}]}
+{"id": "loc:prod.writers-offices", "name": "Writers' offices above stairwell", "parent": "loc:prod.chandler-valley", "kind": "production_site", "layer": "production", "confidence": "B", "evidence": [{"source": "src:059"}]}
+{"id": "loc:rite-aid", "name": "Rite Aid", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:069"}]}
+{"id": "loc:scranton-business-park", "name": "Scranton Business Park", "parent": null, "kind": "building", "layer": "canon", "address": "1725 Slough Avenue", "confidence": "B", "evidence": [{"source": "src:018"}]}
+{"id": "loc:scranton-business-park.elevator", "name": "Elevator", "parent": "loc:scranton-business-park", "kind": "zone", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:059"}]}
+{"id": "loc:scranton-business-park.hallway", "name": "Hallway", "parent": "loc:scranton-business-park", "kind": "zone", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:059"}]}
+{"id": "loc:scranton-business-park.lobby", "name": "Lobby (Hank's desk)", "parent": "loc:scranton-business-park", "kind": "zone", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:056"}]}
+{"id": "loc:scranton-business-park.parking", "name": "Parking lot", "parent": "loc:scranton-business-park", "kind": "exterior", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "loc:scranton-business-park.stairwell", "name": "Stairwell", "parent": "loc:scranton-business-park", "kind": "zone", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:059"}]}
+{"id": "loc:scranton-business-park.vance-refrigeration", "name": "Vance Refrigeration, Suite 210", "parent": "loc:scranton-business-park", "kind": "suite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:059"}]}
+{"id": "loc:sheriff-station", "name": "Sheriff's station", "parent": null, "kind": "offsite", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:070"}], "filmed_at": "loc:prod.van-nuys-courthouse"}

@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://matesola.com/toa/schema/episode.schema.json",
+  "title": "episode",
+  "type": "object",
+  "required": [
+    "id",
+    "series",
+    "season",
+    "number",
+    "title",
+    "confidence",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ep:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "series": {
+      "type": "string",
+      "pattern": "^ser:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^sea:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "number": {
+      "type": "integer"
+    },
+    "overall_number": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "production_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "air_date": {
+      "type": "string"
+    },
+    "directors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "writers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "story": {
+      "type": "string",
+      "pattern": "^story:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "stub": {
+      "type": "boolean"
+    },
+    "confidence": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "X"
+      ]
+    },
+    "layer": {
+      "enum": [
+        "canon",
+        "production",
+        "trivia",
+        "theory",
+        "interpretation"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+          },
+          "locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "added": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://matesola.com/toa/schema/music_track.schema.json",
+  "title": "music_track",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "confidence",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^mus:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "artist": {
+      "type": "string"
+    },
+    "licensed": {
+      "type": "boolean"
+    },
+    "confidence": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "X"
+      ]
+    },
+    "layer": {
+      "enum": [
+        "canon",
+        "production",
+        "trivia",
+        "theory",
+        "interpretation"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+          },
+          "locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "added": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

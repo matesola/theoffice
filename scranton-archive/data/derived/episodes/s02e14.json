@@ -1,0 +1,404 @@
+{
+ "episode": {
+  "id": "ep:s02e14",
+  "season": "sea:s02",
+  "number": 14,
+  "overall_number": 20,
+  "title": "The Carpet",
+  "air_date": "2006-01-26",
+  "directors": [
+   "Victor Nelli, Jr."
+  ],
+  "writers": [
+   "Paul Lieberstein"
+  ],
+  "production_code": "2012",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e14.dvd",
+   "episode": "ep:s02e14",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e14.nbc",
+   "episode": "ep:s02e14",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e14.superfan",
+   "episode": "ep:s02e14",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": 29,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e14",
+  "episode": "ep:s02e14",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:019"
+   }
+  ],
+  "summary": "Někdo nechá v Michaelově kanceláři na koberci nechutný dárek. Michael se cítí nemilovaný, přesune se do bullpenu k Jimovu stolu, aby byl blíž svým lidem, a Jim musí do annexu vedle neustále mluvící Kelly. Roy a Darryl mezitím mění koberec. Michael navštíví bývalého šéfa Eda Trucka a ze strachu, že skončí jako on, vyhlásí soutěž v prodeji. Pachatelem je, jak se ukáže, Todd Packer.",
+  "subplots": [
+   "Jim v annexu u Kelly.",
+   "Ed Truck jako zrcadlo Michaelovy budoucnosti.",
+   "Dwight se snaží vyhrát v rádiu Rock 107."
+  ],
+  "key_events": [
+   "Objev v kanceláři.",
+   "Michael u Jimova stolu.",
+   "Soutěž v prodeji.",
+   "Packerův telefonát."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:kelly-kapoor",
+   "chr:roy-anderson",
+   "chr:darryl-philbin",
+   "chr:ed-truck",
+   "chr:todd-packer",
+   "chr:creed-bratton",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin"
+  ],
+  "locations": [
+   "loc:dm-scranton.michael-office",
+   "loc:dm-scranton.bullpen.pod-sales-a",
+   "loc:dm-scranton.annex.ws-vacant"
+  ],
+  "props": [
+   "obj:michael-carpet",
+   "obj:petty-cash-postit",
+   "obj:jethro-tull-dvd"
+  ],
+  "gags": [
+   "gag:kelly-talks",
+   "gag:todd-packer"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 8.6,
+  "beats": [
+   {
+    "text": "Jima po přesunu ke Kevinovu stolu rozveselí sedm hlasových zpráv od Pam.",
+    "source": "src:019",
+    "confidence": "B"
+   }
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e14.001",
+   "episode": "ep:s02e14",
+   "kind": "set",
+   "text": "Michael podle hostitelek sedí u svého starého stolu (z čehož plyne, že Jimův stůl byl kdysi jeho); Dwight sedí tam, kde seděl Todd Packer.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:24:22"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.002",
+   "episode": "ep:s02e14",
+   "kind": "set",
+   "text": "Toby se od volného stolu v annexu přestěhoval kvůli alergii; Angela poznamenává, že všechny stoly jsou identické.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:24:02"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.003",
+   "episode": "ep:s02e14",
+   "kind": "set",
+   "text": "Michaelovy talking heads natočeny v zasedačce se sestěhovaným nábytkem; při jednom take spadl obraz.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:23:10"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.004",
+   "episode": "ep:s02e14",
+   "kind": "set",
+   "text": "Roy a Darryl podle Angely sundali jen vrchní vrstvu koberce; Jenna se domnívá, že ji nakonec položili zpět.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:22:56"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.005",
+   "episode": "ep:s02e14",
+   "kind": "set",
+   "text": "Účetní kout rozházený Carellem a Wilsonem uváděla set dekorace mezi takes zpět; scriptka Veda ho fotila.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:28:50"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.006",
+   "episode": "ep:s02e14",
+   "kind": "prop",
+   "text": "Pamin lísteček na Angelině počítači žádá 5 USD z pokladny na želé bonbony.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:30:51"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 8:55",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.007",
+   "episode": "ep:s02e14",
+   "kind": "deleted",
+   "text": "Vystřiženo: Jim obědvá sám v autě; Roy a Darryl pijí pivo v Michaelově kanceláři a házejí míčky o zeď.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:25:03"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.008",
+   "episode": "ep:s02e14",
+   "kind": "casting",
+   "text": "Eda Trucka hraje Ken Howard, jediné vystoupení v seriálu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:09:09"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.009",
+   "episode": "ep:s02e14",
+   "kind": "costume",
+   "text": "Kelly má rozpuštěné vlasy se sponou a růžovou sukni: hostitelky to označují za plnou Mindy.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:06:42"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.010",
+   "episode": "ep:s02e14",
+   "kind": "writing",
+   "text": "Výměna koberce je scenáristická pomůcka, jak udržet Roye celý den nahoře v kanceláři.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:22:22"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.011",
+   "episode": "ep:s02e14",
+   "kind": "continuity",
+   "text": "Roy a Darryl spí na srolovaném koberci, i když už by měl ležet nový.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:065",
+     "locator": "pod 00:37:07"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 12:43",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:065",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e14.012",
+   "episode": "ep:s02e14",
+   "kind": "culture",
+   "text": "Reference: Fear Factor, Extreme Makeover: Home Edition, The Blair Witch Project.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:019"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e14.01",
+   "from": "ep:s02e14",
+   "to": "ep:s02e02",
+   "type": "related",
+   "reason": "Packer",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e14.02",
+   "from": "ep:s02e14",
+   "to": "ep:s02e12",
+   "type": "related",
+   "reason": "bublinková fólie",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e14.cb01",
+   "from": "ep:s02e14",
+   "to": "ep:s02e12",
+   "type": "callback",
+   "reason": "dárek zabalený do bublinkové fólie jako Michaelova noha",
+   "layer": "canon",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

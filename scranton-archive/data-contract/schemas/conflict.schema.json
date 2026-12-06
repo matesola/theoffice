@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://matesola.com/toa/schema/conflict.schema.json",
+  "title": "conflict",
+  "type": "object",
+  "required": [
+    "id",
+    "topic",
+    "status",
+    "variants"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^cnf:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "open",
+        "resolved"
+      ]
+    },
+    "resolution": {
+      "type": "string"
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "claim"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+          },
+          "claim": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "confidence": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "X"
+      ]
+    },
+    "layer": {
+      "enum": [
+        "canon",
+        "production",
+        "trivia",
+        "theory",
+        "interpretation"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+          },
+          "locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "added": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://matesola.com/toa/schema/episode_content.schema.json",
+  "title": "episode_content",
+  "type": "object",
+  "required": [
+    "id",
+    "episode",
+    "summary",
+    "layer",
+    "confidence",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^epc:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "episode": {
+      "type": "string",
+      "pattern": "^ep:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 80
+    },
+    "subplots": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "key_events": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^chr:[a-z0-9][a-z0-9.\\-]*$"
+      }
+    },
+    "locations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^loc:[a-z0-9][a-z0-9.\\-]*$"
+      }
+    },
+    "props": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^obj:[a-z0-9][a-z0-9.\\-]*$"
+      }
+    },
+    "gags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^gag:[a-z0-9][a-z0-9.\\-]*$"
+      }
+    },
+    "beats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string",
+            "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+          },
+          "confidence": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "X"
+            ]
+          }
+        }
+      }
+    },
+    "viewers_us_m": {
+      "type": "number",
+      "minimum": 0
+    },
+    "viewers_note": {
+      "type": "string"
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "X"
+      ]
+    },
+    "layer": {
+      "enum": [
+        "canon",
+        "production",
+        "trivia",
+        "theory",
+        "interpretation"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+          },
+          "locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "added": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

@@ -1,0 +1,408 @@
+{
+ "episode": {
+  "id": "ep:s02e16",
+  "season": "sea:s02",
+  "number": 16,
+  "overall_number": 22,
+  "title": "Valentine's Day",
+  "air_date": "2006-02-09",
+  "directors": [
+   "Greg Daniels"
+  ],
+  "writers": [
+   "Michael Schur"
+  ],
+  "production_code": "2016",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e16.dvd",
+   "episode": "ep:s02e16",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e16.nbc",
+   "episode": "ep:s02e16",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e16.superfan",
+   "episode": "ep:s02e16",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": null,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e16",
+  "episode": "ep:s02e16",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:094"
+   }
+  ],
+  "summary": "Michael jede na Valentýna do centrály v New Yorku prezentovat výsledky novému finančnímu řediteli Davidu Wallaceovi a před ostatními manažery poboček prozradí svůj vztah s Jan. V kanceláři zatím Phyllis zasypává dárky Bob Vance, zatímco Pam od Roye nedostane nic. Michael se na ulicích New Yorku chová jako turista a natočí kazetu Faces of Scranton.",
+  "subplots": [
+   "Phyllis a Bob Vance: dárky celý den.",
+   "Pam bez dárku od Roye.",
+   "Michael jako turista v New Yorku."
+  ],
+  "key_events": [
+   "Michael v NYC (Sbarro, Rockefeller Center).",
+   "Porada manažerů s Wallacem.",
+   "Prozrazení vztahu s Jan.",
+   "Video Faces of Scranton."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:jan-levinson",
+   "chr:david-wallace",
+   "chr:phyllis-lapin",
+   "chr:bob-vance",
+   "chr:roy-anderson",
+   "chr:kelly-kapoor",
+   "chr:creed-bratton"
+  ],
+  "locations": [
+   "loc:dm-scranton.reception",
+   "loc:dm-corporate-nyc",
+   "loc:nyc-streets"
+  ],
+  "props": [
+   "obj:dwight-bobblehead",
+   "obj:phyllis-teddy-bear",
+   "obj:wedding-guest-list",
+   "obj:worlds-best-boss-mug"
+  ],
+  "gags": [
+   "gag:michael-jan",
+   "gag:bob-vance-vance-refrigeration"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 8.95
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e16.001",
+   "episode": "ep:s02e16",
+   "kind": "production",
+   "text": "Natáčení v ulicích New Yorku: jen Greg Daniels, Steve Carell, Randall Einhorn a pár místních štábníků s malou kamerou.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:06:00"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.002",
+   "episode": "ep:s02e16",
+   "kind": "production",
+   "text": "Zasedačka korporátu se točila v ateliéru ve Van Nuys, hned vedle setu Dunder Mifflin.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:42:37"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.003",
+   "episode": "ep:s02e16",
+   "kind": "set",
+   "text": "Recepce vyzdobená valentýnsky: srdíčková girlanda a miska s bonbony.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:21:23"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.004",
+   "episode": "ep:s02e16",
+   "kind": "set",
+   "text": "Na stole Davida Wallace stojí hrnek World's Best Boss.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:19:24"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.005",
+   "episode": "ep:s02e16",
+   "kind": "prop",
+   "text": "Dwightův bobblehead vyrobila firma BobbleMaker podle fotek Rainna Wilsona; NBC ho později vydražila a vyráběla další.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:28:10"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.006",
+   "episode": "ep:s02e16",
+   "kind": "prop",
+   "text": "Seznam svatebních hostů napsal Phil Shea; Jenna do něj ručně připsala jména skutečných příbuzných.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:25:04"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.007",
+   "episode": "ep:s02e16",
+   "kind": "improv",
+   "text": "Carell improvizoval řadu pouličních výstupů; Dwightovo like a ham bylo improvizované.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:07:33"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.008",
+   "episode": "ep:s02e16",
+   "kind": "deleted",
+   "text": "Vystřižena cameo scéna, kde Michaela na ulici honí Devon, a role scenáristy Leeho Eisenberga jako doručovatele.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:07:42"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.009",
+   "episode": "ep:s02e16",
+   "kind": "music",
+   "text": "Faces of Scranton doprovází With or Without You od U2.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:51:02"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.010",
+   "episode": "ep:s02e16",
+   "kind": "culture",
+   "text": "Cameo Conana O'Briena; Greg Daniels a Conan byli spolubydlící na vysoké.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:36:48"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.011",
+   "episode": "ep:s02e16",
+   "kind": "casting",
+   "text": "Andy Buckley (David Wallace) byl před hereckou kariérou makléř u Merrill Lynch.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:067",
+     "locator": "pod 00:12:19"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:067",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e16.012",
+   "episode": "ep:s02e16",
+   "kind": "casting",
+   "text": "Cameo Conana O'Briena se točilo na 15 pokusů.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:094"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e16.013",
+   "episode": "ep:s02e16",
+   "kind": "costume",
+   "text": "Pam tu poprvé mění účes.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:094"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:pam-beesly"
+   ]
+  },
+  {
+   "id": "ann:s02e16.014",
+   "episode": "ep:s02e16",
+   "kind": "culture",
+   "text": "Reference: citace z filmu Airplane!.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:094"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e16.01",
+   "from": "ep:s02e16",
+   "to": "ep:s02e07",
+   "type": "related",
+   "reason": "Michael a Jan",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e16.02",
+   "from": "ep:s02e16",
+   "to": "ep:s02e17",
+   "type": "related",
+   "reason": "Dwight a jeho cena",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

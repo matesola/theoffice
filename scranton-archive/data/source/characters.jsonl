@@ -1,0 +1,65 @@
+{"id": "chr:abby", "name": "Abby", "portrayed_by": "per:hayley-daniels"}
+{"id": "chr:andy-bernard", "name": "Andy Bernard", "portrayed_by": "per:ed-helms", "summary": "Ředitel prodeje ve Stamfordu, po sloučení ve Scrantonu, v S8 regionální manažer.", "billing": "Starring od S3, hlavní role S8", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:angela-martin", "name": "Angela Martin", "portrayed_by": "per:angela-kinsey", "summary": "Vedoucí účetní a bezpečnostní referentka. Od S2 tajně chodí s Dwightem, v S9 si ho bere.", "billing": "vedlejší S1, Starring od S2", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:billy-merchant", "name": "Billy Merchant", "portrayed_by": "per:marcus-york"}
+{"id": "chr:bob-vance", "name": "Bob Vance", "portrayed_by": "per:robert-r-shafer"}
+{"id": "chr:brenda", "name": "Brenda", "portrayed_by": "per:brenda-withers"}
+{"id": "chr:cameron", "name": "Cameron"}
+{"id": "chr:captain-jack", "name": "Captain Jack", "portrayed_by": "per:rob-riggle"}
+{"id": "chr:carol-stills", "name": "Carol Stills", "portrayed_by": "per:nancy-carell"}
+{"id": "chr:cece-halpert", "name": "Cecelia Marie Halpert (Cece)"}
+{"id": "chr:christian-client", "name": "Christian", "portrayed_by": "per:tim-meadows"}
+{"id": "chr:clark-green", "name": "Clark Green", "portrayed_by": "per:clark-duke", "summary": "Zákaznická podpora, Dwight ho najme jako juniorního prodejce.", "billing": "Starring S9", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:creed-bratton", "name": "Creed Bratton", "portrayed_by": "per:creed-bratton", "summary": "Kontrola kvality; v S7 krátce úřadující manažer.", "billing": "vedlejší S1, Starring od S4", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:darryl-philbin", "name": "Darryl Philbin", "portrayed_by": "per:craig-robinson", "summary": "Vedoucí skladu; v poslední řadě odchází k Jimově firmě Athlead.", "billing": "vedlejší S1, Starring od S4", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:david-wallace", "name": "David Wallace", "portrayed_by": "per:andy-buckley"}
+{"id": "chr:devon-white", "name": "Devon White", "portrayed_by": "per:devon-abner"}
+{"id": "chr:donna-newton", "name": "Donna Newton"}
+{"id": "chr:dwight-schrute", "name": "Dwight Schrute", "portrayed_by": "per:rainn-wilson", "summary": "Asistent regionálního manažera, prodejce a farmář na řepné farmě. V S2 vyhraje Salesman of the Year. Tajný vztah s Angelou se rozpadne ve Fun Run, obnoví se ve Weight Loss a končí svatbou ve finále. V S9 zdědí tetinu farmu.", "billing": "hlavní role S1 až S9", "based_on": "Gareth Keenan (Mackenzie Crook)", "confidence": "B", "evidence": [{"source": "src:101"}], "layer": "canon"}
+{"id": "chr:dwight-schrute-i", "name": "Dwight Schrute I"}
+{"id": "chr:dwight-schrute-ii", "name": "Dwight Schrute II"}
+{"id": "chr:ed-truck", "name": "Ed Truck", "portrayed_by": "per:ken-howard"}
+{"id": "chr:erin-hannon", "name": "Erin Hannon", "portrayed_by": "per:ellie-kemper", "summary": "Recepční; po rozchodu s Andym s ní začne chodit Pete.", "billing": "vedlejší i Starring (podle tabulky)", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:esther", "name": "Esther"}
+{"id": "chr:fannie-schrute", "name": "Fannie Schrute"}
+{"id": "chr:gabe-lewis", "name": "Gabe Lewis", "portrayed_by": "per:zach-woods", "summary": "Koordinační ředitel Sabre pro rozvíjející se regiony, po likvidaci Sabre konzultant ve Scrantonu.", "billing": "vedlejší S6, Starring S7", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:gil", "name": "Gil", "portrayed_by": "per:tom-chick"}
+{"id": "chr:girt", "name": "Girt"}
+{"id": "chr:gunther", "name": "Gunther"}
+{"id": "chr:hank-tate", "name": "Hank Tate", "portrayed_by": "per:hugh-dane"}
+{"id": "chr:hedda-schrute", "name": "Hedda Schrute"}
+{"id": "chr:heindl", "name": "Heindl"}
+{"id": "chr:helene-beesly", "name": "Helene Beesly"}
+{"id": "chr:holly-flax", "name": "Holly Flax", "portrayed_by": "per:amy-ryan", "summary": "Personalistka, v S5 dočasně nahradí Tobyho; v S7 se k Michaelovi vrací a zasnoubí se s ním.", "billing": "host S4, vedlejší S5, Starring S7", "confidence": "B", "evidence": [{"source": "src:104"}, {"source": "src:100"}], "layer": "canon"}
+{"id": "chr:isabel", "name": "Isabel"}
+{"id": "chr:jake-palmer", "name": "Jake Palmer", "portrayed_by": "per:spencer-daniels"}
+{"id": "chr:jan-levinson", "name": "Jan Levinson", "portrayed_by": "per:melora-hardin", "summary": "Michaelova nadřízená z centrály; vztah s Michaelem začíná v The Client a končí po večeři v Dinner Party.", "billing": "podle tabulky seznamu postav", "confidence": "B", "evidence": [{"source": "src:100"}, {"source": "src:104"}], "layer": "canon"}
+{"id": "chr:jeb-schrute", "name": "Jeb Schrute"}
+{"id": "chr:jim-halpert", "name": "Jim Halpert", "portrayed_by": "per:john-krasinski", "summary": "Prodejce, jehož žerty míří hlavně na Dwighta. Po Casino Night odchází do Stamfordu, po sloučení se vrací, v S6 se stává spolumanažerem a v S9 se podílí na sportovní agentuře Athlead. Pam si bere v Niagara.", "billing": "hlavní role S1 až S9", "based_on": "Tim Canterbury", "confidence": "B", "evidence": [{"source": "src:102"}], "layer": "canon"}
+{"id": "chr:karen-filippelli", "name": "Karen Filippelli", "portrayed_by": "per:rashida-jones", "summary": "Prodejkyně ve Stamfordu, později regionální manažerka v Utice; Jimova přítelkyně v S3.", "billing": "vedlejší S3, host S4 a S7", "confidence": "B", "evidence": [{"source": "src:104"}, {"source": "src:102"}], "layer": "canon"}
+{"id": "chr:katy-moore", "name": "Katy Moore", "portrayed_by": "per:amy-adams"}
+{"id": "chr:kelly-kapoor", "name": "Kelly Kapoor", "portrayed_by": "per:mindy-kaling", "summary": "Zákaznická podpora. V premiéře S9 odchází s manželem Ravim, vrací se ve finále.", "billing": "vedlejší S1, Starring od S3", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:kevin-malone", "name": "Kevin Malone", "portrayed_by": "per:brian-baumgartner", "summary": "Účetní.", "billing": "vedlejší S1, Starring od S2", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:linda-drug-tester", "name": "Linda (drug tester)", "portrayed_by": "per:marilyn-brett"}
+{"id": "chr:melissa-hudson", "name": "Melissa Hudson", "portrayed_by": "per:jazz-raycole"}
+{"id": "chr:meredith-palmer", "name": "Meredith Palmer", "portrayed_by": "per:kate-flannery", "summary": "V S1 vedena jako účetní, později vztahy s dodavateli.", "billing": "vedlejší S1, Starring od S2", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:michael-scott", "name": "Michael Scott", "portrayed_by": "per:steve-carell", "summary": "Regionální manažer scrantonské pobočky, který chce být hlavně oblíbený. Začínal jako obchodník a v letech 1996 a 1997 byl Top Salesman. V S5 odchází a zakládá Michael Scott Paper Company, kterou Dunder Mifflin odkoupí, a on se vrací. V Goodbye, Michael se zasnoubí s Holly a odjíždí do Colorada; ve finále se vrací jako Dwightův svědek.", "billing": "hlavní role S1 až S7, host ve finále", "based_on": "David Brent (Ricky Gervais)", "confidence": "B", "evidence": [{"source": "src:100"}], "layer": "canon"}
+{"id": "chr:mose-schrute", "name": "Mose Schrute", "portrayed_by": "per:mike-schur"}
+{"id": "chr:nellie-bertram", "name": "Nellie Bertram", "portrayed_by": "per:catherine-tate", "summary": "Prezidentka zvláštních projektů Sabre, najatá Jo Bennett v S8.", "billing": "host S8, Starring S9", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:oscar-martinez", "name": "Oscar Martinez", "portrayed_by": "per:oscar-nunez", "summary": "Účetní. Michael ho v premiéře S3 vyoutuje.", "billing": "vedlejší S1, Starring od S2", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:pam-beesly", "name": "Pam Beesly", "portrayed_by": "per:jenna-fischer", "summary": "Recepční, která se přes kurz na Pratt Institute, prodej v Michael Scott Paper Company a pozici office administrator dostane k vlastní dráze. Vdává se za Jima, mají dceru Cece a syna Phillipa; ve finále odcházejí do Austinu.", "billing": "hlavní role S1 až S9", "based_on": "Dawn Tinsley", "confidence": "B", "evidence": [{"source": "src:103"}], "layer": "canon"}
+{"id": "chr:pete-miller", "name": "Pete Miller", "portrayed_by": "per:jake-lacy", "summary": "Zákaznická podpora; začne chodit s Erin.", "billing": "Starring S9", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:phillip-halpert", "name": "Phillip Halpert"}
+{"id": "chr:phillip-schrute", "name": "Phillip Halsted Schrute"}
+{"id": "chr:phyllis-lapin", "name": "Phyllis Lapin", "portrayed_by": "per:phyllis-smith", "summary": "Obchodní zástupkyně, rozená Lapin, později Vance.", "billing": "vedlejší S1, Starring od S2", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:robert-california", "name": "Robert California", "portrayed_by": "per:james-spader", "summary": "V S8 generální ředitel Dunder Mifflin; odchází, když firmu koupí David Wallace.", "billing": "host S7, hlavní role S8", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:roy-anderson", "name": "Roy Anderson", "portrayed_by": "per:david-denman", "summary": "Skladník a Pamin snoubenec; v S3 vyhozen po útoku na Jima, později se s Jimem a Pam usmíří.", "billing": "vedlejší S1, Starring v S2", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:ryan-howard", "name": "Ryan Howard", "portrayed_by": "per:bj-novak", "summary": "Brigádník z pilotu; v seznamu postav hlavní role S1 až S8, v S9 jako Starring. Odchází v premiéře S9.", "billing": "hlavní role S1 až S8", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:sadiq", "name": "Sadiq"}
+{"id": "chr:sasha-flenderson", "name": "Sasha Flenderson", "portrayed_by": "per:delaney-ruth-farrell"}
+{"id": "chr:sensei-ira", "name": "Sensei Ira", "portrayed_by": "per:lance-krall"}
+{"id": "chr:shirley", "name": "Shirley"}
+{"id": "chr:stanley-hudson", "name": "Stanley Hudson", "portrayed_by": "per:leslie-david-baker", "summary": "Obchodní zástupce; ve finále odchází do důchodu.", "billing": "vedlejší S1, Starring od S2", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:toby-flenderson", "name": "Toby Flenderson", "portrayed_by": "per:paul-lieberstein", "summary": "Personalista. Odchází do Kostariky a v S5 ho dočasně nahradí Holly; na konci S9 ho Dwight vyhodí.", "billing": "vedlejší S1, Starring od S3", "confidence": "B", "evidence": [{"source": "src:104"}], "layer": "canon"}
+{"id": "chr:todd-packer", "name": "Todd Packer", "portrayed_by": "per:david-koechner"}
+{"id": "chr:zeke-schrute", "name": "Zeke Schrute"}

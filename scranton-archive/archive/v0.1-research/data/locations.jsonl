@@ -1,0 +1,24 @@
+{"id": "loc:scranton-business-park", "name": "Scranton Business Park", "parent": null, "kind": "building", "layer": "canon", "address": "1725 Slough Avenue", "confidence": "B", "evidence": [{"source": "src:018"}]}
+{"id": "loc:dm-scranton", "name": "Dunder Mifflin Scranton, Suite 200", "parent": "loc:scranton-business-park", "kind": "suite", "layer": "canon"}
+{"id": "loc:dm-scranton.reception", "name": "Reception", "parent": "loc:dm-scranton", "kind": "zone"}
+{"id": "loc:dm-scranton.bullpen", "name": "Main bullpen", "parent": "loc:dm-scranton", "kind": "zone"}
+{"id": "loc:dm-scranton.bullpen.pod-sales-a", "name": "Pod: Jim / Dwight", "parent": "loc:dm-scranton.bullpen", "kind": "pod"}
+{"id": "loc:dm-scranton.bullpen.pod-sales-b", "name": "Pod: Phyllis / Stanley", "parent": "loc:dm-scranton.bullpen", "kind": "pod"}
+{"id": "loc:dm-scranton.bullpen.pod-accounting", "name": "Pod: Accounting", "parent": "loc:dm-scranton.bullpen", "kind": "pod"}
+{"id": "loc:dm-scranton.bullpen.pod-creed-devon", "name": "Pod: Creed / Devon", "parent": "loc:dm-scranton.bullpen", "kind": "pod", "valid_to": "ep:s06e03", "note": "Na jeho místě vzniká kancelář (The Promotion), zdroj src:018, jistota C"}
+{"id": "loc:dm-scranton.bullpen.ws-meredith", "name": "Meredith's desk", "parent": "loc:dm-scranton.bullpen", "kind": "workstation"}
+{"id": "loc:dm-scranton.michael-office", "name": "Michael's office", "parent": "loc:dm-scranton", "kind": "room"}
+{"id": "loc:dm-scranton.conference", "name": "Conference room", "parent": "loc:dm-scranton", "kind": "room"}
+{"id": "loc:dm-scranton.annex", "name": "Annex", "parent": "loc:dm-scranton", "kind": "zone"}
+{"id": "loc:dm-scranton.annex.ws-kelly", "name": "Kelly's desk", "parent": "loc:dm-scranton.annex", "kind": "workstation"}
+{"id": "loc:dm-scranton.annex.ws-toby", "name": "Toby's desk", "parent": "loc:dm-scranton.annex", "kind": "workstation"}
+{"id": "loc:dm-scranton.annex.ws-ryan", "name": "Ryan's desk (S2)", "parent": "loc:dm-scranton.annex", "kind": "workstation", "confidence": "C"}
+{"id": "loc:dm-scranton.annex.ws-vacant", "name": "Vacant desk next to Kelly", "parent": "loc:dm-scranton.annex", "kind": "workstation"}
+{"id": "loc:dm-scranton.kitchen", "name": "Kitchen", "parent": "loc:dm-scranton", "kind": "room", "confidence": "C"}
+{"id": "loc:dm-scranton.break-room", "name": "Break room", "parent": "loc:dm-scranton", "kind": "room", "confidence": "C"}
+{"id": "loc:dm-scranton.restrooms", "name": "Restrooms", "parent": "loc:dm-scranton", "kind": "room"}
+{"id": "loc:dm-scranton.jim-office", "name": "Office built in The Promotion (Jim, later Darryl)", "parent": "loc:dm-scranton", "kind": "room", "valid_from": "ep:s06e03", "confidence": "A", "evidence": [{"source": "src:023"}]}
+{"id": "loc:dm-warehouse", "name": "Warehouse", "parent": "loc:scranton-business-park", "kind": "zone"}
+{"id": "loc:scranton-business-park.parking", "name": "Parking lot", "parent": "loc:scranton-business-park", "kind": "exterior"}
+{"id": "loc:prod.century-studio", "name": "Century Studio Corporation, 3322 La Cienega Pl, Culver City", "parent": null, "kind": "production_site", "layer": "production", "valid_to": "ep:s01e06", "confidence": "B", "evidence": [{"source": "src:002"}, {"source": "src:004"}]}
+{"id": "loc:prod.chandler-valley", "name": "Chandler Valley Center Studios, 13927 Saticoy St, Los Angeles", "parent": null, "kind": "production_site", "layer": "production", "valid_from": "ep:s02e01", "confidence": "A", "evidence": [{"source": "src:005"}, {"source": "src:007"}], "aliases": ["Van Nuys", "Panorama City", "Quixote Chandler Studios"]}

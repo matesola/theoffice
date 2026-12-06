@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://matesola.com/toa/schema/claim.schema.json",
+  "title": "claim",
+  "type": "object",
+  "required": [
+    "id",
+    "subject",
+    "predicate",
+    "object",
+    "layer",
+    "confidence",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^clm:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "subject": {
+      "type": "string",
+      "pattern": "^(ser|sea|ep|ver|story|chr|per|org|loc|lst|layout|shell|plc|occ|obj|app|evt|rel|emp|gag|mus|ref|err|ann|epc|gold|thy|col|src|clm|cnf|wsr|web|node):[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "predicate": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "object": {},
+    "valid_from": {
+      "type": "string",
+      "pattern": "^ep:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "valid_to": {
+      "type": "string",
+      "pattern": "^ep:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "contradicts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^clm:[a-z0-9][a-z0-9.\\-]*$"
+      }
+    },
+    "confidence": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "X"
+      ]
+    },
+    "layer": {
+      "enum": [
+        "canon",
+        "production",
+        "trivia",
+        "theory",
+        "interpretation"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+          },
+          "locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "added": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

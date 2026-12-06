@@ -1,0 +1,251 @@
+{
+ "episode": {
+  "id": "ep:s01e02",
+  "season": "sea:s01",
+  "number": 2,
+  "overall_number": 2,
+  "title": "Diversity Day",
+  "air_date": "2005-03-29",
+  "directors": [
+   "Ken Kwapis"
+  ],
+  "writers": [
+   "B. J. Novak"
+  ],
+  "production_code": "1002",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   },
+   {
+    "source": "src:105"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s01e02.nbc",
+   "episode": "ep:s01e02",
+   "type": "nbc",
+   "runtime_min": null
+  }
+ ],
+ "content": {
+  "id": "epc:s01e02",
+  "episode": "ep:s01e02",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   }
+  ],
+  "summary": "Michaelova nepovedená imitace skeče Chrise Rocka vede k semináři o diverzitě, který vede konzultant Al Brown. Michael pak pořádá vlastní verzi s kartičkami na čele a napětí přeroste v konflikt. Jim mezitím přijde o prodloužení smlouvy, které uzavře Dwight, a nabere naději, když mu Pam usne na rameni.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "viewers_us_m": 5.95,
+  "note": "Souhrn přeložen a zkrácen z tabulky epizod Wikipedie.",
+  "added": "2026-12-06"
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s01e02.001",
+   "episode": "ep:s01e02",
+   "kind": "set",
+   "text": "Pam měla za stolem průmyslovou skartovačku velikosti kopírky; štáb se přel o její přesun a skoro se nepoužívala.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:pam-beesly"
+   ]
+  },
+  {
+   "id": "ann:s01e02.002",
+   "episode": "ep:s01e02",
+   "kind": "set",
+   "text": "Ve skutečné kanceláři S1 nesměl štáb hýbat zdmi, okny ani nábytkem; přesunout šel jen fíkus.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "loc:prod.century-studio"
+   ]
+  },
+  {
+   "id": "ann:s01e02.003",
+   "episode": "ep:s01e02",
+   "kind": "set",
+   "text": "Konferenční stůl se pro scény odstraňoval, ale nikdy se neukáže, kam se uklízí; Angela tomu říká velká záhada.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e02.004",
+   "episode": "ep:s01e02",
+   "kind": "prop",
+   "text": "V úvodním záběru je u Phyllisina stolu panenka Homera Simpsona jako pozdrav Grega Danielse.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:greg-daniels"
+   ]
+  },
+  {
+   "id": "ann:s01e02.005",
+   "episode": "ep:s01e02",
+   "kind": "prop",
+   "text": "Na Kevinově přepážce visí žlutá pozvánka se sypáním, kterou nakreslila Angela.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107",
+     "locator": "ep 6:40"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:angela-kinsey"
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "6:40",
+    "note": "Časový kód z podcastu, verze epizody neurčena."
+   }
+  },
+  {
+   "id": "ann:s01e02.006",
+   "episode": "ep:s01e02",
+   "kind": "prop",
+   "text": "Na dveřích Michaelovy kanceláře je přilepený neidentifikovaný kreslený vtip.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107",
+     "locator": "ep 8:30"
+    }
+   ],
+   "added": "2026-12-06",
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "8:30",
+    "note": "Časový kód z podcastu, verze epizody neurčena."
+   }
+  },
+  {
+   "id": "ann:s01e02.007",
+   "episode": "ep:s01e02",
+   "kind": "set",
+   "text": "Počítače neměly internet až do července 2006 a většina byla plastová maketa; skutečné měly v pilotu Jenna, John a Rainn.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e02.008",
+   "episode": "ep:s01e02",
+   "kind": "writing",
+   "text": "Kartičky na čele byly ve scénáři, ne improvizace.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e02.009",
+   "episode": "ep:s01e02",
+   "kind": "deleted",
+   "text": "Vystřiženo: Jim Dwightovi podstrčí kartičku s nápisem Dwight.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "gag:jim-pranks-dwight"
+   ]
+  },
+  {
+   "id": "ann:s01e02.010",
+   "episode": "ep:s01e02",
+   "kind": "prop",
+   "text": "Rainn strčil do skartovačky falešnou platební kartu a skoro ji rozbil.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:rainn-wilson"
+   ]
+  },
+  {
+   "id": "ann:s01e02.011",
+   "episode": "ep:s01e02",
+   "kind": "deleted",
+   "text": "Vystřižen Pamin vtip se zkratkou incest.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:107"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": []
+}

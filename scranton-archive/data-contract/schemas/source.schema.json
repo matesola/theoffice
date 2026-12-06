@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://matesola.com/toa/schema/source.schema.json",
+  "title": "source",
+  "type": "object",
+  "required": [
+    "id",
+    "tier",
+    "type",
+    "title",
+    "url",
+    "accessed"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "tier": {
+      "enum": [
+        "T0",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "type": {
+      "enum": [
+        "episode",
+        "podcast",
+        "book",
+        "article",
+        "wiki",
+        "interview",
+        "dvd_commentary",
+        "official"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "accessed": {
+      "type": "string"
+    },
+    "published": {
+      "type": "string"
+    },
+    "extraction": {
+      "type": "string"
+    },
+    "derived_from": {
+      "type": "string",
+      "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "license_note": {
+      "type": "string"
+    },
+    "confidence": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "X"
+      ]
+    },
+    "layer": {
+      "enum": [
+        "canon",
+        "production",
+        "trivia",
+        "theory",
+        "interpretation"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+          },
+          "locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "added": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

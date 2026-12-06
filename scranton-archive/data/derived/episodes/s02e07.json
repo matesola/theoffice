@@ -1,0 +1,470 @@
+{
+ "episode": {
+  "id": "ep:s02e07",
+  "season": "sea:s02",
+  "number": 7,
+  "overall_number": 13,
+  "title": "The Client",
+  "air_date": "2005-11-08",
+  "directors": [
+   "Greg Daniels"
+  ],
+  "writers": [
+   "Paul Lieberstein"
+  ],
+  "production_code": "2005",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e07.dvd",
+   "episode": "ep:s02e07",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e07.nbc",
+   "episode": "ep:s02e07",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e07.superfan",
+   "episode": "ep:s02e07",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": null,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e07",
+  "episode": "ep:s02e07",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:082"
+   }
+  ],
+  "summary": "Michael a Jan jedou uzavřít důležitou zakázku s okresním úředníkem Christianem. Michael změní místo schůzky na Chili's a místo vyjednávání vtipkuje a zpívá znělku o žebírkách, Jan zuří. Překvapivě ale právě jeho styl obchod uzavře a večer skončí polibkem s Jan. V kanceláři zatím zaměstnanci najdou a nahlas čtou Michaelův scénář Threat Level Midnight. Jim a Pam stráví večer na střeše při improvizovaném rande.",
+  "subplots": [
+   "Čtení Threat Level Midnight v zasedačce.",
+   "Jim a Pam: večeře na střeše, sdílená sluchátka.",
+   "Michael a Jan: začátek vztahu."
+  ],
+  "key_events": [
+   "Schůzka v Chili's.",
+   "Baby back ribs duet.",
+   "Uzavření obchodu.",
+   "Polibek Michaela a Jan.",
+   "Pam čte scénář nahlas."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:jan-levinson",
+   "chr:christian-client",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor"
+  ],
+  "locations": [
+   "loc:dm-scranton.conference",
+   "loc:chilis-scranton",
+   "loc:dm-scranton.roof"
+  ],
+  "props": [
+   "obj:threat-level-midnight-script",
+   "obj:threat-level-midnight-poster",
+   "obj:jim-pam-ipod",
+   "obj:michael-mouth-tie"
+  ],
+  "gags": [
+   "gag:threat-level-midnight",
+   "gag:michael-jan"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 7.5
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e07.001",
+   "episode": "ep:s02e07",
+   "kind": "set",
+   "text": "Kancelář nemá podatelnu; poštu řeší Pam, vozík se tlačí zřídka.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:25:38"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.002",
+   "episode": "ep:s02e07",
+   "kind": "set",
+   "text": "Na Jennině recepci fotka její sestry a švagra.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:03:54"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.003",
+   "episode": "ep:s02e07",
+   "kind": "prop",
+   "text": "Kravata s ústy: kostýmní oddělení připravilo sedm variant, Greg Daniels vybral jednu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:08:34"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.004",
+   "episode": "ep:s02e07",
+   "kind": "prop",
+   "text": "Skicy k plakátu Threat Level Midnight kreslil sám Greg Daniels; nechal své hrubší kresby místo profesionálních.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:07:18"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.005",
+   "episode": "ep:s02e07",
+   "kind": "improv",
+   "text": "Tim Meadows improvizoval repliku o baby back; podle Melory Hardin byla improvizovaná celá pasáž, začátek písně byl podle Meadowse ve scénáři.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:082"
+    },
+    {
+     "source": "src:058",
+     "locator": "pod 00:09:07"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.006",
+   "episode": "ep:s02e07",
+   "kind": "improv",
+   "text": "Michaelův telefonát s Jan pod stolem improvizoval Carell; Daniels ho tam posadil, aby kamera neviděla jeho ústa.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:55:17"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.007",
+   "episode": "ep:s02e07",
+   "kind": "deleted",
+   "text": "Vysvětlení překlepu Dwigt bylo doplněno dotáčkou.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:44:10"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.008",
+   "episode": "ep:s02e07",
+   "kind": "music",
+   "text": "Na střeše Jenna a John skutečně poslouchali skladbu od Interpol; kterou, si Jenna nepamatuje. Název písně v epizodě přepis neuvádí.",
+   "layer": "canon",
+   "confidence": "C",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:51:00"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 14:34",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "P",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.009",
+   "episode": "ep:s02e07",
+   "kind": "casting",
+   "text": "Christiana hraje Tim Meadows; nejdřív roli odmítl. Melora Hardin získala roli Jan na poslední chvíli.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:42:40"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.010",
+   "episode": "ep:s02e07",
+   "kind": "trivia",
+   "text": "Shrnutí epizody v podcastu načetla Catherine Zeta-Jones.",
+   "layer": "trivia",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:02:04"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.011",
+   "episode": "ep:s02e07",
+   "kind": "writing",
+   "text": "Scenáristé chtěli, aby Jim a Pam měli rande, aniž by si to uvědomili; konec napsali jako první.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:08:18"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.012",
+   "episode": "ep:s02e07",
+   "kind": "continuity",
+   "text": "Michael tvrdí, že Chili's je pár bloků od kanceláře; nejbližší je podle hostitelek asi půl hodiny daleko ve Wilkes-Barre.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "pod 00:28:00"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.013",
+   "episode": "ep:s02e07",
+   "kind": "continuity",
+   "text": "Polibek Michaela a Jan v 15:21; podle Melory Hardin byl použit první take.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:058",
+     "locator": "ep 15:21"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 15:21",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:058",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e07.014",
+   "episode": "ep:s02e07",
+   "kind": "production",
+   "text": "NBC objednala plnou řadu 22 epizod během natáčení této epizody.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:082"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e07.015",
+   "episode": "ep:s02e07",
+   "kind": "production",
+   "text": "Polibek Michaela a Jan se podle Novaka točil mnohokrát; tvrzení o použití prvního záběru tím není vyloučeno.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:082"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e07.016",
+   "episode": "ep:s02e07",
+   "kind": "culture",
+   "text": "Reference: Oklahoma!, parodie na bondovky (Michaelův scénář).",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:082"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "gag:threat-level-midnight"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e07.01",
+   "from": "ep:s02e07",
+   "to": "ep:s07e17",
+   "type": "related",
+   "reason": "Threat Level Midnight jako film",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e07.02",
+   "from": "ep:s02e07",
+   "to": "ep:s02e01",
+   "type": "related",
+   "reason": "Chili's znovu",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e07.03",
+   "from": "ep:s02e07",
+   "to": "ep:s02e09",
+   "type": "related",
+   "reason": "Michael a Jan pokračování",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

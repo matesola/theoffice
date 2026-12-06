@@ -1,0 +1,228 @@
+{
+ "episode": {
+  "id": "ep:s01e04",
+  "season": "sea:s01",
+  "number": 4,
+  "overall_number": 4,
+  "title": "The Alliance",
+  "air_date": "2005-04-12",
+  "directors": [
+   "Bryan Gordon"
+  ],
+  "writers": [
+   "Michael Schur"
+  ],
+  "production_code": "1004",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   },
+   {
+    "source": "src:105"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s01e04.nbc",
+   "episode": "ep:s01e04",
+   "type": "nbc",
+   "runtime_min": null
+  }
+ ],
+ "content": {
+  "id": "epc:s01e04",
+  "episode": "ep:s01e04",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   }
+  ],
+  "summary": "Fámy o propouštění kancelář znejistí a Dwight uzavře s Jimem spojenectví po vzoru reality show Survivor, ke kterému se později přidá Pam. Michael uspořádá Meredith předčasnou oslavu narozenin a svými pokusy o vtipné přání ji zkazí.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:meredith-palmer"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "viewers_us_m": 5.26,
+  "note": "Souhrn přeložen a zkrácen z tabulky epizod Wikipedie.",
+  "added": "2026-12-06"
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s01e04.001",
+   "episode": "ep:s01e04",
+   "kind": "production",
+   "text": "V krabici byl při většině záběrů propsový mistr Phil Shea; Rainn do ní vlezl až po nasvícení a kutálení.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:109",
+     "locator": "pod 00:37:52"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:phil-shea",
+    "per:rainn-wilson"
+   ]
+  },
+  {
+   "id": "ann:s01e04.002",
+   "episode": "ep:s01e04",
+   "kind": "production",
+   "text": "Na kaskadéra nebyl rozpočet, Phil si koupil vlastní chrániče loktů a kolen.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:109",
+     "locator": "pod 00:38:05"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:phil-shea"
+   ]
+  },
+  {
+   "id": "ann:s01e04.003",
+   "episode": "ep:s01e04",
+   "kind": "prop",
+   "text": "Phil objednal asi 100 krabic na míru od výrobce ze San Diega se čtyřdenní lhůtou; grafika se dodělala dva dny před natáčením.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:109",
+     "locator": "pod 00:40:08"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:phil-shea"
+   ]
+  },
+  {
+   "id": "ann:s01e04.004",
+   "episode": "ep:s01e04",
+   "kind": "set",
+   "text": "Krabice na regálech skladu měly zajistit, aby ta Dwightova nevypadala nepatřičně.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:109",
+     "locator": "pod 00:40:47"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "loc:dm-warehouse"
+   ]
+  },
+  {
+   "id": "ann:s01e04.005",
+   "episode": "ep:s01e04",
+   "kind": "trivia",
+   "text": "Po posledním záběru nechal štáb Phila v krabici jako žert.",
+   "layer": "trivia",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:109",
+     "locator": "pod 00:42:37"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:phil-shea"
+   ]
+  },
+  {
+   "id": "ann:s01e04.006",
+   "episode": "ep:s01e04",
+   "kind": "prop",
+   "text": "Na Dwightově stole je šest baseballových bobbleheadů.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:109",
+     "locator": "pod 00:17:26"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:dwight-schrute"
+   ]
+  },
+  {
+   "id": "ann:s01e04.007",
+   "episode": "ep:s01e04",
+   "kind": "deleted",
+   "text": "Vystřižené scény S1 na DVD obsahují Dwightovo heslo Frodo a tuňákový sendvič.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:109",
+     "locator": "pod 00:09:06"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e04.008",
+   "episode": "ep:s01e04",
+   "kind": "continuity",
+   "text": "Angelino oblečení se liší mezi kopírkou a stolem.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:109",
+     "locator": "pod 00:19:23"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:angela-martin"
+   ]
+  },
+  {
+   "id": "ann:s01e04.009",
+   "episode": "ep:s01e04",
+   "kind": "production",
+   "text": "Steve Carell snědl při každém záběru celý kus rekvizitního zmrzlinového dortu.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:109",
+     "locator": "pod 00:46:40"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:steve-carell"
+   ]
+  }
+ ],
+ "relations": []
+}

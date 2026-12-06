@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://matesola.com/toa/schema/annotation.schema.json",
+  "title": "annotation",
+  "type": "object",
+  "required": [
+    "id",
+    "episode",
+    "kind",
+    "text",
+    "layer",
+    "confidence",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ann:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "episode": {
+      "type": "string",
+      "pattern": "^ep:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "kind": {
+      "enum": [
+        "production",
+        "set",
+        "prop",
+        "improv",
+        "deleted",
+        "music",
+        "culture",
+        "costume",
+        "casting",
+        "writing",
+        "continuity",
+        "superfan",
+        "trivia"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 10
+    },
+    "timecode": {
+      "type": "object",
+      "required": [
+        "version"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^ver:([a-z0-9.\\-]+|unknown)$"
+        },
+        "start_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "raw": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(ser|sea|ep|ver|story|chr|per|org|loc|lst|layout|shell|plc|occ|obj|app|evt|rel|emp|gag|mus|ref|err|ann|epc|gold|thy|col|src|clm|cnf|wsr|web|node):[a-z0-9][a-z0-9.\\-]*$"
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "status",
+        "against",
+        "date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "C",
+            "P",
+            "N",
+            "X"
+          ]
+        },
+        "against": {
+          "type": "string",
+          "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+        },
+        "method": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        }
+      }
+    },
+    "confidence": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "X"
+      ]
+    },
+    "layer": {
+      "enum": [
+        "canon",
+        "production",
+        "trivia",
+        "theory",
+        "interpretation"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+          },
+          "locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "added": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

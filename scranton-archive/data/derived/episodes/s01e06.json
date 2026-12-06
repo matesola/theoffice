@@ -1,0 +1,322 @@
+{
+ "episode": {
+  "id": "ep:s01e06",
+  "season": "sea:s01",
+  "number": 6,
+  "overall_number": 6,
+  "title": "Hot Girl",
+  "air_date": "2005-04-26",
+  "directors": [
+   "Amy Heckerling"
+  ],
+  "writers": [
+   "Mindy Kaling"
+  ],
+  "production_code": "1003",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   },
+   {
+    "source": "src:105"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s01e06.nbc",
+   "episode": "ep:s01e06",
+   "type": "nbc",
+   "runtime_min": null
+  }
+ ],
+ "content": {
+  "id": "epc:s01e06",
+  "episode": "ep:s01e06",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   }
+  ],
+  "summary": "Návštěva prodavačky kabelek Katy Moore rozpoutá souboj Michaela a Dwighta o její pozornost. Michael utratí odměnu pro nejlepšího prodejce za espresso kávovar, aby na ni udělal dojem, ale Katy odchází s Jimem.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:katy-moore"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "viewers_us_m": 4.83,
+  "note": "Souhrn přeložen a zkrácen z tabulky epizod Wikipedie.",
+  "added": "2026-12-06"
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s01e06.001",
+   "episode": "ep:s01e06",
+   "kind": "writing",
+   "text": "První epizoda Mindy Kaling; celkem jich napsala 22.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:01:26"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:mindy-kaling"
+   ]
+  },
+  {
+   "id": "ann:s01e06.002",
+   "episode": "ep:s01e06",
+   "kind": "writing",
+   "text": "Pracovní název Purse Girl, první verze měla 39 stran.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:03:26"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e06.003",
+   "episode": "ep:s01e06",
+   "kind": "casting",
+   "text": "Amy Adams točila ještě před premiérou filmu Junebug a později se vrátila ve dvou epizodách.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:05:31"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:amy-adams",
+    "chr:katy-moore"
+   ]
+  },
+  {
+   "id": "ann:s01e06.004",
+   "episode": "ep:s01e06",
+   "kind": "casting",
+   "text": "Roli Katy nejdřív celý den hrála jiná herečka, která nesedla; nahradila ji Amy Adams.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:111",
+     "locator": "pod ~00:02:26"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:katy-moore"
+   ]
+  },
+  {
+   "id": "ann:s01e06.005",
+   "episode": "ep:s01e06",
+   "kind": "prop",
+   "text": "Kabelky koupil Phil Shea v centru Los Angeles; Angela věří, že se kvůli rozpočtu vracely.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:17:05"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:phil-shea"
+   ]
+  },
+  {
+   "id": "ann:s01e06.006",
+   "episode": "ep:s01e06",
+   "kind": "prop",
+   "text": "Kávovar byl zapůjčen od Starbucks a vrácen.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:49:37"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e06.007",
+   "episode": "ep:s01e06",
+   "kind": "prop",
+   "text": "Panenka E.T. na Jimově stole zůstává nevysvětlená.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:34:31"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:jim-halpert"
+   ]
+  },
+  {
+   "id": "ann:s01e06.008",
+   "episode": "ep:s01e06",
+   "kind": "improv",
+   "text": "Scéna, kdy Jim a Pam komentují dění, byla improvizovaná, nápad Johna Krasinského.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:35:00"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:john-krasinski"
+   ]
+  },
+  {
+   "id": "ann:s01e06.009",
+   "episode": "ep:s01e06",
+   "kind": "improv",
+   "text": "Angela improvizovala repliku o šedé, tmavě šedé a antracitové.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:41:29"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:angela-kinsey"
+   ]
+  },
+  {
+   "id": "ann:s01e06.010",
+   "episode": "ep:s01e06",
+   "kind": "writing",
+   "text": "Scéna, kdy Ryan myje Michaelovo auto, byla ve scénáři.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:42:29"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e06.011",
+   "episode": "ep:s01e06",
+   "kind": "production",
+   "text": "Prvních šest epizod se točilo v kancelářské budově v Culver City; parkoviště se od S2 liší.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:44:34"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "loc:prod.century-studio"
+   ]
+  },
+  {
+   "id": "ann:s01e06.012",
+   "episode": "ep:s01e06",
+   "kind": "continuity",
+   "text": "V montáži mluvících hlav je jako Meredith jiná herečka (Henriette) ze záběrů pilotu před příchodem Kate Flannery.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:110",
+     "locator": "pod 00:48:46"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:meredith-palmer"
+   ]
+  },
+  {
+   "id": "ann:s01e06.013",
+   "episode": "ep:s01e06",
+   "kind": "superfan",
+   "text": "Superfan verze přidává delší improvizaci Amy Adams na recepci, Dwighta a Kevina zírající na Katy, schůzku na chodbě, Michaelův rýpanec do Tobyho, Dwighta kupujícího kabelku, vyzváněcí tón Mambo No. 5 a Michaelovu mluvící hlavu o mapách.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:111",
+     "locator": "pod ~00:20:58"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e06.014",
+   "episode": "ep:s01e06",
+   "kind": "set",
+   "text": "Za Dwightem visí obraz Mount Rushmore a v Michaelově kanceláři chybí příborník známý z pozdějších řad.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:111"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e06.015",
+   "episode": "ep:s01e06",
+   "kind": "set",
+   "text": "Chodba za konferenční místností byla skutečný prostor budovy.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:111"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "loc:prod.century-studio"
+   ]
+  }
+ ],
+ "relations": []
+}

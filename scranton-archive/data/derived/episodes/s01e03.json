@@ -1,0 +1,184 @@
+{
+ "episode": {
+  "id": "ep:s01e03",
+  "season": "sea:s01",
+  "number": 3,
+  "overall_number": 3,
+  "title": "Health Care",
+  "air_date": "2005-04-05",
+  "directors": [
+   "Ken Whittingham"
+  ],
+  "writers": [
+   "Paul Lieberstein"
+  ],
+  "production_code": "1006",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   },
+   {
+    "source": "src:105"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s01e03.nbc",
+   "episode": "ep:s01e03",
+   "type": "nbc",
+   "runtime_min": null
+  }
+ ],
+ "content": {
+  "id": "epc:s01e03",
+  "episode": "ep:s01e03",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   }
+  ],
+  "summary": "Michael pověří Dwighta výběrem levnějšího zdravotního pojištění a vybraný plán okleští výhody, což kancelář rozzlobí. Michael slíbí překvapení na usmířenou, ale nikdy ho nedodá. Jim a Pam se mezitím baví Dwightovými formuláři s vymyšlenými nemocemi.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "viewers_us_m": 5.83,
+  "note": "Souhrn přeložen a zkrácen z tabulky epizod Wikipedie.",
+  "added": "2026-12-06"
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s01e03.001",
+   "episode": "ep:s01e03",
+   "kind": "production",
+   "text": "Natočena jako šestá, tedy poslední epizoda S1, i když se vysílala jako třetí.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:108"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e03.002",
+   "episode": "ep:s01e03",
+   "kind": "set",
+   "text": "Cedulka na okně konferenční místnosti odkazuje na Garethovu linku z britské verze.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:108"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e03.003",
+   "episode": "ep:s01e03",
+   "kind": "continuity",
+   "text": "Devon a Creed jsou tu poprvé vidět u svých stolů.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:108"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:devon-white",
+    "chr:creed-bratton"
+   ]
+  },
+  {
+   "id": "ann:s01e03.004",
+   "episode": "ep:s01e03",
+   "kind": "prop",
+   "text": "Na Jimově stole stojí panenka E.T.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:108",
+     "locator": "ep ~14:35"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:jim-halpert"
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "~14:35",
+    "note": "Časový kód z podcastu, verze epizody neurčena."
+   }
+  },
+  {
+   "id": "ann:s01e03.005",
+   "episode": "ep:s01e03",
+   "kind": "improv",
+   "text": "Rozhovor v účtárně byl improvizovaný; kameraman Matt Sohn navrhl ho zkrátit.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:108"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e03.006",
+   "episode": "ep:s01e03",
+   "kind": "improv",
+   "text": "Nemoc hot dog fingers vymyslel Kevin Isola, Rainnův kamarád na návštěvě; improvizovaná byla i Rainnova replika o vagíně.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:108"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:rainn-wilson"
+   ]
+  },
+  {
+   "id": "ann:s01e03.007",
+   "episode": "ep:s01e03",
+   "kind": "casting",
+   "text": "Creedův hlas v telefonu je jeho první mluvená role; první skutečnou repliku improvizoval už v Diversity Day.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:108"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:creed-bratton"
+   ]
+  }
+ ],
+ "relations": []
+}

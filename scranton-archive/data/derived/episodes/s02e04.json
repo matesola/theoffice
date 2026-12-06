@@ -1,0 +1,467 @@
+{
+ "episode": {
+  "id": "ep:s02e04",
+  "season": "sea:s02",
+  "number": 4,
+  "overall_number": 10,
+  "title": "The Fire",
+  "air_date": "2005-10-11",
+  "directors": [
+   "Ken Kwapis"
+  ],
+  "writers": [
+   "B. J. Novak"
+  ],
+  "production_code": "2001",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e04.dvd",
+   "episode": "ep:s02e04",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e04.nbc",
+   "episode": "ep:s02e04",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e04.superfan",
+   "episode": "ep:s02e04",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": 31,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e04",
+  "episode": "ep:s02e04",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:077"
+   }
+  ],
+  "summary": "Toustovač v kuchyňce chytne a celá kancelář se musí evakuovat na rozpálené parkoviště. Zatímco čekají na hasiče, Jim rozehraje hru Desert Island a později Who Would You Do. Michael se snaží být mentorem nového brigádníka Ryana, což Dwighta žárlivě uráží. Nakonec vyjde najevo, že oheň způsobil Ryan, když si ohříval sýrovou pitu, a Dwight to oslaví písní.",
+  "subplots": [
+   "Michael jako mentor Ryana, Dwight žárlí.",
+   "Hry na parkovišti odhalují vkus a vztahy (Jim a Pam, Katy).",
+   "Dwight sedí v autě a poslouchá R.E.M."
+  ],
+  "key_events": [
+   "Požár v kuchyňce, evakuace.",
+   "Desert Island: Pam si nemůže vybrat film.",
+   "Who Would You Do.",
+   "Ryan je odhalen jako původce požáru."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:toby-flenderson",
+   "chr:meredith-palmer",
+   "chr:roy-anderson",
+   "chr:katy-moore"
+  ],
+  "locations": [
+   "loc:dm-scranton.kitchen",
+   "loc:scranton-business-park.parking"
+  ],
+  "props": [
+   "obj:toaster-oven",
+   "obj:cheese-pita",
+   "obj:magic-8-ball-green",
+   "obj:yellow-duck-jim",
+   "obj:dwight-hollow-book",
+   "obj:pdr-book"
+  ],
+  "gags": [
+   "gag:dwight-michael-devotion",
+   "gag:ryan-started-the-fire"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 7.6,
+  "viewers_note": "Repríza 4,6 mil."
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e04.001",
+   "episode": "ep:s02e04",
+   "kind": "production",
+   "text": "Natáčelo se v ateliérech v San Fernando Valley, ne v kanceláři S1 v Culver City.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:055",
+     "locator": "pod 00:03:19"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:055",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e04.002",
+   "episode": "ep:s02e04",
+   "kind": "production",
+   "text": "Datum natáčení: podle Ep. 10 polovina července 2005 při teplotách kolem 100 °F.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:055",
+     "locator": "pod 00:10:37"
+    }
+   ],
+   "subjects": [
+    "cnf:fire-shoot-date"
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:055",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e04.003",
+   "episode": "ep:s02e04",
+   "kind": "production",
+   "text": "Datum natáčení: podle Superfan rozboru Ep. 238 první týden horkého srpna; Ken Kwapis ji označil za fyzicky nejnáročnější epizodu.",
+   "layer": "production",
+   "confidence": "X",
+   "evidence": [
+    {
+     "source": "src:074"
+    }
+   ],
+   "subjects": [
+    "cnf:fire-shoot-date"
+   ]
+  },
+  {
+   "id": "ann:s02e04.004",
+   "episode": "ep:s02e04",
+   "kind": "set",
+   "text": "Studio stálo v slepé průmyslové ulici u železniční trati, odtahového parkoviště a pohřebního ústavu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:055",
+     "locator": "pod 00:04:10"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:055",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e04.005",
+   "episode": "ep:s02e04",
+   "kind": "set",
+   "text": "Nad parkovištěm byl natažený tenký bílý difuzní textil od střechy k chodníku proti slunci a horku.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:074"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e04.006",
+   "episode": "ep:s02e04",
+   "kind": "set",
+   "text": "Pod Jimovým monitorem žlutá kachnička; na Michaelově stole zelená kouzelná osmička se znakem dolaru; Meredith má růžové činky a červenou knihu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:055",
+     "locator": "pod 00:13:44"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 0:14, 3:06, 3:34",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:055",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e04.007",
+   "episode": "ep:s02e04",
+   "kind": "prop",
+   "text": "Hasičská auta byla pronajatá (podle Kenta Zbornaka asi 5000 USD); hasiče hráli skuteční hasiči.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:074"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e04.008",
+   "episode": "ep:s02e04",
+   "kind": "prop",
+   "text": "Kostýmní oddělení oslovilo hasiče ve Scrantonu a podle nich znovu vytvořilo uniformy.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:055",
+     "locator": "pod 00:31:22"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:055",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e04.009",
+   "episode": "ep:s02e04",
+   "kind": "music",
+   "text": "Dwight v autě poslouchá Everybody Hurts od R.E.M. (licence asi 14 000 USD).",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:074"
+    },
+    {
+     "source": "src:055",
+     "locator": "pod 00:39:08"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e04.010",
+   "episode": "ep:s02e04",
+   "kind": "music",
+   "text": "Dwightova píseň o Ryanovi je zpívaná na melodii We Didn't Start the Fire; protože se zpívá, stačila synchronizační práva (asi 5500 USD).",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:074"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e04.011",
+   "episode": "ep:s02e04",
+   "kind": "music",
+   "text": "Michaelův starý telefon vyzvání melodií Mambo No. 5.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:055",
+     "locator": "pod 00:43:23"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:055",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e04.012",
+   "episode": "ep:s02e04",
+   "kind": "improv",
+   "text": "Angela improvizovala pokyny k evakuaci (paže u těla, bezpečnostní partner), ověřeno proti natáčecímu scénáři.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:074"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e04.013",
+   "episode": "ep:s02e04",
+   "kind": "improv",
+   "text": "Část Rainnových výstupů ve scéně požáru byla improvizovaná.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:055",
+     "locator": "pod 00:16:18"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:055",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e04.014",
+   "episode": "ep:s02e04",
+   "kind": "writing",
+   "text": "Paminin oblíbený film nebyl ve scénáři nikdy uveden; B. J. Novak ho odmítl vymyslet.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:055",
+     "locator": "pod 00:21:12"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:055",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e04.015",
+   "episode": "ep:s02e04",
+   "kind": "superfan",
+   "text": "Superfan verze přidává asi deset minut: Ryanovo hodnocení, Michaelova pravidla 2 až 5, Dwight v kuchyni s Ryanem, Tobyho volby na ostrov, Pam líbá Roye a další.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:074"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e04.016",
+   "episode": "ep:s02e04",
+   "kind": "superfan",
+   "text": "Kameraman Matt Stone viditelný v původní verzi (9:20) je v Superfan verzi (16:06) z obrazu odstraněn.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:074",
+     "locator": "ver nbc 9:20 / superfan 16:06"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e04.017",
+   "episode": "ep:s02e04",
+   "kind": "production",
+   "text": "Exteriéry epizody se natáčely ve Van Nuys.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:077"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e04.018",
+   "episode": "ep:s02e04",
+   "kind": "music",
+   "text": "Parodie na We Didn't Start the Fire.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:077"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e04.019",
+   "episode": "ep:s02e04",
+   "kind": "culture",
+   "text": "Reference ve hře Desert Island a v rozhovorech: Yoda, pan Miyagi, Fozzie Bear, Tři mušketýři.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:077"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e04.01",
+   "from": "ep:s02e04",
+   "to": "ep:s01e06",
+   "type": "related",
+   "reason": "Katy z Hot Girl",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e04.02",
+   "from": "ep:s02e04",
+   "to": "ep:s02e01",
+   "type": "related",
+   "reason": "Dundies natočeno po této epizodě",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

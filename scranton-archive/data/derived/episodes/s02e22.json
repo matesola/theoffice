@@ -1,0 +1,661 @@
+{
+ "episode": {
+  "id": "ep:s02e22",
+  "season": "sea:s02",
+  "number": 22,
+  "overall_number": 28,
+  "title": "Casino Night",
+  "air_date": "2006-05-11",
+  "directors": [
+   "Ken Kwapis"
+  ],
+  "writers": [
+   "Steve Carell"
+  ],
+  "production_code": "2021",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e22.dvd",
+   "episode": "ep:s02e22",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e22.nbc",
+   "episode": "ep:s02e22",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e22.superfan",
+   "episode": "ep:s02e22",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": 32,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e22",
+  "episode": "ep:s02e22",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:099"
+   }
+  ],
+  "summary": "Michael pořádá ve skladu charitativní kasino a pozve si na stejný večer omylem dvě ženy: Jan a realitní makléřku Carol. Kevin hraje se svou kapelou Scrantonicity a vyhrává v pokeru, Dwight a Angela tajně flirtují. Jim se svěří Michaelovi, že chce přestoupit do Stamfordu. Na parkovišti pak Pam vyzná lásku, ona ho odmítne. V prázdné kanceláři, kde Pam telefonuje s matkou, ji Jim políbí a ona polibek opětuje.",
+  "subplots": [
+   "Michael, Jan a Carol.",
+   "Kevinova kapela a poker.",
+   "Dwight a Angela.",
+   "Jimův přestup do Stamfordu."
+  ],
+  "key_events": [
+   "Kasino ve skladu.",
+   "Jim a Pam na parkovišti.",
+   "Polibek v kanceláři."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:jan-levinson",
+   "chr:carol-stills",
+   "chr:roy-anderson",
+   "chr:darryl-philbin",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:creed-bratton",
+   "chr:meredith-palmer",
+   "chr:toby-flenderson",
+   "chr:bob-vance"
+  ],
+  "locations": [
+   "loc:dm-warehouse",
+   "loc:scranton-business-park.parking",
+   "loc:dm-scranton"
+  ],
+  "props": [
+   "obj:casino-tables",
+   "obj:mini-fridge-prize",
+   "obj:dwight-heirloom-tux",
+   "obj:coat-rack-umbrella"
+  ],
+  "gags": [
+   "gag:scrantonicity",
+   "gag:dwight-angela-secret",
+   "gag:michael-jan"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 7.7,
+  "beats": [
+   {
+    "text": "Creed na charitativním kasinu vyhraje minibar.",
+    "source": "src:099",
+    "confidence": "B"
+   }
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e22.001",
+   "episode": "ep:s02e22",
+   "kind": "writing",
+   "text": "Scénář napsal Steve Carell; nápad kasina ve skladu navrhl Gregu Danielsovi, který ho dotlačil k finále řady.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 00:02:58"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e22.002",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Sklad přestavěla firma pronajímající kasino; její zaměstnanci hráli krupiéry.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 00:08:05"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e22.003",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Polibek v kanceláři: šero, prázdný set, jen kamera z kuchyňky, jeden nepřerušený záběr; tři takes, Daniels vybral poslední (komentář DVD).",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 01:23:43"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e22.004",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Pamin telefonát s matkou: na druhé straně nikdo nebyl, Jenna text vymyslela.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 01:27:58"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e22.005",
+   "episode": "ep:s02e22",
+   "kind": "set",
+   "text": "Účetní stáli v řadě za kopírkou, aby se dostali do záběru bullpenu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 00:17:08"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~4:14",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e22.006",
+   "episode": "ep:s02e22",
+   "kind": "set",
+   "text": "Na recepci přibyla nová květina v květináči.",
+   "layer": "production",
+   "confidence": "C",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "ep ~3:01"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~3:01",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   }
+  },
+  {
+   "id": "ann:s02e22.007",
+   "episode": "ep:s02e22",
+   "kind": "prop",
+   "text": "Michaelova výhra je mini lednice od Vance Refrigeration; Dwight má rodinný zděděný smoking.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 00:16:19"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~4:34",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e22.008",
+   "episode": "ep:s02e22",
+   "kind": "improv",
+   "text": "Krasinski improvizoval Afghanistanis; Angelin pohled do kamery po facce byl improvizovaný.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 00:20:42"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~18:48",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e22.009",
+   "episode": "ep:s02e22",
+   "kind": "deleted",
+   "text": "Vystřižena studená úvodní scéna s Mad Libs v zasedačce.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 00:14:37"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e22.010",
+   "episode": "ep:s02e22",
+   "kind": "music",
+   "text": "Kapela měla hrát Steve Millera, licence nebyla; z kapely se stal tribute The Police, Scrantonicity. Baumgartnerův zpěv byl dodatečně nadabován.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 00:23:05"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~22:05",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e22.011",
+   "episode": "ep:s02e22",
+   "kind": "costume",
+   "text": "Pamino šaty jsou podle Jenny staré družičkovské šaty; Pam k nim nosí obyčejné hodinky.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 00:29:31"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:072",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e22.012",
+   "episode": "ep:s02e22",
+   "kind": "casting",
+   "text": "Podle komentáře DVD se v této epizodě Melora Hardin a David Denman stali stálými členy obsazení.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "pod 01:30:48"
+    }
+   ],
+   "subjects": [
+    "cnf:ensemble-promotion"
+   ]
+  },
+  {
+   "id": "ann:s02e22.013",
+   "episode": "ep:s02e22",
+   "kind": "continuity",
+   "text": "Angela dala Rainnovi asi třináct facek, zarudlá tvář je vidět.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:072",
+     "locator": "ep ~18:51"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~18:51",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   }
+  },
+  {
+   "id": "ann:s02e22.014",
+   "episode": "ep:s02e22",
+   "kind": "superfan",
+   "text": "Superfan verze trvá 32 minut.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:081"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e22.015",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Polibek se točil večer před scénou na parkovišti; noční exteriéry se šetřily na pátek.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:50:49"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:ken-kwapis"
+   ]
+  },
+  {
+   "id": "ann:s02e22.016",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Kwapis herce záměrně držel v nejistotě.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:53:04"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:ken-kwapis"
+   ]
+  },
+  {
+   "id": "ann:s02e22.017",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Randall Einhorn byl proti druhé kameře při polibku: kamera má být Pam.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:53:47"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:randall-einhorn"
+   ]
+  },
+  {
+   "id": "ann:s02e22.018",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Pamina reakce se v létě přetáčela.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:55:49"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e22.019",
+   "episode": "ep:s02e22",
+   "kind": "continuity",
+   "text": "Úvod Gay Witch Hunt (S3) scénu znovu vytvořil.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:56:12"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "ep:s03e01"
+   ]
+  },
+  {
+   "id": "ann:s02e22.020",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Jan a Jim opření o auto byli naaranžováni.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:45:20"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e22.021",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Melora Hardin zvedla tašku na Kwapisův pokyn.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:46:47"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:melora-hardin"
+   ]
+  },
+  {
+   "id": "ann:s02e22.022",
+   "episode": "ep:s02e22",
+   "kind": "improv",
+   "text": "Steve si odchod ze záběru naaranžoval sám.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:49:07"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:steve-carell"
+   ]
+  },
+  {
+   "id": "ann:s02e22.023",
+   "episode": "ep:s02e22",
+   "kind": "improv",
+   "text": "Creed měl žetony v rukávu a domluvený signál rukou.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:50:22"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:creed-bratton"
+   ]
+  },
+  {
+   "id": "ann:s02e22.024",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Kwapis hercům nedával značky na podlaze.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:29:08"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e22.025",
+   "episode": "ep:s02e22",
+   "kind": "trivia",
+   "text": "Postřeh fanouška: večírek pořádá Scranton Business Park.",
+   "layer": "trivia",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:085",
+     "locator": "pod 00:03:10"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "loc:scranton-business-park"
+   ]
+  },
+  {
+   "id": "ann:s02e22.026",
+   "episode": "ep:s02e22",
+   "kind": "production",
+   "text": "Vysílací stopáž 28:20, první prodloužená epizoda seriálu; prodloužení předcházela fanouškovská petice.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:099"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e22.027",
+   "episode": "ep:s02e22",
+   "kind": "music",
+   "text": "Scrantonicity hraje Don't Stand So Close to Me.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:099"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "gag:scrantonicity"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e22.01",
+   "from": "ep:s02e22",
+   "to": "ep:s03e01",
+   "type": "related",
+   "reason": "Jim ve Stamfordu",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e22.02",
+   "from": "ep:s02e22",
+   "to": "ep:s02e09",
+   "type": "related",
+   "reason": "Scrantonicity zmíněna",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e22.03",
+   "from": "ep:s02e22",
+   "to": "ep:s02e20",
+   "type": "related",
+   "reason": "natočeno před Drug Testing",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

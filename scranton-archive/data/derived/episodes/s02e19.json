@@ -1,0 +1,386 @@
+{
+ "episode": {
+  "id": "ep:s02e19",
+  "season": "sea:s02",
+  "number": 19,
+  "overall_number": 25,
+  "title": "Michael's Birthday",
+  "air_date": "2006-03-30",
+  "directors": [
+   "Ken Whittingham"
+  ],
+  "writers": [
+   "Gene Stupnitsky & Lee Eisenberg"
+  ],
+  "production_code": "2019",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e19.dvd",
+   "episode": "ep:s02e19",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e19.nbc",
+   "episode": "ep:s02e19",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e19.superfan",
+   "episode": "ep:s02e19",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": 29,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e19",
+  "episode": "ep:s02e19",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:079"
+   }
+  ],
+  "summary": "Michael má narozeniny a očekává oslavy, jenže kancelář je zaujatá Kevinem, který čeká na výsledky vyšetření rakoviny kůže. Dwight je jediný, kdo slaví s nadšením. Jim a Pam vyrazí koupit Kevinovi dárky. Michael pak vezme kancelář na bruslení, kde narazí na realitní makléřku Carol a její děti. Kevinovy výsledky jsou negativní, což si Michael nejprve vyloží opačně.",
+  "subplots": [
+   "Kevinovo čekání na výsledky.",
+   "Jim a Pam v obchodě.",
+   "Michael a Carol na kluzišti."
+  ],
+  "key_events": [
+   "Narozeninová výzdoba.",
+   "Party Planning Committee.",
+   "Kluziště.",
+   "Výsledky testu."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:carol-stills",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:meredith-palmer",
+   "chr:toby-flenderson"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:ice-rink",
+   "loc:rite-aid"
+  ],
+  "props": [
+   "obj:prepaid-calling-cards",
+   "obj:james-dean-poster",
+   "obj:night-swept-cologne",
+   "obj:penguins-jersey"
+  ],
+  "gags": [
+   "gag:party-planning-committee",
+   "gag:michael-needs-attention"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 7.8
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e19.001",
+   "episode": "ep:s02e19",
+   "kind": "production",
+   "text": "Kluziště: Pickwick Ice Rink v Burbanku, celý den zavřené pro veřejnost; kameramani Randall Einhorn a Matt Stone bruslili s kamerami.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:069",
+     "locator": "pod 00:07:50"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:069",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e19.002",
+   "episode": "ep:s02e19",
+   "kind": "production",
+   "text": "Scéna v Rite Aid se točila asi půl dne; zákazníci byli komparz.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:069",
+     "locator": "pod 00:07:50"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:069",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e19.003",
+   "episode": "ep:s02e19",
+   "kind": "writing",
+   "text": "Scenáristé měli kartičku o Carellových bruslařských schopnostech a postavili na ní děj.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:069",
+     "locator": "pod 00:04:36"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:069",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e19.004",
+   "episode": "ep:s02e19",
+   "kind": "set",
+   "text": "Okno za Jimovým talking head je tištěná zimní kulisa; na věšáku kabáty a svetry.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:069",
+     "locator": "pod 00:21:20"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:069",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e19.005",
+   "episode": "ep:s02e19",
+   "kind": "prop",
+   "text": "Kartičky v úvodní scéně jsou předplacené telefonní karty; plakát pro Michaela je James Dean, ne Luke Perry; Night Swept je smyšlená kolínská.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:069",
+     "locator": "pod 00:34:59"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:069",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e19.006",
+   "episode": "ep:s02e19",
+   "kind": "improv",
+   "text": "Jennino hlasité omluvné hlášení do interkomu byl její nápad; rozhovory výboru pro večírky byly z velké části improvizované.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:069",
+     "locator": "pod 00:50:15"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:069",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e19.007",
+   "episode": "ep:s02e19",
+   "kind": "deleted",
+   "text": "Vystřižen Ryan, který v Michaelově kanceláři váže balonky; záběry kaskadéra točícího Angelou nebyly nikdy použity.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:069",
+     "locator": "pod 00:28:21"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:069",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e19.008",
+   "episode": "ep:s02e19",
+   "kind": "casting",
+   "text": "Oscara na ledě zastoupil krasobruslař, který skončil šestý na zimních olympijských hrách 1984.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:069",
+     "locator": "pod 00:11:09"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:069",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e19.009",
+   "episode": "ep:s02e19",
+   "kind": "music",
+   "text": "Dwight hraje na zobcovou flétnu Billyho Joela.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:069",
+     "locator": "pod 00:34:25"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:069",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e19.010",
+   "episode": "ep:s02e19",
+   "kind": "superfan",
+   "text": "Superfan verze trvá 29 minut.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e19.011",
+   "episode": "ep:s02e19",
+   "kind": "music",
+   "text": "Dwight hraje For the Longest Time a připisuje ji Williamu Joelovi.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:079"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:dwight-schrute"
+   ]
+  },
+  {
+   "id": "ann:s02e19.012",
+   "episode": "ep:s02e19",
+   "kind": "culture",
+   "text": "Reference: Grey's Anatomy, náramky Livestrong.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:079"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e19.01",
+   "from": "ep:s02e19",
+   "to": "ep:s02e03",
+   "type": "related",
+   "reason": "Carol Stills",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e19.02",
+   "from": "ep:s02e19",
+   "to": "ep:s01e06",
+   "type": "related",
+   "reason": "kolínská Night Swept",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e19.03",
+   "from": "ep:s02e19",
+   "to": "ep:s01e03",
+   "type": "related",
+   "reason": "Tobyho poznámka k zdravotnímu plánu",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e19.cb01",
+   "from": "ep:s02e19",
+   "to": "ep:s01e06",
+   "type": "callback",
+   "reason": "Night Swept z Hot Girl",
+   "layer": "canon",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

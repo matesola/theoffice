@@ -1,0 +1,50 @@
+{"id": "ver:s01e01.nbc", "episode": "ep:s01e01", "type": "nbc", "runtime_min": null}
+{"id": "ver:s01e02.nbc", "episode": "ep:s01e02", "type": "nbc", "runtime_min": null}
+{"id": "ver:s01e03.nbc", "episode": "ep:s01e03", "type": "nbc", "runtime_min": null}
+{"id": "ver:s01e04.nbc", "episode": "ep:s01e04", "type": "nbc", "runtime_min": null}
+{"id": "ver:s01e05.nbc", "episode": "ep:s01e05", "type": "nbc", "runtime_min": null}
+{"id": "ver:s01e06.nbc", "episode": "ep:s01e06", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e01.nbc", "episode": "ep:s02e01", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e01.superfan", "episode": "ep:s02e01", "type": "superfan", "platform": "peacock", "runtime_min": 32, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e02.nbc", "episode": "ep:s02e02", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e02.superfan", "episode": "ep:s02e02", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e03.nbc", "episode": "ep:s02e03", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e03.superfan", "episode": "ep:s02e03", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e04.nbc", "episode": "ep:s02e04", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e04.superfan", "episode": "ep:s02e04", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e05.nbc", "episode": "ep:s02e05", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e05.superfan", "episode": "ep:s02e05", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e06.nbc", "episode": "ep:s02e06", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e06.superfan", "episode": "ep:s02e06", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e07.nbc", "episode": "ep:s02e07", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e07.superfan", "episode": "ep:s02e07", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e08.nbc", "episode": "ep:s02e08", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e08.superfan", "episode": "ep:s02e08", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e09.nbc", "episode": "ep:s02e09", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e09.superfan", "episode": "ep:s02e09", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e10.nbc", "episode": "ep:s02e10", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e10.superfan", "episode": "ep:s02e10", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e11.nbc", "episode": "ep:s02e11", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e11.superfan", "episode": "ep:s02e11", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e12.nbc", "episode": "ep:s02e12", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e12.superfan", "episode": "ep:s02e12", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e13.nbc", "episode": "ep:s02e13", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e13.superfan", "episode": "ep:s02e13", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e14.nbc", "episode": "ep:s02e14", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e14.superfan", "episode": "ep:s02e14", "type": "superfan", "platform": "peacock", "runtime_min": 29, "confidence": "B", "evidence": [{"source": "src:031"}, {"source": "src:032"}]}
+{"id": "ver:s02e15.nbc", "episode": "ep:s02e15", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e15.superfan", "episode": "ep:s02e15", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e16.nbc", "episode": "ep:s02e16", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e16.superfan", "episode": "ep:s02e16", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e17.nbc", "episode": "ep:s02e17", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e17.superfan", "episode": "ep:s02e17", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e18.nbc", "episode": "ep:s02e18", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e18.superfan", "episode": "ep:s02e18", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e19.nbc", "episode": "ep:s02e19", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e19.superfan", "episode": "ep:s02e19", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e20.nbc", "episode": "ep:s02e20", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e20.superfan", "episode": "ep:s02e20", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e21.nbc", "episode": "ep:s02e21", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e21.superfan", "episode": "ep:s02e21", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}
+{"id": "ver:s02e22.nbc", "episode": "ep:s02e22", "type": "nbc", "runtime_min": null}
+{"id": "ver:s02e22.superfan", "episode": "ep:s02e22", "type": "superfan", "platform": "peacock", "runtime_min": null, "confidence": "B", "evidence": [{"source": "src:031"}]}

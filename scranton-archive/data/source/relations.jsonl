@@ -1,0 +1,82 @@
+{"id": "rel:chr.001", "from": "chr:jim-halpert", "to": "chr:pam-beesly", "type": "romance", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:102"}], "valid_from": "ep:s02e22", "valid_to": "ep:s06e04", "reason": "Vyznání v Casino Night, chodí spolu od The Job."}
+{"id": "rel:chr.002", "from": "chr:jim-halpert", "to": "chr:pam-beesly", "type": "engagement", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:102"}, {"source": "src:103"}], "valid_from": "ep:s05e01", "valid_to": "ep:s06e04", "reason": "Žádost ve Weight Loss."}
+{"id": "rel:chr.003", "from": "chr:jim-halpert", "to": "chr:pam-beesly", "type": "marriage", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:102"}, {"source": "src:103"}], "valid_from": "ep:s06e04", "reason": "Niagara."}
+{"id": "rel:chr.004", "from": "chr:pam-beesly", "to": "chr:roy-anderson", "type": "engagement", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:103"}], "valid_from": "ep:s01e01", "valid_to": "ep:s03e01", "reason": "Zasnoubení na začátku seriálu, svatba zrušena."}
+{"id": "rel:chr.005", "from": "chr:jim-halpert", "to": "chr:karen-filippelli", "type": "romance", "layer": "canon", "confidence": "C", "evidence": [{"source": "src:102"}], "valid_from": "ep:s03e08", "valid_to": "ep:s03e24", "reason": "Skončilo před The Job; začátek po sloučení je odvozený."}
+{"id": "rel:chr.006", "from": "chr:michael-scott", "to": "chr:jan-levinson", "type": "romance", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:100"}], "valid_from": "ep:s02e07", "valid_to": "ep:s04e13"}
+{"id": "rel:chr.007", "from": "chr:michael-scott", "to": "chr:holly-flax", "type": "engagement", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:100"}], "valid_from": "ep:s07e22", "reason": "Zasnoubení a odchod do Colorada."}
+{"id": "rel:chr.008", "from": "chr:michael-scott", "to": "chr:carol-stills", "type": "romance", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:100"}], "reason": "Konec po fotomontáži do jejích rodinných fotek; epizoda neuvedena."}
+{"id": "rel:chr.009", "from": "chr:michael-scott", "to": "chr:helene-beesly", "type": "romance", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:100"}], "reason": "Po svatbě Jima a Pam, konec v den jejích narozenin."}
+{"id": "rel:chr.010", "from": "chr:michael-scott", "to": "chr:donna-newton", "type": "romance", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:100"}], "reason": "Ke konci S6."}
+{"id": "rel:chr.011", "from": "chr:dwight-schrute", "to": "chr:angela-martin", "type": "romance", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}, {"source": "src:104"}], "valid_to": "ep:s04e01", "reason": "Tajný vztah od S2."}
+{"id": "rel:chr.012", "from": "chr:dwight-schrute", "to": "chr:angela-martin", "type": "engagement", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}], "valid_from": "ep:s09e22", "valid_to": "ep:s09e24"}
+{"id": "rel:chr.013", "from": "chr:dwight-schrute", "to": "chr:angela-martin", "type": "marriage", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}], "valid_from": "ep:s09e24"}
+{"id": "rel:chr.014", "from": "chr:dwight-schrute", "to": "chr:esther", "type": "romance", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}], "valid_to": "ep:s09e22", "reason": "S9."}
+{"id": "rel:chr.015", "from": "chr:dwight-schrute", "to": "chr:isabel", "type": "romance", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}], "reason": "Niagara, Happy Hour."}
+{"id": "rel:chr.016", "from": "chr:pam-beesly", "to": "chr:cece-halpert", "type": "parent_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:103"}], "valid_from": "ep:s06e17"}
+{"id": "rel:chr.017", "from": "chr:jim-halpert", "to": "chr:cece-halpert", "type": "parent_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:102"}], "valid_from": "ep:s06e17"}
+{"id": "rel:chr.018", "from": "chr:pam-beesly", "to": "chr:phillip-halpert", "type": "parent_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:103"}], "reason": "Narozen v S8."}
+{"id": "rel:chr.019", "from": "chr:jim-halpert", "to": "chr:phillip-halpert", "type": "parent_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:102"}], "reason": "Narozen v S8."}
+{"id": "rel:chr.020", "from": "chr:dwight-schrute", "to": "chr:phillip-schrute", "type": "parent_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}]}
+{"id": "rel:chr.021", "from": "chr:angela-martin", "to": "chr:phillip-schrute", "type": "parent_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}]}
+{"id": "rel:chr.022", "from": "chr:dwight-schrute-ii", "to": "chr:dwight-schrute", "type": "parent_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}]}
+{"id": "rel:chr.023", "from": "chr:hedda-schrute", "to": "chr:dwight-schrute", "type": "parent_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}]}
+{"id": "rel:chr.024", "from": "chr:dwight-schrute-i", "to": "chr:dwight-schrute-ii", "type": "parent_of", "layer": "canon", "confidence": "C", "evidence": [{"source": "src:101"}], "reason": "Stránka uvádí dědečka Dwighta Schrute I; linie přes otce je odvozená z pořadí jmen."}
+{"id": "rel:chr.025", "from": "chr:dwight-schrute", "to": "chr:jeb-schrute", "type": "sibling_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}]}
+{"id": "rel:chr.026", "from": "chr:dwight-schrute", "to": "chr:fannie-schrute", "type": "sibling_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}]}
+{"id": "rel:chr.027", "from": "chr:fannie-schrute", "to": "chr:cameron", "type": "parent_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}]}
+{"id": "rel:chr.028", "from": "chr:dwight-schrute", "to": "chr:mose-schrute", "type": "cousin_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}]}
+{"id": "rel:chr.029", "from": "chr:dwight-schrute", "to": "chr:zeke-schrute", "type": "cousin_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}], "reason": "Mosův bratr."}
+{"id": "rel:chr.030", "from": "chr:mose-schrute", "to": "chr:zeke-schrute", "type": "sibling_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}]}
+{"id": "rel:chr.031", "from": "chr:dwight-schrute", "to": "chr:heindl", "type": "cousin_of", "layer": "canon", "confidence": "B", "evidence": [{"source": "src:101"}]}
+{"id": "rel:s02e01.01", "from": "ep:s02e01", "to": "ep:s01e01", "type": "related", "reason": "Dundie viditelný na Michaelově stole a v titulcích už od S1", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e01.02", "from": "ep:s02e01", "to": "ep:s02e02", "type": "related", "reason": "natočeno dříve, vysíláno později", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e01.03", "from": "ep:s02e01", "to": "ep:s02e04", "type": "related", "reason": "flirt Michael a Ryan měl navazovat na The Fire (pořadí natáčení)", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e01.cb01", "from": "ep:s02e01", "to": "ep:s01e01", "type": "callback", "reason": "Dundie soška z titulků dostává v této epizodě vysvětlení", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "rel:s02e02.01", "from": "ep:s02e02", "to": "ep:s02e14", "type": "related", "reason": "Packer a Michaelova kancelář: The Carpet", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e02.02", "from": "ep:s02e02", "to": "ep:s02e15", "type": "related", "reason": "nafukovací panna se vrací", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e03.01", "from": "ep:s02e03", "to": "ep:s02e19", "type": "related", "reason": "Carol Stills se vrací", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e03.02", "from": "ep:s02e03", "to": "ep:s04e13", "type": "related", "reason": "kuchyň z Michaelova bytu znovu použita jako Janin byt v Dinner Party", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e04.01", "from": "ep:s02e04", "to": "ep:s01e06", "type": "related", "reason": "Katy z Hot Girl", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e04.02", "from": "ep:s02e04", "to": "ep:s02e01", "type": "related", "reason": "Dundies natočeno po této epizodě", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e05.01", "from": "ep:s02e05", "to": "ep:s06e03", "type": "related", "reason": "shluk Creed/Devon zaniká stavbou nové kanceláře", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e05.02", "from": "ep:s02e05", "to": "ep:s02e20", "type": "related", "reason": "Hank se vrací", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e06.01", "from": "ep:s02e06", "to": "ep:s09e13", "type": "related", "reason": "Sensei Ira se vrací v S9 (Junior Salesman)", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e06.02", "from": "ep:s02e06", "to": "ep:s02e21", "type": "related", "reason": "Dwightův titul na Jimově prank odznaku", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e07.01", "from": "ep:s02e07", "to": "ep:s07e17", "type": "related", "reason": "Threat Level Midnight jako film", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e07.02", "from": "ep:s02e07", "to": "ep:s02e01", "type": "related", "reason": "Chili's znovu", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e07.03", "from": "ep:s02e07", "to": "ep:s02e09", "type": "related", "reason": "Michael a Jan pokračování", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e08.01", "from": "ep:s02e08", "to": "ep:s02e07", "type": "related", "reason": "navazuje na polibek z The Client", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e08.cb01", "from": "ep:s02e08", "to": "ep:s02e07", "type": "callback", "reason": "Michael a Jan po polibku", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "rel:s02e09.01", "from": "ep:s02e09", "to": "ep:s02e10", "type": "related", "reason": "Dwight a Angela pokračují", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e09.02", "from": "ep:s02e09", "to": "ep:s02e22", "type": "related", "reason": "Scrantonicity", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e10.01", "from": "ep:s02e10", "to": "ep:s09e22", "type": "related", "reason": "lístek z konvice", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e10.02", "from": "ep:s02e10", "to": "ep:s03e10", "type": "related", "reason": "další Vánoce (A Benihana Christmas)", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e11.01", "from": "ep:s02e11", "to": "ep:s02e21", "type": "related", "reason": "svatební datum známé", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e11.02", "from": "ep:s02e11", "to": "ep:s01e06", "type": "related", "reason": "Katy", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e11.cb01", "from": "ep:s02e11", "to": "ep:s01e06", "type": "callback", "reason": "Katy z Hot Girl", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "rel:s02e12.01", "from": "ep:s02e12", "to": "ep:s02e14", "type": "related", "reason": "bublinková fólie se vrací", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e12.02", "from": "ep:s02e12", "to": "ep:s02e11", "type": "related", "reason": "Roy dává Pam dárek po zásnubním datu", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e13.01", "from": "ep:s02e13", "to": "ep:s03e01", "type": "related", "reason": "Oscar a Gil v Gay Witch Hunt", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e13.02", "from": "ep:s02e13", "to": "ep:s04e05", "type": "related", "reason": "rozpor v tom, kdo nastoupil dřív (Launch Party)", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e14.01", "from": "ep:s02e14", "to": "ep:s02e02", "type": "related", "reason": "Packer", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e14.02", "from": "ep:s02e14", "to": "ep:s02e12", "type": "related", "reason": "bublinková fólie", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e14.cb01", "from": "ep:s02e14", "to": "ep:s02e12", "type": "callback", "reason": "dárek zabalený do bublinkové fólie jako Michaelova noha", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "rel:s02e15.01", "from": "ep:s02e15", "to": "ep:s02e02", "type": "related", "reason": "nafukovací panna", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e15.cb01", "from": "ep:s02e15", "to": "ep:s02e02", "type": "callback", "reason": "nafukovací panna s Michaelovou tváří", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "rel:s02e16.01", "from": "ep:s02e16", "to": "ep:s02e07", "type": "related", "reason": "Michael a Jan", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e16.02", "from": "ep:s02e16", "to": "ep:s02e17", "type": "related", "reason": "Dwight a jeho cena", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e17.01", "from": "ep:s02e17", "to": "ep:s02e16", "type": "related", "reason": "Dwight a jeho úspěchy", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e17.02", "from": "ep:s02e17", "to": "ep:s02e21", "type": "related", "reason": "Jimův lístek na 8. června", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e19.01", "from": "ep:s02e19", "to": "ep:s02e03", "type": "related", "reason": "Carol Stills", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e19.02", "from": "ep:s02e19", "to": "ep:s01e06", "type": "related", "reason": "kolínská Night Swept", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e19.03", "from": "ep:s02e19", "to": "ep:s01e03", "type": "related", "reason": "Tobyho poznámka k zdravotnímu plánu", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e19.cb01", "from": "ep:s02e19", "to": "ep:s01e06", "type": "callback", "reason": "Night Swept z Hot Girl", "layer": "canon", "confidence": "C", "evidence": []}
+{"id": "rel:s02e20.01", "from": "ep:s02e20", "to": "ep:s02e05", "type": "related", "reason": "Hank", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e20.02", "from": "ep:s02e20", "to": "ep:s02e21", "type": "related", "reason": "fotomontáž skupiny", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e20.03", "from": "ep:s02e20", "to": "ep:s02e09", "type": "related", "reason": "Dwight jako dobrovolný šerif", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e21.01", "from": "ep:s02e21", "to": "ep:s02e20", "type": "related", "reason": "fotomontáž viditelná už tam", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e21.02", "from": "ep:s02e21", "to": "ep:s02e06", "type": "related", "reason": "Dwightův titul", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e22.01", "from": "ep:s02e22", "to": "ep:s03e01", "type": "related", "reason": "Jim ve Stamfordu", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e22.02", "from": "ep:s02e22", "to": "ep:s02e09", "type": "related", "reason": "Scrantonicity zmíněna", "layer": "interpretation", "confidence": "C", "evidence": []}
+{"id": "rel:s02e22.03", "from": "ep:s02e22", "to": "ep:s02e20", "type": "related", "reason": "natočeno před Drug Testing", "layer": "interpretation", "confidence": "C", "evidence": []}

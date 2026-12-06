@@ -1,0 +1,378 @@
+{
+ "episode": {
+  "id": "ep:s02e15",
+  "season": "sea:s02",
+  "number": 15,
+  "overall_number": 21,
+  "title": "Boys and Girls",
+  "air_date": "2006-02-02",
+  "directors": [
+   "Dennie Gordon"
+  ],
+  "writers": [
+   "B. J. Novak"
+  ],
+  "production_code": "2015",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e15.dvd",
+   "episode": "ep:s02e15",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e15.nbc",
+   "episode": "ep:s02e15",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e15.superfan",
+   "episode": "ep:s02e15",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": null,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e15",
+  "episode": "ep:s02e15",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:093"
+   }
+  ],
+  "summary": "Jan přijíždí uspořádat seminář Women in the Workplace a ženy z kanceláře zavře v zasedačce. Michael, uražený vyloučením, zorganizuje vlastní mužský seminář ve skladu, kde pracovníci skladu začnou mluvit o odborech. Jan to musí zastavit. Pam se na semináři odváží říct, že by ráda šla na grafický kurz v New Yorku; Roy její sen smete. Michael ve skladu nabourá vysokozdvižným vozíkem.",
+  "subplots": [
+   "Pam a Roy: první otevřený konflikt kvůli jejímu snu.",
+   "Odborová diskuse ve skladu.",
+   "Kelly a Ryan."
+  ],
+  "key_events": [
+   "Ženy v zasedačce.",
+   "Muži ve skladu.",
+   "Odborová vlna a její potlačení.",
+   "Michaelova jízda vozíkem."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:jan-levinson",
+   "chr:roy-anderson",
+   "chr:darryl-philbin",
+   "chr:kelly-kapoor",
+   "chr:phyllis-lapin",
+   "chr:stanley-hudson",
+   "chr:creed-bratton",
+   "chr:meredith-palmer"
+  ],
+  "locations": [
+   "loc:dm-scranton.conference",
+   "loc:dm-warehouse",
+   "loc:dm-warehouse.stairwell"
+  ],
+  "props": [
+   "obj:michael-blowup-doll",
+   "obj:scranton-times",
+   "obj:packing-peanuts",
+   "obj:forklift"
+  ],
+  "gags": [
+   "gag:alpha-womb",
+   "gag:michael-jan"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 9.21,
+  "beats": [
+   {
+    "text": "Jan vede seminář pro ženy, Michael pro muže ve skladu.",
+    "source": "src:093",
+    "confidence": "B"
+   },
+   {
+    "text": "Pam zvažuje grafický kurz.",
+    "source": "src:093",
+    "confidence": "B"
+   },
+   {
+    "text": "Michael s vysokozdvižným vozíkem ve skladu; debata o odborech.",
+    "source": "src:093",
+    "confidence": "B"
+   },
+   {
+    "text": "Darryl na konci: tohle ještě neskončilo.",
+    "source": "src:093",
+    "confidence": "B"
+   }
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e15.001",
+   "episode": "ep:s02e15",
+   "kind": "writing",
+   "text": "Základní nápad epizody navrhly Greg Danielsovi Jenna Fischer a Angela Kinsey; scénář napsal B. J. Novak.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:066",
+     "locator": "pod 00:01:58"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:066",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e15.002",
+   "episode": "ep:s02e15",
+   "kind": "production",
+   "text": "Dámské a pánské scény se točily v různé dny, jen jeden den společně.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:066",
+     "locator": "pod 00:04:38"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:066",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e15.003",
+   "episode": "ep:s02e15",
+   "kind": "set",
+   "text": "Schodiště ve skladu vede jen do malé komory, projde jen pár herců.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:066",
+     "locator": "pod 00:16:24"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:066",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e15.004",
+   "episode": "ep:s02e15",
+   "kind": "set",
+   "text": "Na stěně u nákladního prostoru je graffiti Coaego, jehož význam nikdo nezjistil.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:066",
+     "locator": "pod 00:25:16"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 8:34",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:066",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e15.005",
+   "episode": "ep:s02e15",
+   "kind": "prop",
+   "text": "Scranton Times dodal prop master Phil Shea.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:066",
+     "locator": "pod 00:40:41"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:066",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e15.006",
+   "episode": "ep:s02e15",
+   "kind": "deleted",
+   "text": "Dwight rozbije bramborovým kanónem okno Darrylovy kanceláře; okno nikdy není vidět.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:066",
+     "locator": "pod 00:33:16"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:066",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e15.007",
+   "episode": "ep:s02e15",
+   "kind": "improv",
+   "text": "Angelino zamumlání o tabulkách po Really? bylo improvizované.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:066",
+     "locator": "pod 00:20:38"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:066",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e15.008",
+   "episode": "ep:s02e15",
+   "kind": "culture",
+   "text": "Michael zmiňuje Ally McBeal a říká Royovi a Pam Brangelina.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:066",
+     "locator": "pod 00:17:43"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:066",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e15.009",
+   "episode": "ep:s02e15",
+   "kind": "trivia",
+   "text": "Toby se ve skladu nevyskytuje, možná proto, že byl ve writers' roomu.",
+   "layer": "trivia",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:066",
+     "locator": "pod 00:15:35"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:066",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e15.010",
+   "episode": "ep:s02e15",
+   "kind": "superfan",
+   "text": "Office Ladies se k Superfan verzi vrátily v Ep. 247 s režisérkou Dennie Gordon.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:083"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e15.011",
+   "episode": "ep:s02e15",
+   "kind": "culture",
+   "text": "Reference: David Hasselhoff, Lost, Ally McBeal.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:093"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e15.01",
+   "from": "ep:s02e15",
+   "to": "ep:s02e02",
+   "type": "related",
+   "reason": "nafukovací panna",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e15.cb01",
+   "from": "ep:s02e15",
+   "to": "ep:s02e02",
+   "type": "callback",
+   "reason": "nafukovací panna s Michaelovou tváří",
+   "layer": "canon",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

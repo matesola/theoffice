@@ -1,0 +1,502 @@
+{
+ "episode": {
+  "id": "ep:s02e06",
+  "season": "sea:s02",
+  "number": 6,
+  "overall_number": 12,
+  "title": "The Fight",
+  "air_date": "2005-11-01",
+  "directors": [
+   "Ken Kwapis"
+  ],
+  "writers": [
+   "Gene Stupnitsky & Lee Eisenberg"
+  ],
+  "production_code": "2007",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e06.dvd",
+   "episode": "ep:s02e06",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e06.nbc",
+   "episode": "ep:s02e06",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e06.superfan",
+   "episode": "ep:s02e06",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": 27,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e06",
+  "episode": "ep:s02e06",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:088"
+   }
+  ],
+  "summary": "Dwight se chlubí bojovými uměními a dá Michaelovi ránu do břicha. Jim a Pam Michaela přesvědčí, že Dwight je silnější, a Michael vyzve Dwighta na souboj v Dwightově dojo. Dwight se ukáže jako pouhý senpai, nikoli mistr. Michael vyhraje nefér chvatem a jako odškodnění Dwighta povýší na asistenta regionálního manažera, aby ho vzápětí vrátil zpět.",
+  "subplots": [
+   "Jim a Pam jako diváci a spoluviníci; jemné náznaky mezi nimi.",
+   "Pamina předpověď z ruky.",
+   "Dwightův titul (asistent vs. asistent regionálního manažera)."
+  ],
+  "key_events": [
+   "Úder do břicha v kanceláři.",
+   "Souboj v dojo, Sensei Ira.",
+   "Michaelovo vítězství a vyjednávání o titulu."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:toby-flenderson",
+   "chr:sensei-ira"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-scranton.restrooms",
+   "loc:dojo"
+  ],
+  "props": [
+   "obj:karate-rules-poster",
+   "obj:herrs-chips",
+   "obj:phyllis-disposable-camera"
+  ],
+  "gags": [
+   "gag:assistant-regional-manager",
+   "gag:dwight-martial-arts"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 7.9,
+  "beats": [
+   {
+    "text": "Dwight Michaelovi v dojo odmítá ustoupit; Jim a Pam se spojí proti Dwightovi.",
+    "source": "src:088",
+    "confidence": "B"
+   }
+  ],
+  "open_questions": [
+   "Kde přesně sedí Ryan v S2 (cnf:ryan-desk-s2)."
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e06.001",
+   "episode": "ep:s02e06",
+   "kind": "production",
+   "text": "Okenní záběry z Michaelovy kanceláře se točily ve vybavené kanceláři scenáristů se zelenými stěnami, které neladily se setem.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:46:21"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.002",
+   "episode": "ep:s02e06",
+   "kind": "set",
+   "text": "Na setu měla Michaelova kancelář za oknem rozmazaný falešný výhled.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:45:57"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.003",
+   "episode": "ep:s02e06",
+   "kind": "set",
+   "text": "Toalety nefungovaly; boční dveře u pisoáru vedly pravděpodobně do technické místnosti.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:15:15"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.004",
+   "episode": "ep:s02e06",
+   "kind": "set",
+   "text": "V této epizodě sedí Ryan naproti Meredith; Creed podle hostitelek tehdy ještě neměl vlastní stůl. V rozporu s tím, že Ryan sedí v annexu (cnf:ryan-desk-s2).",
+   "layer": "production",
+   "confidence": "C",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:17:57"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.005",
+   "episode": "ep:s02e06",
+   "kind": "set",
+   "text": "Chodbová komora se později změnila v Ryanovu kancelář.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:17:57"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.006",
+   "episode": "ep:s02e06",
+   "kind": "set",
+   "text": "Set dekorace nastavila Pamině počítači web s věštěním z ruky.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:21:00"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.007",
+   "episode": "ep:s02e06",
+   "kind": "prop",
+   "text": "Chipsy Herr's byly v automatu na setu; Pam v epizodě chce francouzskou cibulku, značka tím přepis nespojuje.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:29:01"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.008",
+   "episode": "ep:s02e06",
+   "kind": "prop",
+   "text": "Plakát Desatero karate napsali scenáristé Gene Stupnitsky a Lee Eisenberg; vytiskla ho set dekorace.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:41:04"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.009",
+   "episode": "ep:s02e06",
+   "kind": "improv",
+   "text": "Pohyby v souboji vymysleli Carell, Wilson a Kwapis na place; kaskadérský koordinátor byl přizván jiný den.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:44:43"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.010",
+   "episode": "ep:s02e06",
+   "kind": "improv",
+   "text": "Jimovo luskání prsty ve stylu West Side Story: autor Lee Eisenberg si nevzpomíná, že by ho psal.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:11:49"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.011",
+   "episode": "ep:s02e06",
+   "kind": "casting",
+   "text": "Sensei Iru hraje Lance Krall, který dříve zkoušel na Jima.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:09:29"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.012",
+   "episode": "ep:s02e06",
+   "kind": "writing",
+   "text": "První scénář Stupnitskyho a Eisenberga jako členů štábu; podtext Jim a Pam navrhl Greg Daniels.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:02:21"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.013",
+   "episode": "ep:s02e06",
+   "kind": "continuity",
+   "text": "Stanley v odjetém záběru stojí u kartotéky, ne u stolu.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:21:45"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 6:49",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.014",
+   "episode": "ep:s02e06",
+   "kind": "continuity",
+   "text": "Výtahový záběr ukazuje, kdo do dojo nejede: Angela, Stanley, Toby, Kelly a Ryan.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:13:25"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 13:25",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:057",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e06.015",
+   "episode": "ep:s02e06",
+   "kind": "production",
+   "text": "Štáb epizodě pracovně říkal Karate nebo The Dojo.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:088"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e06.016",
+   "episode": "ep:s02e06",
+   "kind": "music",
+   "text": "Michaelova parodie na Bang the Drum All Day.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:088"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e06.017",
+   "episode": "ep:s02e06",
+   "kind": "culture",
+   "text": "Reference: Karate Kid (podmet sweep the leg).",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:088"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e06.018",
+   "episode": "ep:s02e06",
+   "kind": "set",
+   "text": "Ryanovo místo v S2 je sporné: v The Fight sedí naproti Meredith, jinde je doložen v annexu.",
+   "layer": "production",
+   "confidence": "X",
+   "evidence": [
+    {
+     "source": "src:057",
+     "locator": "pod 00:17:57"
+    },
+    {
+     "source": "src:009"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "cnf:ryan-desk-s2",
+    "chr:ryan-howard"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e06.01",
+   "from": "ep:s02e06",
+   "to": "ep:s09e13",
+   "type": "related",
+   "reason": "Sensei Ira se vrací v S9 (Junior Salesman)",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e06.02",
+   "from": "ep:s02e06",
+   "to": "ep:s02e21",
+   "type": "related",
+   "reason": "Dwightův titul na Jimově prank odznaku",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "episode": {
+  "id": "ep:s02e08",
+  "season": "sea:s02",
+  "number": 8,
+  "overall_number": 14,
+  "title": "Performance Review",
+  "air_date": "2005-11-15",
+  "directors": [
+   "Paul Feig"
+  ],
+  "writers": [
+   "Larry Wilmore"
+  ],
+  "production_code": "2009",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e08.dvd",
+   "episode": "ep:s02e08",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e08.nbc",
+   "episode": "ep:s02e08",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e08.superfan",
+   "episode": "ep:s02e08",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": 32,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e08",
+  "episode": "ep:s02e08",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:089"
+   }
+  ],
+  "summary": "Blíží se hodnocení zaměstnanců a Michaela víc trápí to, že ho Jan po jejich nočním polibku ignoruje. Kolegům tak místo hodnocení přečte anonymní podněty ze schránky na návrhy, často s katastrofálním výsledkem. Dwight se mezitím připravuje na žádost o přidání a Jim ho přesvědčí, že je pátek. Jan přijíždí a jejich rozhovor u výtahu slyší celá kancelář.",
+  "subplots": [
+   "Jim přesvědčí Dwighta, že je pátek.",
+   "Dwightovo hecování na schodech před hodnocením.",
+   "Michael a Jan: konfrontace u výtahu."
+  ],
+  "key_events": [
+   "Fitness míč praskne ve studené úvodní scéně.",
+   "Čtení schránky na návrhy.",
+   "Jan a Michael u výtahu."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:jan-levinson",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:creed-bratton"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-scranton.conference",
+   "loc:scranton-business-park.stairwell",
+   "loc:scranton-business-park.elevator"
+  ],
+  "props": [
+   "obj:fitness-orb",
+   "obj:suggestion-box",
+   "obj:dwight-raise-binder",
+   "obj:british-flag-michael",
+   "obj:dm-sign-foam"
+  ],
+  "gags": [
+   "gag:jim-pranks-dwight",
+   "gag:michael-jan"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 8.0,
+  "viewers_note": "Wikipedia uvádí přibližně."
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e08.001",
+   "episode": "ep:s02e08",
+   "kind": "set",
+   "text": "Na Michaelově stole stojí po celou dobu britská vlajka; hostitelky ji čtou jako odkaz na BBC předlohu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059",
+     "locator": "pod ~00:43:30"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.002",
+   "episode": "ep:s02e08",
+   "kind": "set",
+   "text": "Zavřené dveře Michaelovy kanceláře umožnily Carellovi vynechat práci v pozadí; při otevřených dveřích sedí viditelně u stolu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059",
+     "locator": "ep 9:16"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 9:16",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.003",
+   "episode": "ep:s02e08",
+   "kind": "set",
+   "text": "Cedule Dunder Mifflin u vstupu je z pěnové desky a dá se promáčknout.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059",
+     "locator": "ep 19:08"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 19:08",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.004",
+   "episode": "ep:s02e08",
+   "kind": "set",
+   "text": "Cedule obchodního parku: WB Jones Heating and Air (v přepisu Suite 110 i 120), Dunder Mifflin Suite 200, Vance Refrigeration Suite 210.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:059",
+     "locator": "ep ~18:00"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~18:00",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "P",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.005",
+   "episode": "ep:s02e08",
+   "kind": "set",
+   "text": "Stěny setu jsou tenký sádrokarton; mechanismus výtahu (lanko) zůstává z prvního čtení neověřen.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:059"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.006",
+   "episode": "ep:s02e08",
+   "kind": "set",
+   "text": "Schodiště vede nahoru do kanceláří scenáristů; střižny byly v chodbě u jeho paty.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059",
+     "locator": "pod ~00:46:00"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.007",
+   "episode": "ep:s02e08",
+   "kind": "prop",
+   "text": "Fitness míče: natočeno 13 takes a pak ještě jeden, při kterém Krasinského nůžky omylem trefily šev; počet koupených míčů neověřen.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:059"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.008",
+   "episode": "ep:s02e08",
+   "kind": "improv",
+   "text": "Prasknutí míče způsobily omylem Krasinského nůžky; Larry Wilmore prosadil použití.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.009",
+   "episode": "ep:s02e08",
+   "kind": "improv",
+   "text": "Rainn Wilson improvizoval velkou část hecování na schodech včetně vzdušné kytary.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059",
+     "locator": "pod ~00:46:40"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.010",
+   "episode": "ep:s02e08",
+   "kind": "music",
+   "text": "Dwight se hecuje na Wild Side od Mötley Crüe; boombox hrál přímo na place.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059",
+     "locator": "pod ~00:46:12"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.011",
+   "episode": "ep:s02e08",
+   "kind": "deleted",
+   "text": "Vystřižena scéna, kde Dwight vysvětluje Jimovi svou zkratku a navrhuje mu vlastní.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059",
+     "locator": "pod 00:49:05"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.012",
+   "episode": "ep:s02e08",
+   "kind": "culture",
+   "text": "Opakování lístků ze schránky je inspirováno Carsonovým Carnakem.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059",
+     "locator": "pod ~00:20:00"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.013",
+   "episode": "ep:s02e08",
+   "kind": "writing",
+   "text": "Stanleyho repliku s ghettem napsal Paul Lieberstein po debatě nad předložkou.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:059",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e08.014",
+   "episode": "ep:s02e08",
+   "kind": "writing",
+   "text": "Epizoda byla původně plánována jako díl o hubnutí.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:089"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e08.015",
+   "episode": "ep:s02e08",
+   "kind": "set",
+   "text": "Replika o tom, že dveře lze zamknout, s dodatkem Unless you're in the annex, potvrzuje zamykatelné dveře annexu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:059"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "loc:dm-scranton.annex"
+   ]
+  },
+  {
+   "id": "ann:s02e08.016",
+   "episode": "ep:s02e08",
+   "kind": "culture",
+   "text": "Reference: Lex Luthor ze Smallville, The Apprentice.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:089"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e08.01",
+   "from": "ep:s02e08",
+   "to": "ep:s02e07",
+   "type": "related",
+   "reason": "navazuje na polibek z The Client",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e08.cb01",
+   "from": "ep:s02e08",
+   "to": "ep:s02e07",
+   "type": "callback",
+   "reason": "Michael a Jan po polibku",
+   "layer": "canon",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

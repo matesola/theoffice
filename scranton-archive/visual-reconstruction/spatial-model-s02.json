@@ -1,0 +1,87 @@
+{
+  "id": "shell:s02",
+  "layout": "layout:s02",
+  "version": "0.1",
+  "status": "reconstruction",
+  "units": "m",
+  "scale_basis": "Odhad z typických amerických kancelářských stolů 60 x 30 in (1,52 x 0,76 m) a rastru stropních panelů 2 x 2 ft (0,61 m). Nekalibrováno na snímcích. Nejistota rozměrů ±30 %.",
+  "axes": "x roste na východ (vpravo), y roste na jih (dolů). Světové strany jsou konvence modelu, ne doložená orientace.",
+  "extent_m": [26, 21],
+  "confidence_legend": {"existence": "Je doloženo, že prvek na setu S2 existuje", "position": "Je doložena jeho poloha. Všude D, pokud není uvedeno jinak", "facing_conf": "Je doložen směr pohledu sedící postavy"},
+  "constraints": [
+    {"id": "T01", "short": "Pam čelem do kanceláře", "text": "Pam sedí na recepci čelem do kanceláře a vidí na Jima.", "conf": "A", "sources": ["src:003", "src:015"]},
+    {"id": "T02", "short": "Jim zády k recepci", "text": "Jim sedí zády k Pam a musí se otočit, aby ji viděl.", "conf": "A", "sources": ["src:003", "src:015"]},
+    {"id": "T03", "short": "Jim a Dwight v jednom shluku", "text": "Stoly Jima a Dwighta tvoří shluk, jsou k sobě natočené.", "conf": "B", "sources": ["src:018"]},
+    {"id": "T04", "short": "Annex oddělený", "text": "Annex je uzavřená zadní část, sedí v ní Kelly, Toby, Ryan; je tu volný stůl.", "conf": "A", "sources": ["src:009", "src:014"]},
+    {"id": "T05", "short": "Michael prosklený do bullpenu", "text": "Michaelova kancelář je prosklená do bullpenu, venkovní okno má rozmazaný falešný výhled.", "conf": "B", "sources": ["src:057", "src:004"]},
+    {"id": "T06", "short": "Malá zasedačka, pevné stěny", "text": "Zasedačka je malá, s pevnými stěnami, oknem do bullpenu a tištěnou okenní kulisou pro talking heads.", "conf": "B", "sources": ["src:003", "src:063", "src:062", "src:071"]},
+    {"id": "T07", "short": "Účetní s přepážkou", "text": "Shluk Angela/Kevin je jediný s přepážkou; Oscar má lísteček na přepážce mezi nimi.", "conf": "B", "sources": ["src:017", "src:054"]},
+    {"id": "T08", "short": "Creed a Meredith vedle sebe na okraji setu", "text": "Stoly Creeda a Meredith jsou vedle sebe u kulisy s mezerou do greenroomu.", "conf": "B", "sources": ["src:056"]},
+    {"id": "T09", "short": "Kuchyňka a break room", "text": "Existuje kuchyňka s lednicí a samostatný break room s automatem.", "conf": "B", "sources": ["src:064", "src:053", "src:071"]},
+    {"id": "T10", "short": "Vstup, cedule, chodba", "text": "Vstup s cedulí z pěnové desky; chodba s výtahem a schodištěm; Vance Refrigeration Suite 210.", "conf": "B", "sources": ["src:059"]},
+    {"id": "T11", "short": "Podhled z panelů", "text": "Kazetový podhled s vyjímatelnými panely.", "conf": "B", "sources": ["src:061"]},
+    {"id": "T12", "short": "Zářivky", "text": "Stropní zářivky jako skutečné osvětlení.", "conf": "A", "sources": ["src:022"]},
+    {"id": "T13", "short": "Falešná okna", "text": "Okna kanceláře jsou falešná, za nimi kulisy.", "conf": "B", "sources": ["src:061", "src:013"]},
+    {"id": "T14", "short": "Stoly identické", "text": "Pracovní stoly jsou identické (bankovní stoly s credenzami, upravené).", "conf": "B", "sources": ["src:065", "src:003"]}
+  ],
+  "zones": [
+    {"id": "loc:dm-scranton.michael-office", "label": "Michaelova kancelář", "type": "office", "rect": [0, 3, 5, 9], "existence": "A", "position": "D"},
+    {"id": "loc:dm-scranton.conference", "label": "Zasedačka", "type": "meeting", "rect": [0, 9, 5, 14.5], "existence": "A", "position": "D"},
+    {"id": "loc:dm-scranton.reception", "label": "Recepce", "type": "reception", "rect": [5, 14, 10, 18], "existence": "A", "position": "C"},
+    {"id": "loc:dm-scranton.bullpen", "label": "Bullpen", "type": "open", "rect": [5, 0, 19, 14], "existence": "A", "position": "D"},
+    {"id": "loc:dm-scranton.break-room", "label": "Break room", "type": "service", "rect": [10, 14, 14.5, 18], "existence": "B", "position": "D"},
+    {"id": "loc:dm-scranton.annex", "label": "Annex", "type": "annex", "rect": [19, 0, 26, 11], "existence": "A", "position": "D"},
+    {"id": "loc:dm-scranton.kitchen", "label": "Kuchyňka", "type": "service", "rect": [19, 11, 26, 18], "existence": "B", "position": "D"},
+    {"id": "loc:dm-scranton.restrooms", "label": "Toalety", "type": "service", "rect": [14.5, 14, 19, 18], "existence": "A", "position": "D"},
+    {"id": "loc:scranton-business-park.hallway", "label": "Chodba (výtah, schodiště)", "type": "circulation", "rect": [0, 18, 26, 21], "existence": "B", "position": "D"},
+    {"id": "loc:dm-scranton.hallway-closet", "label": "Komora (později Ryanova kancelář)", "type": "service", "rect": [0, 14.5, 5, 18], "existence": "B", "position": "D"}
+  ],
+  "openings": [
+    {"kind": "door", "label": "hlavní vstup", "at": [6.5, 18]},
+    {"kind": "door", "label": "dveře Michael", "at": [5, 7.5]},
+    {"kind": "door", "label": "dveře zasedačka", "at": [5, 12.5]},
+    {"kind": "door", "label": "vstup annex", "at": [19, 6]},
+    {"kind": "door", "label": "kuchyňka", "at": [21, 11]},
+    {"kind": "door", "label": "výtah", "at": [3.5, 19.5]},
+    {"kind": "door", "label": "schodiště", "at": [1, 20]},
+    {"kind": "door", "label": "Vance Refrigeration", "at": [23, 21]}
+  ],
+  "glazing": [
+    {"line": [[5, 3.4], [5, 8.6]], "existence": "B", "note": "Michael: prosklení do bullpenu se žaluziemi"},
+    {"line": [[5, 9.4], [5, 14.2]], "existence": "B", "note": "Zasedačka: okno do bullpenu"},
+    {"line": [[0, 3.4], [0, 8.6]], "existence": "B", "note": "Michael: falešné venkovní okno"},
+    {"line": [[0, 9.4], [0, 14.2]], "existence": "B", "note": "Zasedačka: okenní kulisa pro talking heads"},
+    {"line": [[6, 0], [18, 0]], "existence": "C", "note": "Bullpen: falešná okna s kulisou (poloha D)"}
+  ],
+  "partitions": [
+    {"line": [[15.25, 8.6], [15.25, 10.4]], "note": "přepážka Angela/Kevin (T07)"}
+  ],
+  "workstations": [
+    {"loc": "loc:dm-scranton.reception.ws-pam", "node": "node:ws-pam", "label": "Pam", "at": [7.5, 15.6], "facing_deg": 0, "facing_conf": "A"},
+    {"loc": "loc:dm-scranton.bullpen.ws-jim", "node": "node:ws-jim", "label": "Jim", "at": [8.4, 11.6], "facing_deg": 20, "facing_conf": "A"},
+    {"loc": "loc:dm-scranton.bullpen.ws-dwight", "node": "node:ws-dwight", "label": "Dwight", "at": [10.9, 10.4], "facing_deg": 250, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.bullpen.ws-phyllis", "node": "node:ws-phyllis", "label": "Phyllis", "at": [7.6, 6.4], "facing_deg": 90, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.bullpen.ws-stanley", "node": "node:ws-stanley", "label": "Stanley", "at": [10.4, 6.4], "facing_deg": 270, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.bullpen.ws-angela", "node": "node:ws-angela", "label": "Angela", "at": [14.1, 9.5], "facing_deg": 90, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.bullpen.ws-kevin", "node": "node:ws-kevin", "label": "Kevin", "at": [16.4, 9.5], "facing_deg": 270, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.bullpen.ws-oscar", "node": "node:ws-oscar", "label": "Oscar", "at": [15.25, 12.2], "facing_deg": 0, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.bullpen.ws-creed", "node": "node:ws-creed", "label": "Creed", "at": [13.0, 2.6], "facing_deg": 90, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.bullpen.ws-devon", "node": "node:ws-devon", "label": "Devon (do S2E05)", "at": [15.4, 2.6], "facing_deg": 270, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.bullpen.ws-meredith", "node": "node:ws-meredith", "label": "Meredith", "at": [17.5, 4.6], "facing_deg": 270, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.annex.ws-kelly", "node": "node:ws-kelly", "label": "Kelly", "at": [21.0, 3.0], "facing_deg": 90, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.annex.ws-toby", "node": "node:ws-toby", "label": "Toby", "at": [24.2, 3.0], "facing_deg": 270, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.annex.ws-ryan", "node": "node:ws-ryan", "label": "Ryan", "at": [21.0, 7.6], "facing_deg": 90, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.annex.ws-vacant", "node": "node:ws-vacant", "label": "volný stůl", "at": [24.2, 7.6], "facing_deg": 270, "facing_conf": "D"},
+    {"loc": "loc:dm-scranton.michael-office.ws-michael", "node": "node:ws-michael", "label": "Michael", "at": [2.3, 6.3], "facing_deg": 90, "facing_conf": "D"}
+  ],
+  "objects": [
+    {"obj": "obj:copier", "label": "kopírka (D)", "at": [12.3, 7.6]},
+    {"obj": "obj:vending-machine", "label": "automat Herr's", "at": [11, 15]},
+    {"obj": "obj:refrigerator", "label": "lednice", "at": [25, 12.5]},
+    {"obj": "obj:toaster-oven", "label": "toustovač", "at": [25, 14]},
+    {"obj": "obj:reception-sofa", "label": "sedačka", "at": [9.3, 17.2]},
+    {"obj": "obj:dm-sign-foam", "label": "cedule DM", "at": [5.6, 17.6]},
+    {"obj": "obj:thermostat", "label": "termostat (D)", "at": [14, 13.6]},
+    {"obj": "obj:coat-rack", "label": "věšák", "at": [9.4, 15.4]}
+  ]
+}

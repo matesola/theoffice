@@ -1,0 +1,467 @@
+{
+ "episode": {
+  "id": "ep:s02e18",
+  "season": "sea:s02",
+  "number": 18,
+  "overall_number": 24,
+  "title": "Take Your Daughter to Work Day",
+  "air_date": "2006-03-16",
+  "directors": [
+   "Victor Nelli, Jr."
+  ],
+  "writers": [
+   "Mindy Kaling"
+  ],
+  "production_code": "2018",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e18.dvd",
+   "episode": "ep:s02e18",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e18.nbc",
+   "episode": "ep:s02e18",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e18.superfan",
+   "episode": "ep:s02e18",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": null,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e18",
+  "episode": "ep:s02e18",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:096"
+   }
+  ],
+  "summary": "Zaměstnanci si mohou vzít děti do práce. Michael, který dětem zpočátku nerozumí, je nakonec okouzlí, ale když jim pustí svůj dětský televizní vstup ze show Fundle Bundle, zaslechnou, jak si jako malý přál mít jednou velkou rodinu. Toby přivede dceru Sashu, Meredith syna, Kevin dceru své snoubenky, Stanley dceru Melissu, která ve skutečnosti potkává Ryana. Den končí tím, že Michael s Dwightem zahrají dětem Teach Your Children.",
+  "subplots": [
+   "Stanleyho dcera a Ryan.",
+   "Jim je skvělý s dětmi; Pam to vidí.",
+   "Dwight a děti, Dwightova rodinná fotka."
+  ],
+  "key_events": [
+   "Příchod dětí.",
+   "Kazeta Fundle Bundle.",
+   "Michael a Teach Your Children."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:toby-flenderson",
+   "chr:sasha-flenderson",
+   "chr:melissa-hudson",
+   "chr:stanley-hudson",
+   "chr:meredith-palmer",
+   "chr:jake-palmer",
+   "chr:abby",
+   "chr:phyllis-lapin"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-scranton.break-room",
+   "loc:dm-scranton.annex.ws-toby"
+  ],
+  "props": [
+   "obj:toby-desk-photo",
+   "obj:fundle-bundle-tape",
+   "obj:uncle-sam-doll",
+   "obj:corn-husk-doll-kit",
+   "obj:edward-r-meow",
+   "obj:dwight-stock-family-photo",
+   "obj:pam-candy-dish"
+  ],
+  "gags": [
+   "gag:michael-wants-family"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 8.8,
+  "beats": [
+   {
+    "text": "Do kanceláře přijdou čtyři děti; Michael musí krotit své vtipy.",
+    "source": "src:096",
+    "confidence": "B"
+   },
+   {
+    "text": "Pam se snaží spřátelit s holčičkou; Stanleyho dcera Melissa flirtuje s Ryanem a Stanley zasáhne.",
+    "source": "src:096",
+    "confidence": "B"
+   },
+   {
+    "text": "Michaelova videokazeta z dětství ukáže, že chtěl mít hodně dětí.",
+    "source": "src:096",
+    "confidence": "B"
+   },
+   {
+    "text": "Michael a Dwight den uzavřou písní.",
+    "source": "src:096",
+    "confidence": "B"
+   }
+  ],
+  "open_questions": [
+   "Název Family Portrait Day je jen označení hostitelek podcastu, ne doložený název."
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e18.001",
+   "episode": "ep:s02e18",
+   "kind": "casting",
+   "text": "Sashu hraje Delaney Ruth Farrell, dcera set dressera Seana Farrella, který dřív dal její fotku na Tobyho stůl.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 00:04:08"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.002",
+   "episode": "ep:s02e18",
+   "kind": "casting",
+   "text": "Abby hraje Hayley Daniels, dcera Grega Danielse; Melissu Jazz Raycole.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 00:06:21"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.003",
+   "episode": "ep:s02e18",
+   "kind": "set",
+   "text": "Účetní shluk Angela/Kevin je jediný s přepážkou; na Angelině straně plakát se psem Will love for food.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 00:18:03"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 0:44",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.004",
+   "episode": "ep:s02e18",
+   "kind": "set",
+   "text": "Pamina miska s bonbony mění obsah mezi záběry; rostlina na recepci se objevuje až pozdě.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 00:10:54"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~0:10, ~10:50",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.005",
+   "episode": "ep:s02e18",
+   "kind": "set",
+   "text": "Panenka Strýčka Sama na účetní straně stála na setu devět let.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 00:11:10"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 0:09",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.006",
+   "episode": "ep:s02e18",
+   "kind": "set",
+   "text": "Původní skartovačka nefungovala, použita jiná; kopírka se často kazila; mnoho spotřebičů pocházelo z druhé ruky ze skladů rekvizit.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 00:59:42"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~17:50",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.007",
+   "episode": "ep:s02e18",
+   "kind": "prop",
+   "text": "Dwightova rodinná fotka je fotobanková (Getty Images), ne Rainnova rodina.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 01:06:10"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 20:17",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.008",
+   "episode": "ep:s02e18",
+   "kind": "prop",
+   "text": "Pomůcky na panenky z kukuřičného šustí na Dwightově stole vyrobil Phil Shea.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 00:37:29"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 9:47",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.009",
+   "episode": "ep:s02e18",
+   "kind": "production",
+   "text": "Kazeta Fundle Bundle natočena levnou videokamerou a dodatečně degradována (line producer Kent Zbornak).",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 00:47:08"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.010",
+   "episode": "ep:s02e18",
+   "kind": "improv",
+   "text": "Leslie David Baker improvizoval ve scéně se Stanleym a Ryanem v break roomu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 00:31:29"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.011",
+   "episode": "ep:s02e18",
+   "kind": "music",
+   "text": "Michael zpívá s Dwightem (kytara) Teach Your Children; Rainn Wilson hraje i na zobcovou flétnu.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 01:02:49"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.012",
+   "episode": "ep:s02e18",
+   "kind": "culture",
+   "text": "Fundle Bundle je inspirován scrantonskou dětskou show The Land of Hatchy Milatchy.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:017",
+     "locator": "pod 00:08:22"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:017",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e18.013",
+   "episode": "ep:s02e18",
+   "kind": "production",
+   "text": "Scénář Mindy Kaling, režie Victor Nelli Jr.; natáčelo se pět dní a kvůli dětem na place se nesmělo klít.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:096"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:mindy-kaling"
+   ]
+  },
+  {
+   "id": "ann:s02e18.014",
+   "episode": "ep:s02e18",
+   "kind": "music",
+   "text": "Michael a Dwight zpívají Teach Your Children (Crosby, Stills, Nash & Young).",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:096"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "gag:michael-wants-family"
+   ]
+  },
+  {
+   "id": "ann:s02e18.015",
+   "episode": "ep:s02e18",
+   "kind": "culture",
+   "text": "Reference: Perníková chaloupka, Struwwelpeter, stand-up Eddieho Murphyho Raw.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:096"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": []
+}

@@ -1,0 +1,513 @@
+{
+ "episode": {
+  "id": "ep:s02e02",
+  "season": "sea:s02",
+  "number": 2,
+  "overall_number": 8,
+  "title": "Sexual Harassment",
+  "air_date": "2005-09-27",
+  "directors": [
+   "Ken Kwapis"
+  ],
+  "writers": [
+   "B. J. Novak"
+  ],
+  "production_code": "2002",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e02.dvd",
+   "episode": "ep:s02e02",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e02.nbc",
+   "episode": "ep:s02e02",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e02.superfan",
+   "episode": "ep:s02e02",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": 29,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e02",
+  "episode": "ep:s02e02",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:086"
+   }
+  ],
+  "summary": "Corporate přezkoumává politiku sexuálního obtěžování a Michael se bojí, že přijde o svůj styl vedení plný vtipů. Do kanceláře dorazí jeho kamarád Todd Packer, jehož humor celou situaci zhoršuje, a Michael kvůli přeposílaným e-mailům čelí školení vedenému Tobym a Jan. Na závěr ho Jan i právník ujistí, že žalován není, a Michael se vrací ke starým zvykům.",
+  "subplots": [
+   "Pamina matka poprvé na návštěvě v kanceláři.",
+   "Dwightův rozhovor s Tobym o pojmech ze školení.",
+   "Michael v hale skladu: obtěžovaný, a nic se nenaučí."
+  ],
+  "key_events": [
+   "Packer přijíždí s autem se značkou WLHUNG.",
+   "Školení s instruktážním videem.",
+   "Michael se snaží omezit Tobyho.",
+   "Návrat k vtipům typu that's what she said."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:toby-flenderson",
+   "chr:todd-packer",
+   "chr:jan-levinson",
+   "chr:kelly-kapoor",
+   "chr:roy-anderson"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-scranton.break-room",
+   "loc:dm-scranton.conference",
+   "loc:dm-warehouse",
+   "loc:scranton-business-park.parking",
+   "loc:scranton-business-park.lobby"
+  ],
+  "props": [
+   "obj:michael-blowup-doll",
+   "obj:packer-vanity-plate",
+   "obj:magic-8-ball-green",
+   "obj:michael-desk-billiards",
+   "obj:spencers-giant-pencil"
+  ],
+  "gags": [
+   "gag:thats-what-she-said",
+   "gag:todd-packer"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 7.13
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e02.001",
+   "episode": "ep:s02e02",
+   "kind": "production",
+   "text": "Packerovy scény byly natočeny za jediný den, protože David Koechner současně točil v Kanadě film Snakes on a Plane.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:25:51"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.002",
+   "episode": "ep:s02e02",
+   "kind": "production",
+   "text": "NBC chtěla mít tuto epizodu jako premiéru řady; odvysílána s upozorněním na obsah, jedna stanice v Kentucky ji odmítla vysílat.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:02:42"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.003",
+   "episode": "ep:s02e02",
+   "kind": "production",
+   "text": "Instruktážní video o obtěžování se točilo ve skutečných kancelářích scenáristů.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:42:20"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.004",
+   "episode": "ep:s02e02",
+   "kind": "set",
+   "text": "Tobyho talking head je natočený před automatem v break roomu, ne v obvyklé zasedačce.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:26:58"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.005",
+   "episode": "ep:s02e02",
+   "kind": "set",
+   "text": "Na Michaelově stole: minikulečník, Dundie, zelená kouzelná osmička a obří tužka ze Spencer's.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:24:16"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.006",
+   "episode": "ep:s02e02",
+   "kind": "set",
+   "text": "Scéna ve skladu ukazuje poprvé parkoviště, vstupní halu a cestu do skladu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:40:24"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.007",
+   "episode": "ep:s02e02",
+   "kind": "prop",
+   "text": "Nafukovací panna je ukrytá nahoře na Michaelově credenze; zvažovalo se víc variant.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:36:50"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.008",
+   "episode": "ep:s02e02",
+   "kind": "prop",
+   "text": "Packer má nápis WLHUNG; přepis neříká výslovně, že jde o registrační značku (Wikipedia ji spojuje s Williamem Hungem).",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:22:01"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.009",
+   "episode": "ep:s02e02",
+   "kind": "improv",
+   "text": "Rainn Wilson improvizoval velkou část rozhovoru s Tobym po otázce na anatomický pojem; improvizoval i Paul Lieberstein.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:39:02"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.010",
+   "episode": "ep:s02e02",
+   "kind": "improv",
+   "text": "David Koechner si nevzpomíná, zda improvizoval, protože text považoval za velmi dobrý.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:17:15"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.011",
+   "episode": "ep:s02e02",
+   "kind": "deleted",
+   "text": "Vystřižena série Michaelových talking heads o tom, jak nesnáší Tobyho.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:27:14"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.012",
+   "episode": "ep:s02e02",
+   "kind": "deleted",
+   "text": "Vystřižen runner ze semináře, kde Michael hypoteticky randí s Pam.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:37:07"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.013",
+   "episode": "ep:s02e02",
+   "kind": "culture",
+   "text": "Odkaz na Williama Hunga (American Idol, 3. řada) a jeho She Bangs.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:22:27"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.014",
+   "episode": "ep:s02e02",
+   "kind": "writing",
+   "text": "B. J. Novak dostal scénář díky Diversity Day; vtipy what has two thumbs a that's what she said si přinesl z vysoké školy.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:01:40"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.015",
+   "episode": "ep:s02e02",
+   "kind": "casting",
+   "text": "Koechner původně zkoušel na Michaela; Packera pro něj navrhl Steve Carell.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:16:35"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.016",
+   "episode": "ep:s02e02",
+   "kind": "casting",
+   "text": "Paminu matku nejdřív hrála Shannon Cochran, později jiná herečka, protože Cochran nebyla k dispozici.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:45:58"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.017",
+   "episode": "ep:s02e02",
+   "kind": "continuity",
+   "text": "Kelly má ještě vyčesané vlasy, před proměnou v pozdější styl.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:053",
+     "locator": "pod 00:13:56"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:053",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e02.018",
+   "episode": "ep:s02e02",
+   "kind": "production",
+   "text": "Červená Corvette nahradila Mustang, který chtěl B. J. Novak; Novak se s NBC přel o použití slova boner.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:086"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e02.019",
+   "episode": "ep:s02e02",
+   "kind": "culture",
+   "text": "Reference: Friends, William Hung, řetězový e-mail o Michaelu Jacksonovi.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:086"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e02.01",
+   "from": "ep:s02e02",
+   "to": "ep:s02e14",
+   "type": "related",
+   "reason": "Packer a Michaelova kancelář: The Carpet",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e02.02",
+   "from": "ep:s02e02",
+   "to": "ep:s02e15",
+   "type": "related",
+   "reason": "nafukovací panna se vrací",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "episode": {
+  "id": "ep:s01e05",
+  "season": "sea:s01",
+  "number": 5,
+  "overall_number": 5,
+  "title": "Basketball",
+  "air_date": "2005-04-19",
+  "directors": [
+   "Greg Daniels"
+  ],
+  "writers": [
+   "Greg Daniels"
+  ],
+  "production_code": "1005",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   },
+   {
+    "source": "src:105"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s01e05.nbc",
+   "episode": "ep:s01e05",
+   "type": "nbc",
+   "runtime_min": null
+  }
+ ],
+ "content": {
+  "id": "epc:s01e05",
+  "episode": "ep:s01e05",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   }
+  ],
+  "summary": "Kancelář hraje basketbal proti skladu a v sázce je sobotní práce. Michael vybírá slabší hráče z kanceláře podle rasových a genderových předsudků, po sporném faulu prohlásí vítězství a nakonec musí prohru přiznat. Sobotní práci sice odpustí, kancelář ale pochybuje, že je to ochrání před propouštěním.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "viewers_us_m": 5.03,
+  "note": "Souhrn přeložen a zkrácen z tabulky epizod Wikipedie.",
+  "added": "2026-12-06"
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s01e05.001",
+   "episode": "ep:s01e05",
+   "kind": "prop",
+   "text": "Dwightova maska byl Gregův nápad ze scénáře; rekvizitáři koupili několik masek a vybrali tu nejbližší.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:112",
+     "locator": "pod 00:41:05"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s01e05.002",
+   "episode": "ep:s01e05",
+   "kind": "prop",
+   "text": "Chladicí sáčky štáb nařízl nožem a Rainn si mačkání nacvičil.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:112",
+     "locator": "pod 00:42:03"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:rainn-wilson"
+   ]
+  }
+ ],
+ "relations": []
+}

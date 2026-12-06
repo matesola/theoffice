@@ -1,0 +1,435 @@
+{
+ "episode": {
+  "id": "ep:s02e09",
+  "season": "sea:s02",
+  "number": 9,
+  "overall_number": 15,
+  "title": "Email Surveillance",
+  "air_date": "2005-11-22",
+  "directors": [
+   "Paul Feig"
+  ],
+  "writers": [
+   "Jennifer Celotta"
+  ],
+  "production_code": "2008",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e09.dvd",
+   "episode": "ep:s02e09",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e09.nbc",
+   "episode": "ep:s02e09",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e09.superfan",
+   "episode": "ep:s02e09",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": null,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e09",
+  "episode": "ep:s02e09",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:078"
+   }
+  ],
+  "summary": "Michael s pomocí IT technika získá přístup k e-mailům zaměstnanců a zjistí, že Jim pořádá večírek, na který ho nepozval. Celý den se snaží pozvání vynutit, zatímco večer chodí do kurzu improvizace, kde svými výstupy kurz rozbíjí. Nakonec se na večírek u Jima přece jen dostaví, zazpívá s ním karaoke a atmosféra se uvolní. Kamera zachytí Dwighta a Angelu, jak se líbají na zahradě.",
+  "subplots": [
+   "Michael v kurzu improvizace.",
+   "Večírek u Jima, Pam poprvé v Jimově pokoji.",
+   "Začátek tajného vztahu Dwighta a Angely."
+  ],
+  "key_events": [
+   "Instalace sledovacího softwaru.",
+   "Kurz improvizace.",
+   "Karaoke Michaela a Jima.",
+   "Dwight a Angela na zahradě."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:meredith-palmer",
+   "chr:sadiq"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:jim-house",
+   "loc:improv-class"
+  ],
+  "props": [
+   "obj:evite",
+   "obj:jim-bulletin-board",
+   "obj:baby-ruth"
+  ],
+  "gags": [
+   "gag:dwight-angela-secret",
+   "gag:scrantonicity"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 8.3,
+  "viewers_note": "Wikipedia uvádí v úvodu 8,3 a v těle 8,1 mil."
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e09.001",
+   "episode": "ep:s02e09",
+   "kind": "production",
+   "text": "Jimův dům byl skutečný dům, ne set; večírek se točil v noci a pět natáčecích dní provázely tři deštivé.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:060",
+     "locator": "pod 00:20:42"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:060",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e09.002",
+   "episode": "ep:s02e09",
+   "kind": "set",
+   "text": "Vypínače na setu kanceláře (studená úvodní scéna) neovládaly světla; světla spínal osvětlovač na pokyn vysílačkou. (Opraveno: v0.2 to chybně přiřadilo Jimovu domu.)",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:060",
+     "locator": "pod 00:23:39"
+    }
+   ],
+   "verification": {
+    "status": "X",
+    "against": "src:060",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e09.003",
+   "episode": "ep:s02e09",
+   "kind": "set",
+   "text": "Na Jimově stole katalog Dunder Mifflin; v Jimově pokoji visí panenka na oprátce.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:060",
+     "locator": "pod 01:07:05"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:060",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e09.004",
+   "episode": "ep:s02e09",
+   "kind": "prop",
+   "text": "Phil Shea nabízel schválené sladkosti; volba Baby Ruth je jen Angelin odhad; Rainn jednu musel sníst.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:060",
+     "locator": "pod 00:33:33"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:060",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e09.005",
+   "episode": "ep:s02e09",
+   "kind": "improv",
+   "text": "Ken Jeong: scény v kurzu se nejdřív točily podle scénáře, pak se improvizovalo.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:078"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e09.006",
+   "episode": "ep:s02e09",
+   "kind": "improv",
+   "text": "Michaelovo You are a liar a Angelina odpověď byly improvizované a ponechané.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:060",
+     "locator": "pod 00:44:06"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:060",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e09.007",
+   "episode": "ep:s02e09",
+   "kind": "music",
+   "text": "Phyllis zpívá karaoke Here I Go Again od Whitesnake; produkce jí nahrávku dala nastudovat.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:060",
+     "locator": "pod 01:09:49"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:060",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e09.008",
+   "episode": "ep:s02e09",
+   "kind": "music",
+   "text": "Wikipedia uvádí jako hudbu epizody Side od Travis.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:078"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e09.009",
+   "episode": "ep:s02e09",
+   "kind": "casting",
+   "text": "Ken Jeong (Bill) byl tehdy lékař a na konkurz chodil po práci.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:060",
+     "locator": "pod 00:10:20"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:060",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e09.010",
+   "episode": "ep:s02e09",
+   "kind": "writing",
+   "text": "První scénář Jennifer Celotty; režie Paul Feig.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:060",
+     "locator": "pod 00:08:39"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:060",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e09.011",
+   "episode": "ep:s02e09",
+   "kind": "continuity",
+   "text": "Michaelův software je chráněn heslem, které má na lístečku.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:060",
+     "locator": "pod 00:25:09"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 1:26",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:060",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e09.012",
+   "episode": "ep:s02e09",
+   "kind": "continuity",
+   "text": "Plakát na chodbě Jimova domu se mezi záběry přesouvá do ložnice.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:060",
+     "locator": "pod 00:57:31"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~13:14",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:060",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e09.013",
+   "episode": "ep:s02e09",
+   "kind": "superfan",
+   "text": "Superfan verze obsahuje dříve vystřižené scény z kurzu improvizace (rozebráno v Office Ladies Ep. 264).",
+   "layer": "production",
+   "confidence": "C",
+   "evidence": [
+    {
+     "source": "src:083"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e09.014",
+   "episode": "ep:s02e09",
+   "kind": "music",
+   "text": "Na grilovačce zazní Here I Go Again (zpívá Phyllis), I Will Survive v coveru skupiny Cake (Kevinova kapela) a duet Islands in the Stream (Michael a Jim).",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:078"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "gag:scrantonicity"
+   ]
+  },
+  {
+   "id": "ann:s02e09.015",
+   "episode": "ep:s02e09",
+   "kind": "prop",
+   "text": "Na večírku bylo skutečné pivo a tehdy nevydaný Xbox 360.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:078"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e09.016",
+   "episode": "ep:s02e09",
+   "kind": "costume",
+   "text": "Turban Omiho Vaidyi byl uvázán ze šály.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:078"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e09.01",
+   "from": "ep:s02e09",
+   "to": "ep:s02e10",
+   "type": "related",
+   "reason": "Dwight a Angela pokračují",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e09.02",
+   "from": "ep:s02e09",
+   "to": "ep:s02e22",
+   "type": "related",
+   "reason": "Scrantonicity",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

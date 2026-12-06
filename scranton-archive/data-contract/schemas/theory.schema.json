@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://matesola.com/toa/schema/theory.schema.json",
+  "title": "theory",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "statement",
+    "origin_url",
+    "layer",
+    "confidence",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^thy:[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "statement": {
+      "type": "string"
+    },
+    "origin_url": {
+      "type": "string"
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(ser|sea|ep|ver|story|chr|per|org|loc|lst|layout|shell|plc|occ|obj|app|evt|rel|emp|gag|mus|ref|err|ann|epc|gold|thy|col|src|clm|cnf|wsr|web|node):[a-z0-9][a-z0-9.\\-]*$"
+      }
+    },
+    "layer": {
+      "const": "theory"
+    },
+    "confidence": {
+      "const": "D"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^src:[a-z0-9][a-z0-9.\\-]*$"
+          },
+          "locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "added": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

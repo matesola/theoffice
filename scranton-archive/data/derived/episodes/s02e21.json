@@ -1,0 +1,386 @@
+{
+ "episode": {
+  "id": "ep:s02e21",
+  "season": "sea:s02",
+  "number": 21,
+  "overall_number": 27,
+  "title": "Conflict Resolution",
+  "air_date": "2006-05-04",
+  "directors": [
+   "Charles McDougall"
+  ],
+  "writers": [
+   "Greg Daniels"
+  ],
+  "production_code": "2020",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e21.dvd",
+   "episode": "ep:s02e21",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e21.nbc",
+   "episode": "ep:s02e21",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e21.superfan",
+   "episode": "ep:s02e21",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": null,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e21",
+  "episode": "ep:s02e21",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:098"
+   }
+  ],
+  "summary": "Michael zjistí, že Toby si stížnosti zaměstnanců jen schovává v krabici, a rozhodne se je všechny řešit veřejně. Kancelář se rozhádá: Oscar s Angelou kvůli plakátu s dětmi, Phyllis s Angelou, Stanley s Dwightem. Vyplave i Jimův seznam stížností od Dwighta a Pam zjistí, že ji Jim ve stížnosti zmiňoval. Michael nakonec všechny usmíří falešnou fotomontáží šťastného kolektivu.",
+  "subplots": [
+   "Oscar versus Angela: plakát s dětmi.",
+   "Dwight a Jimovy žerty (odznak, nikláky ve sluchátku).",
+   "Pam a Roy: datum svatby."
+  ],
+  "key_events": [
+   "Otevření Tobyho krabice.",
+   "Veřejné konflikty.",
+   "Fotomontáž."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:toby-flenderson",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:meredith-palmer",
+   "chr:hank-tate"
+  ],
+  "locations": [
+   "loc:dm-scranton.conference",
+   "loc:dm-scranton.break-room",
+   "loc:dm-warehouse"
+  ],
+  "props": [
+   "obj:complaint-box",
+   "obj:security-badge-prank",
+   "obj:photoshopped-group-photo",
+   "obj:communicate-poster",
+   "obj:crew-name-plaques"
+  ],
+  "gags": [
+   "gag:jim-pranks-dwight",
+   "gag:angela-babies-poster"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 7.4,
+  "beats": [
+   {
+    "text": "Jim zvažuje přeložení do Stamfordu.",
+    "source": "src:098",
+    "confidence": "B"
+   }
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e21.001",
+   "episode": "ep:s02e21",
+   "kind": "production",
+   "text": "Natáčeno v květnu 2006; během natáčení navštívil set Ricky Gervais.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:10:23"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.002",
+   "episode": "ep:s02e21",
+   "kind": "set",
+   "text": "Randall Einhorn navrhl pravidlo talking heads: postavy s budoucností mimo Dunder Mifflin sedí čelem k vnějšímu oknu, uvězněné čelem do kanceláře.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:08:20"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.003",
+   "episode": "ep:s02e21",
+   "kind": "set",
+   "text": "Plakety na stěnách vyrobilo umělecké oddělení se jmény skutečných členů štábu; jedna u Stanleyho stolu na sloupu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:30:05"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.004",
+   "episode": "ep:s02e21",
+   "kind": "set",
+   "text": "Scéna Tobyho a Oscara se přesunula do zasedačky, protože break room sloužil focení odznaků.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:21:53"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.005",
+   "episode": "ep:s02e21",
+   "kind": "prop",
+   "text": "Jimův žert: Dwightův odznak s nápisem bezpečnostní hrozba; pastelky, krvavá rukavice a nikláky ve sluchátku.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:47:00"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.006",
+   "episode": "ep:s02e21",
+   "kind": "prop",
+   "text": "Tobyho krabice stížností ve skladu jako odkaz na Raiders of the Lost Ark.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:57:49"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.007",
+   "episode": "ep:s02e21",
+   "kind": "improv",
+   "text": "Oscarovo rozčilení nad plakátem bylo převážně ze scénáře; Pam neměla text a měla zůstat neutrální.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:25:33"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.008",
+   "episode": "ep:s02e21",
+   "kind": "deleted",
+   "text": "Vystřiženo: Hank a Dwight kontrolují odznaky další den; Pam s červenou prověrkou; Phyllis říká Dwightovi, že ho nemá ráda.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:43:32"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.009",
+   "episode": "ep:s02e21",
+   "kind": "casting",
+   "text": "Fotografa odznaků hraje Scott Adsit.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:04:35"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.010",
+   "episode": "ep:s02e21",
+   "kind": "writing",
+   "text": "Greg Daniels epizodu napsal a fotomontáž dal obsazení jako dárek; že konkrétně vymyslel žert s nikláky, přepis výslovně neříká.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:56:51"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.011",
+   "episode": "ep:s02e21",
+   "kind": "continuity",
+   "text": "Fotomontáž má 14 lidí, ne 15, jak tvrdí Michael.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:071",
+     "locator": "pod 00:56:26"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:071",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e21.012",
+   "episode": "ep:s02e21",
+   "kind": "writing",
+   "text": "Jim zvažuje přeložení do Stamfordu.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:098"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:jim-halpert"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e21.01",
+   "from": "ep:s02e21",
+   "to": "ep:s02e20",
+   "type": "related",
+   "reason": "fotomontáž viditelná už tam",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e21.02",
+   "from": "ep:s02e21",
+   "to": "ep:s02e06",
+   "type": "related",
+   "reason": "Dwightův titul",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

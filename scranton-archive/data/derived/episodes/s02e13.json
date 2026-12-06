@@ -1,0 +1,425 @@
+{
+ "episode": {
+  "id": "ep:s02e13",
+  "season": "sea:s02",
+  "number": 13,
+  "overall_number": 19,
+  "title": "The Secret",
+  "air_date": "2006-01-19",
+  "directors": [
+   "Dennie Gordon"
+  ],
+  "writers": [
+   "Lee Eisenberg & Gene Stupnitsky"
+  ],
+  "production_code": "2014",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e13.dvd",
+   "episode": "ep:s02e13",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e13.nbc",
+   "episode": "ep:s02e13",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e13.superfan",
+   "episode": "ep:s02e13",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": null,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e13",
+  "episode": "ep:s02e13",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:092"
+   }
+  ],
+  "summary": "Michael slíbil Jimovi, že nikomu neřekne o jeho citech k Pam, a tajemství ho celý den dusí. Ve snaze tajemství udržet vezme Jima na oběd do Hooters, ale Pam se nakonec dozví, že Michael to věděl, a Jim musí přiznat, že k ní kdysi něco cítil. Dwight mezitím vyšetřuje Oscarovu nemocenskou a u jeho domu zjistí, že Oscar není nemocný; ve dveřích ho zastaví Oscarův partner Gil. V kanceláři probíhá jarní úklid.",
+  "subplots": [
+   "Dwight vyšetřuje Oscara.",
+   "Jarní úklid kanceláře.",
+   "Michael kopíruje Jimův účes."
+  ],
+  "key_events": [
+   "Oběd v Hooters.",
+   "Pam se dozvídá o Jimově citu.",
+   "Dwight u Oscarova domu."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:gil",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-scranton.kitchen",
+   "loc:hooters",
+   "loc:oscar-house"
+  ],
+  "props": [
+   "obj:fake-magic-thumb",
+   "obj:grape-soda",
+   "obj:feather-duster"
+  ],
+  "gags": [
+   "gag:jim-pranks-dwight",
+   "gag:oscar-gil"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 8.7,
+  "open_questions": [
+   "Kolik času zabral scénář (cnf:secret-writing-time)."
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e13.001",
+   "episode": "ep:s02e13",
+   "kind": "production",
+   "text": "Scéna v Hooters natočena ve skutečné pobočce v Burbanku (dnes zavřené); obsluhu hrály skutečné zaměstnankyně.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:064",
+     "locator": "pod ~00:29:39"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.002",
+   "episode": "ep:s02e13",
+   "kind": "production",
+   "text": "Scenáristé měli na tuto epizodu jen tři až čtyři dny místo obvyklých dvou týdnů.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:064"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.003",
+   "episode": "ep:s02e13",
+   "kind": "set",
+   "text": "Černý chlupatý předmět na kartotéce u Phyllis je podle Jennina odhadu prachovka (neověřeno).",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:064",
+     "locator": "ep 6:58"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 6:58",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "P",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.004",
+   "episode": "ep:s02e13",
+   "kind": "set",
+   "text": "Jimův stůl je nezvykle vysoký; Carell si na něj opakovaně dává nohu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:064",
+     "locator": "ep 8:46"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 8:46",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.005",
+   "episode": "ep:s02e13",
+   "kind": "set",
+   "text": "Lednici v kuchyňce uklízejí Angela a Phyllis; rozhovor Jima a Pam pokračuje ke stolu recepce. (Opraveno: v0.2 uvádělo Pam a Angelu.)",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:064"
+    }
+   ],
+   "verification": {
+    "status": "X",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.006",
+   "episode": "ep:s02e13",
+   "kind": "deleted",
+   "text": "Původní studená úvodní scéna: Michael kupuje golfovou sadu a rozbije se mu hrnek World's Best Boss; nahrazena vtipem up dog.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:064"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.007",
+   "episode": "ep:s02e13",
+   "kind": "deleted",
+   "text": "Ryan třídí krabice keep a trash v Michaelově kanceláři.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:064",
+     "locator": "pod ~00:15:18"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.008",
+   "episode": "ep:s02e13",
+   "kind": "improv",
+   "text": "Carellovo opakované zvedání nohy na Jimův stůl vzniklo poté, co se Krasinski zasmál.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:064",
+     "locator": "ep 8:46"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.009",
+   "episode": "ep:s02e13",
+   "kind": "casting",
+   "text": "Gila hraje Tom Chick; režisérka Dennie Gordon.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:064"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.010",
+   "episode": "ep:s02e13",
+   "kind": "writing",
+   "text": "Lee Eisenberg navrhl linku jarního úklidu; replika Which one is Pam je podle něj jeho nejoblíbenější.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:064",
+     "locator": "pod 00:13:37"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.011",
+   "episode": "ep:s02e13",
+   "kind": "continuity",
+   "text": "Epizoda se odehrává v lednu, ačkoli jde o jarní úklid; Michael zmiňuje pátek a nikdo není v casual oblečení.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:064",
+     "locator": "ep 2:50"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 2:50",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:064",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e13.012",
+   "episode": "ep:s02e13",
+   "kind": "writing",
+   "text": "Wikipedia uvádí, že scénář vznikl zhruba za 26 hodin; Office Ladies mluví o třech až čtyřech dnech.",
+   "layer": "production",
+   "confidence": "X",
+   "evidence": [
+    {
+     "source": "src:092"
+    },
+    {
+     "source": "src:064"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "cnf:secret-writing-time"
+   ]
+  },
+  {
+   "id": "ann:s02e13.013",
+   "episode": "ep:s02e13",
+   "kind": "music",
+   "text": "Our Lips Are Sealed od The Go-Go's; Michael ji připisuje The Bangles.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:092"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e13.014",
+   "episode": "ep:s02e13",
+   "kind": "improv",
+   "text": "Carell podle Wikipedie improvizoval většinu scén v Hooters.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:092"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:steve-carell",
+    "loc:hooters"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e13.01",
+   "from": "ep:s02e13",
+   "to": "ep:s03e01",
+   "type": "related",
+   "reason": "Oscar a Gil v Gay Witch Hunt",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e13.02",
+   "from": "ep:s02e13",
+   "to": "ep:s04e05",
+   "type": "related",
+   "reason": "rozpor v tom, kdo nastoupil dřív (Launch Party)",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

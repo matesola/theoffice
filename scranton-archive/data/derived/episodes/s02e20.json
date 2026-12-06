@@ -1,0 +1,484 @@
+{
+ "episode": {
+  "id": "ep:s02e20",
+  "season": "sea:s02",
+  "number": 20,
+  "overall_number": 26,
+  "title": "Drug Testing",
+  "air_date": "2006-04-27",
+  "directors": [
+   "Greg Daniels"
+  ],
+  "writers": [
+   "Jennifer Celotta"
+  ],
+  "production_code": "2022",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e20.dvd",
+   "episode": "ep:s02e20",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e20.nbc",
+   "episode": "ep:s02e20",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e20.superfan",
+   "episode": "ep:s02e20",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": 33,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e20",
+  "episode": "ep:s02e20",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:097"
+   }
+  ],
+  "summary": "Dwight jako dobrovolný šerif najde na parkovišti zbytek jointu a spustí vyšetřování. Michael zpanikaří, protože na koncertě nedávno možná vdechl marihuanu, a potřebuje projít testem: Dwight mu nakonec dá vlastní moč. Kvůli tomu musí Dwight odevzdat šerifskou funkci. Jim mezitím po jinxu nesmí mluvit, dokud Pam nekoupí colu.",
+  "subplots": [
+   "Jinx: Jim nemluví, dokud nekoupí colu.",
+   "Dwight přichází o šerifskou funkci.",
+   "Hank a bezpečnost budovy."
+  ],
+  "key_events": [
+   "Nález jointu.",
+   "Výslechy v zasedačce.",
+   "Testy moči.",
+   "Dwight odevzdává uniformu."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:hank-tate",
+   "chr:linda-drug-tester",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:meredith-palmer"
+  ],
+  "locations": [
+   "loc:dm-scranton.conference",
+   "loc:scranton-business-park.parking",
+   "loc:sheriff-station"
+  ],
+  "props": [
+   "obj:joint",
+   "obj:coke-can",
+   "obj:sheriff-uniform",
+   "obj:brunettis-mug",
+   "obj:plastic-fruit-vending"
+  ],
+  "gags": [
+   "gag:dwight-volunteer-sheriff",
+   "gag:jinx"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 7.8,
+  "beats": [
+   {
+    "text": "Dwight je jmenován čestným bezpečnostním poradcem.",
+    "source": "src:097",
+    "confidence": "B"
+   }
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e20.001",
+   "episode": "ep:s02e20",
+   "kind": "production",
+   "text": "Poslední epizoda natočená před letní pauzou, až po Casino Night; Carell měl jen jeden den, natočilo se 14 stran.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 00:02:21"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.002",
+   "episode": "ep:s02e20",
+   "kind": "production",
+   "text": "Exteriér šerifské stanice: soudní budova ve Van Nuys; interiéry postaveny na Stage Two za skladem.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 01:00:00"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.003",
+   "episode": "ep:s02e20",
+   "kind": "set",
+   "text": "Na zasedačce je výjimečně konferenční stůl, poprvé od Performance Review.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 00:38:03"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.004",
+   "episode": "ep:s02e20",
+   "kind": "set",
+   "text": "Pamin talking head u vchodu, protože zasedačka byla plná; za lampou na recepci plaketa.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 00:47:42"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.005",
+   "episode": "ep:s02e20",
+   "kind": "prop",
+   "text": "Jablka a pomeranče nahoře na automatu jsou plastová a ležela tam roky.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 00:30:16"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.006",
+   "episode": "ep:s02e20",
+   "kind": "prop",
+   "text": "Jimův hrnek je žlutý z pizzerie Brunetti's.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 00:08:47"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.007",
+   "episode": "ep:s02e20",
+   "kind": "costume",
+   "text": "Šerifská uniforma: klobouk a boty podle pensylvánské státní policie, ne šerifů (Carey Bennett).",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 00:07:48"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.008",
+   "episode": "ep:s02e20",
+   "kind": "improv",
+   "text": "Jenna improvizovala tři ťuknutí na plechovku coly; Greg Daniels je ponechal.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 01:03:53"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.009",
+   "episode": "ep:s02e20",
+   "kind": "deleted",
+   "text": "Vystřižen Dwight odevzdávající uniformu na šerifské stanici a Janin hlas v hlasitém odposlechu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 00:59:31"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.010",
+   "episode": "ep:s02e20",
+   "kind": "continuity",
+   "text": "Carellův prst obvázaný po zranění při hokeji je vidět v několika záběrech.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 00:41:04"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep ~4:11",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.011",
+   "episode": "ep:s02e20",
+   "kind": "continuity",
+   "text": "Fotomontáž z Conflict Resolution je vidět už zde, přestože se vysílala později.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 00:55:17"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:070",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e20.012",
+   "episode": "ep:s02e20",
+   "kind": "superfan",
+   "text": "Superfan verze trvá 33 minut.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e20.013",
+   "episode": "ep:s02e20",
+   "kind": "deleted",
+   "text": "Vystřiženo: Brenda volá Jimovi na recepci.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 01:08:49"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:brenda"
+   ]
+  },
+  {
+   "id": "ann:s02e20.014",
+   "episode": "ep:s02e20",
+   "kind": "trivia",
+   "text": "Přebrept: Angela v mluvící hlavě o plavání.",
+   "layer": "trivia",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 01:09:24"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:angela-martin"
+   ]
+  },
+  {
+   "id": "ann:s02e20.015",
+   "episode": "ep:s02e20",
+   "kind": "trivia",
+   "text": "Přebrept: Dwight s modlitbou k Thorovi.",
+   "layer": "trivia",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 01:10:22"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "chr:dwight-schrute"
+   ]
+  },
+  {
+   "id": "ann:s02e20.016",
+   "episode": "ep:s02e20",
+   "kind": "deleted",
+   "text": "Vystřiženo: Lee a Gene jako Gino a Leo z Vance Refrigeration odklepnou jointa.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:070",
+     "locator": "pod 01:10:34"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "gag:bob-vance-vance-refrigeration"
+   ]
+  },
+  {
+   "id": "ann:s02e20.017",
+   "episode": "ep:s02e20",
+   "kind": "production",
+   "text": "Poslední natočená epizoda S2.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:097"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e20.01",
+   "from": "ep:s02e20",
+   "to": "ep:s02e05",
+   "type": "related",
+   "reason": "Hank",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e20.02",
+   "from": "ep:s02e20",
+   "to": "ep:s02e21",
+   "type": "related",
+   "reason": "fotomontáž skupiny",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e20.03",
+   "from": "ep:s02e20",
+   "to": "ep:s02e09",
+   "type": "related",
+   "reason": "Dwight jako dobrovolný šerif",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

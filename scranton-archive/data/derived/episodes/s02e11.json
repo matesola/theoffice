@@ -1,0 +1,569 @@
+{
+ "episode": {
+  "id": "ep:s02e11",
+  "season": "sea:s02",
+  "number": 11,
+  "overall_number": 17,
+  "title": "Booze Cruise",
+  "air_date": "2006-01-05",
+  "directors": [
+   "Ken Kwapis"
+  ],
+  "writers": [
+   "Greg Daniels"
+  ],
+  "production_code": "2013",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e11.dvd",
+   "episode": "ep:s02e11",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e11.nbc",
+   "episode": "ep:s02e11",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e11.superfan",
+   "episode": "ep:s02e11",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": null,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e11",
+  "episode": "ep:s02e11",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:090"
+   }
+  ],
+  "summary": "Corporate už neplatí večírky, a tak Michael vymyslí motivační seminář na výletní lodi po jezeře Lake Wallenpaupack. Na palubě soutěží o pozornost s kapitánem Jackem, inscenuje falešný poplach a skončí spoutaný na střeše. Roy na zábavu konečně stanoví datum svatby s Pam, zatímco Jim se rozejde s Katy. Michael pak Jimovi radí, ať to s Pam nikdy nevzdává.",
+  "subplots": [
+   "Jim a Katy se rozcházejí.",
+   "Roy oznamuje datum svatby.",
+   "Michael versus kapitán Jack."
+  ],
+  "key_events": [
+   "Odplutí, Michaelův proslov o lodi jako firmě.",
+   "Falešná nouze, Michael v poutech.",
+   "27 vteřin ticha mezi Jimem a Pam na palubě.",
+   "Rada: nikdy se nevzdávej."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:creed-bratton",
+   "chr:meredith-palmer",
+   "chr:roy-anderson",
+   "chr:katy-moore",
+   "chr:captain-jack",
+   "chr:brenda"
+  ],
+  "locations": [
+   "loc:booze-cruise-boat",
+   "loc:dm-scranton"
+  ],
+  "props": [
+   "obj:captain-hat",
+   "obj:vending-machine-dwight-items",
+   "obj:nickels-bag"
+  ],
+  "gags": [
+   "gag:jim-pranks-dwight",
+   "gag:never-give-up"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 8.7,
+  "open_questions": [
+   "Kdy se Booze Cruise natáčela a v kolik hodin (cnf:booze-cruise-shoot-date, cnf:booze-cruise-shoot-hours)."
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e11.001",
+   "episode": "ep:s02e11",
+   "kind": "production",
+   "text": "Natáčelo se na skutečné lodi v přístavu Long Beach tři dny (dva u mola, jeden na vodě), od odpoledne do zhruba páté ráno.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:11:38"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.002",
+   "episode": "ep:s02e11",
+   "kind": "production",
+   "text": "Podle hostitelek první epizoda vysílaná ve čtvrtek večer.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:01:15"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.003",
+   "episode": "ep:s02e11",
+   "kind": "set",
+   "text": "Okenní pozadí za talking heads je tištěné a mění se podle ročního období; zde zimní varianta.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:26:58"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.004",
+   "episode": "ep:s02e11",
+   "kind": "prop",
+   "text": "Dwightovy věci v automatu: rámeček s fotkou Rainnových příbuzných, bobblehead hráče Phillies (v přepisu trenér i chytač); Jim pak dává Dwightovi pytlík niklů.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:28:08"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.005",
+   "episode": "ep:s02e11",
+   "kind": "improv",
+   "text": "Angelin návod na snorkel shot přidal Greg Daniels na place; Carellův tanec byl podle hostitelek improvizovaný, asi šest takes.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:22:24"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.006",
+   "episode": "ep:s02e11",
+   "kind": "improv",
+   "text": "Rob Riggle (kapitán Jack) pokračoval v projevu o bezpečnosti, i když se smál.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:44:36"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.007",
+   "episode": "ep:s02e11",
+   "kind": "deleted",
+   "text": "Vystřižen runner s Oscarem jako zlým opilcem a příjezd Tobyho s mrknutím.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:42:58"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.008",
+   "episode": "ep:s02e11",
+   "kind": "music",
+   "text": "Znělku na lodi nahrála kapela Boba Feila Jr., ze které vznikli Scrantones.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:47:11"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.009",
+   "episode": "ep:s02e11",
+   "kind": "casting",
+   "text": "Amy Adams (Katy) se objevuje naposledy, ještě před nominací na Oscara.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:03:58"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.010",
+   "episode": "ep:s02e11",
+   "kind": "casting",
+   "text": "Brenda Withers a Mindy Kaling tvořily před The Office autorskou dvojici.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:09:42"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.011",
+   "episode": "ep:s02e11",
+   "kind": "writing",
+   "text": "Michaelova rada Jimovi vychází podle Grega Danielse z Churchillova projevu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 01:15:33"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.012",
+   "episode": "ep:s02e11",
+   "kind": "continuity",
+   "text": "Ticho mezi Jimem a Pam na palubě trvá 27 vteřin.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:54:48"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:062",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e11.013",
+   "episode": "ep:s02e11",
+   "kind": "casting",
+   "text": "Rob Riggle (kapitán Jack) je veterán námořní pěchoty USA.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:05:18"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:rob-riggle",
+    "chr:captain-jack"
+   ]
+  },
+  {
+   "id": "ann:s02e11.014",
+   "episode": "ep:s02e11",
+   "kind": "prop",
+   "text": "Falešné zvratky byly z minestrony.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:40:45"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e11.015",
+   "episode": "ep:s02e11",
+   "kind": "production",
+   "text": "Skutečný kapitán lodi potíral Jenně olejem místa za ušima proti mořské nemoci.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:41:36"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e11.016",
+   "episode": "ep:s02e11",
+   "kind": "production",
+   "text": "Kent Zbornak natáčel celkový záběr lodi z člunu.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 01:01:35"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:kent-zbornak"
+   ]
+  },
+  {
+   "id": "ann:s02e11.017",
+   "episode": "ep:s02e11",
+   "kind": "production",
+   "text": "Jeden z komparzistů během natáčení skočil z lodi.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 01:13:28"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e11.018",
+   "episode": "ep:s02e11",
+   "kind": "writing",
+   "text": "Greg Daniels chtěl touto epizodou udělat Michaela sympatičtějším.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 01:15:33"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "per:greg-daniels"
+   ]
+  },
+  {
+   "id": "ann:s02e11.019",
+   "episode": "ep:s02e11",
+   "kind": "production",
+   "text": "Podle Wikipedie se točilo v noci od 18 do 6 hodin; Office Ladies mluví o začátku odpoledne a konci kolem páté ráno.",
+   "layer": "production",
+   "confidence": "X",
+   "evidence": [
+    {
+     "source": "src:090"
+    },
+    {
+     "source": "src:062"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "cnf:booze-cruise-shoot-hours"
+   ]
+  },
+  {
+   "id": "ann:s02e11.020",
+   "episode": "ep:s02e11",
+   "kind": "production",
+   "text": "Datum natáčení: Greg Daniels uvádí leden, Jenna Fischer prosinec 2005.",
+   "layer": "production",
+   "confidence": "X",
+   "evidence": [
+    {
+     "source": "src:062",
+     "locator": "pod 00:27:08"
+    },
+    {
+     "source": "src:062",
+     "locator": "pod 00:38:24"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "cnf:booze-cruise-shoot-date"
+   ]
+  },
+  {
+   "id": "ann:s02e11.021",
+   "episode": "ep:s02e11",
+   "kind": "music",
+   "text": "Michael zpívá baladu o Gilligan's Island.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:090"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "gag:michael-song-parodies"
+   ]
+  },
+  {
+   "id": "ann:s02e11.022",
+   "episode": "ep:s02e11",
+   "kind": "culture",
+   "text": "Reference: Titanic, Hon na ponorku (The Hunt for Red October).",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:090"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e11.01",
+   "from": "ep:s02e11",
+   "to": "ep:s02e21",
+   "type": "related",
+   "reason": "svatební datum známé",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e11.02",
+   "from": "ep:s02e11",
+   "to": "ep:s01e06",
+   "type": "related",
+   "reason": "Katy",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e11.cb01",
+   "from": "ep:s02e11",
+   "to": "ep:s01e06",
+   "type": "callback",
+   "reason": "Katy z Hot Girl",
+   "layer": "canon",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

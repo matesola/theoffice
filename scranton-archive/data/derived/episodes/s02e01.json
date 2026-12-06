@@ -1,0 +1,924 @@
+{
+ "episode": {
+  "id": "ep:s02e01",
+  "season": "sea:s02",
+  "number": 1,
+  "overall_number": 7,
+  "title": "The Dundies",
+  "air_date": "2005-09-20",
+  "directors": [
+   "Greg Daniels"
+  ],
+  "writers": [
+   "Mindy Kaling"
+  ],
+  "production_code": "2003",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e01.dvd",
+   "episode": "ep:s02e01",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e01.nbc",
+   "episode": "ep:s02e01",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e01.superfan",
+   "episode": "ep:s02e01",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": 32,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e01",
+  "episode": "ep:s02e01",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:075"
+   }
+  ],
+  "summary": "Michael pořádá v restauraci Chili's každoroční vyhlašování Dundies, cen, které si sám vymýšlí a které zaměstnance spíš ponižují. Jim se ho snaží odradit od toho, aby Pam znovu dal cenu za nejdelší zasnoubení. Po hádce s Royem na parkovišti se Pam vrací sama, přiopije se na cizích drinkách a celý večer nečekaně zachrání: povzbudí kolegy, aby Michaela nevypískali, převezme cenu za nejbělejší tenisky a políbí Jima. Vedení restaurace jí nakonec zakáže vstup do sítě. Dwight mezitím pátrá po autorovi nápisu o Michaelovi na dámských toaletách.",
+  "subplots": [
+   "Dwightovo vyšetřování graffiti na dámských toaletách (pachatelkou je Pam).",
+   "Jim a Pam: polibek a Jimova péče o opilou Pam.",
+   "Roy a Pam: hádka na parkovišti, Roy odjíždí."
+  ],
+  "key_events": [
+   "Michael otevírá show písňovými parodiemi.",
+   "Ryan dostává cenu Hottest in the Office.",
+   "Pam padá ze stoličky; Dwight hlásí záchvat.",
+   "Pam dostává cenu Whitest Sneakers a pronáší opilou řeč.",
+   "Pam líbá Jima.",
+   "Manažer Chili's oznamuje zákaz vstupu pro Pam.",
+   "Pam přiznává autorství graffiti a nechává se odvézt Angelou."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:toby-flenderson",
+   "chr:creed-bratton",
+   "chr:meredith-palmer",
+   "chr:roy-anderson",
+   "chr:darryl-philbin",
+   "chr:jan-levinson"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:chilis-scranton",
+   "loc:scranton-business-park.parking"
+  ],
+  "props": [
+   "obj:dundie",
+   "obj:dundie-bowler-hat",
+   "obj:dundie-weightlifter"
+  ],
+  "gags": [
+   "gag:michael-song-parodies",
+   "gag:worlds-longest-engagement",
+   "gag:dundies"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "open_questions": [
+   "Hudební nástroj při Mambo No. 5 dokládá jen Wikipedia (zobcová flétna); ověřit na epizodě (T0)."
+  ]
+ },
+ "gold": {
+  "id": "gold:s02e01",
+  "episode": "ep:s02e01",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:052"
+   },
+   {
+    "source": "src:075"
+   }
+  ],
+  "logline": "Michaelovo každoroční vyhlašování cen v Chili's se změní v nejhorší a zároveň nejlepší večer Pam Beesly.",
+  "why_it_matters": "Epizoda, ve které seriál přestal napodobovat britskou předlohu a našel vlastní tón: soucit s Michaelem, světlejší obraz a první otevřený romantický moment Jima a Pam. Wikipedia ji popisuje jako zlom v hledání vlastního hlasu [src:075].",
+  "beats_note": "Členění do segmentů je redakční (interpretation, C); pořadí dějových bodů podle Wikipedie [src:075].",
+  "beats": [
+   {
+    "segment": "Cold open",
+    "text": "Obsah studené úvodní scény zatím neověřen; doplnit při snímkové inventuře.",
+    "where": "?"
+   },
+   {
+    "segment": "Akt 1",
+    "text": "Michael chystá show; Jim se snaží zabránit opakování ceny World's Longest Engagement pro Pam; Dwight objeví graffiti o Michaelovi na dámských toaletách.",
+    "where": "kancelář"
+   },
+   {
+    "segment": "Akt 2",
+    "text": "Večer v Chili's: písňové parodie, Ryan dostává Hottest in the Office, publikum se nudí.",
+    "where": "Chili's"
+   },
+   {
+    "segment": "Akt 2",
+    "text": "Roy a Darryl odcházejí, Pam se s Royem pohádá na parkovišti a vrací se sama; začne pít cizí drinky.",
+    "where": "parkoviště, Chili's"
+   },
+   {
+    "segment": "Akt 3",
+    "text": "Michael chce kvůli posměchu skončit; opilá Pam strhne sál, aby ho podpořil.",
+    "where": "Chili's"
+   },
+   {
+    "segment": "Akt 3",
+    "text": "Pam vyhrává Whitest Sneakers, pronáší řeč, padá ze stoličky a líbá Jima. Manažer restaurace oznamuje zákaz vstupu.",
+    "where": "Chili's"
+   },
+   {
+    "segment": "Tag",
+    "text": "Pam přiznává autorství graffiti, chce se Jima na něco zeptat a zarazí se kvůli kameře; Angela ji odváží.",
+    "where": "parkoviště"
+   }
+  ],
+  "awards": [
+   {
+    "recipient": "Pam Beesly",
+    "award": "Whitest Sneakers",
+    "source": "src:075",
+    "confidence": "B"
+   },
+   {
+    "recipient": "Ryan Howard",
+    "award": "Hottest in the Office",
+    "source": "src:075",
+    "confidence": "B"
+   },
+   {
+    "recipient": "Pam Beesly (minulé ročníky)",
+    "award": "World's Longest Engagement",
+    "source": "src:075",
+    "confidence": "B"
+   },
+   {
+    "recipient": "Oscar Martinez (minulý ročník, video)",
+    "award": "Show Me the Money",
+    "source": "src:075",
+    "confidence": "B"
+   },
+   {
+    "recipient": "Kelly Kapoor",
+    "award": "cena v podobě buřinky, protože došly sošky (název ceny neověřen)",
+    "source": "src:052",
+    "confidence": "B"
+   },
+   {
+    "recipient": "Kevin Malone",
+    "award": "soška vzpěrače bez činky (název ceny neověřen)",
+    "source": "src:052",
+    "confidence": "B"
+   },
+   {
+    "recipient": "Jim Halpert",
+    "award": "Jim Halpert award: natočena, ale vystřižena",
+    "source": "src:052",
+    "confidence": "B"
+   }
+  ],
+  "versions": [
+   {
+    "version": "ver:s02e01.nbc",
+    "label": "NBC, 2005-09-20",
+    "detail": "podle Slashfilm asi 20 min; vysílací stopáž seriálu byla obecně 21:35 [src:073]",
+    "source": "src:080"
+   },
+   {
+    "version": "ver:s02e01.superfan",
+    "label": "Peacock Superfan (2021)",
+    "detail": "32 min, o polovinu víc materiálu",
+    "source": "src:080"
+   },
+   {
+    "version": "ver:s02e01.dvd",
+    "label": "DVD S2 (Universal, 2006)",
+    "detail": "obsahuje komentář; komentář B. J. Novaka podle Mental Floss zmiňuje jasnější světla",
+    "source": "src:008"
+   }
+  ],
+  "location_mapping": [
+   {
+    "layer": "Kánon",
+    "text": "Chili's ve Scrantonu (fiktivní pobočka; skutečný Scranton Chili's nemá, nejbližší podle Office Ladies ve Wilkes-Barre [src:058])",
+    "confidence": "C pro polohu"
+   },
+   {
+    "layer": "Produkce",
+    "text": "Bývalá, zavřená restaurace Chili's v Panorama City naproti Panorama Mall [src:075] [src:052]",
+    "confidence": "B"
+   }
+  ],
+  "open_questions": [
+   "Úplný seznam udělených cen s názvy: ověřit na epizodě s časovými kódy.",
+   "Na jaký nástroj Dwight doprovází Mambo No. 5 (rozpor src:075 vs. src:052).",
+   "Které konkrétní scény přidává Superfan verze (rozdíl asi 11 minut); vyžaduje sledování obou verzí.",
+   "Je Dundie na Michaelově stole viditelný i v epizodách S1, nebo jen v titulcích (src:052 nejisté).",
+   "Kde na setu kanceláře jsou dámské toalety s graffiti (set vs. lokace)."
+  ]
+ },
+ "annotations": [
+  {
+   "id": "ann:s02e01.001",
+   "episode": "ep:s02e01",
+   "kind": "production",
+   "text": "Třetí natočená epizoda S2 a první natočená mimo set kanceláře.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:05:19"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.002",
+   "episode": "ep:s02e01",
+   "kind": "production",
+   "text": "Natáčelo se týden po premiéře filmu The 40 Year Old Virgin, kdy byl Carell na vzestupu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:05:19"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.003",
+   "episode": "ep:s02e01",
+   "kind": "production",
+   "text": "Chili's povolila natáčení a poslala cedule, vybavení a tabule; production designer Michael Gallenberg týdny ladil vzhled restaurace s firmou.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:11:24"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.004",
+   "episode": "ep:s02e01",
+   "kind": "production",
+   "text": "Tři celé dny natáčení v restauraci ve vedru přes 100 °F se slabou klimatizací; Kaling popisuje natáčení od svítání do noci.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:24:39"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.005",
+   "episode": "ep:s02e01",
+   "kind": "production",
+   "text": "Druhá řada byla nejdřív objednána jen na šest epizod a pak prodloužena.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:04:45"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.006",
+   "episode": "ep:s02e01",
+   "kind": "production",
+   "text": "Chili's zastavila natáčení po přečtení scény se zvracením; scenáristé ji přepsali. Kompromis: Pam spadne ze stoličky a Dwight hlásí záchvat; Pam si bere cizí drinky místo toho, aby jí nalévali.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e01.007",
+   "episode": "ep:s02e01",
+   "kind": "production",
+   "text": "Herci si dělali vlastní dublery; kamery A a B mohly kdykoli zabrat kohokoli.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:45:09"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.008",
+   "episode": "ep:s02e01",
+   "kind": "prop",
+   "text": "Sošky Dundie jsou figurky podnikatele s kufříkem; Kelly dostala buřinku, protože figurky došly; Kevinovi odstranili z figurky vzpěrače činku.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:30:13"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.009",
+   "episode": "ep:s02e01",
+   "kind": "prop",
+   "text": "Stanley drží během předávání modré autíčko kabriolet.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:21:32"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.010",
+   "episode": "ep:s02e01",
+   "kind": "prop",
+   "text": "Na Meredithině monitoru běží FreeCell; bobbleheady na Dwightově stole zmiňuje jen Angela, bez potvrzení obrazem.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:21:53"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.011",
+   "episode": "ep:s02e01",
+   "kind": "prop",
+   "text": "Meredithin drink je neonově zelený kvůli kameře; nápoje byly nealkoholické pivo, ředěný džus, čaj nebo obarvená voda.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:37:43"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.012",
+   "episode": "ep:s02e01",
+   "kind": "trivia",
+   "text": "Rainn Wilson později slíbil 100 USD na charitu za každou neschválenou věc na obrazovce.",
+   "layer": "trivia",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:22:32"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.013",
+   "episode": "ep:s02e01",
+   "kind": "improv",
+   "text": "Hádku Pam a Roye na parkovišti improvizovali Jenna Fischer a David Denman; počítali s tím, že nebude slyšet, štáb zvuk ponechal.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e01.014",
+   "episode": "ep:s02e01",
+   "kind": "improv",
+   "text": "Rainnovy zvukové efekty na klávesy včetně tlačítka oh yeah byly improvizované a rozesmály Carella.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:29:15"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.015",
+   "episode": "ep:s02e01",
+   "kind": "improv",
+   "text": "B. J. Novak improvizoval Ryanův talking head o ceně Hottest in the Office.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:31:37"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.016",
+   "episode": "ep:s02e01",
+   "kind": "improv",
+   "text": "Rainn navrhl, aby Dwight hlásil záchvat; Jenna a Krasinski žertem předstírali, že nechápou pokyn k pádu ze stoličky, a Greg Daniels ho předvedl sám.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:47:05"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.017",
+   "episode": "ep:s02e01",
+   "kind": "deleted",
+   "text": "Vystřiženo: Angelin talking head o roli řidičky a penězích za benzín; Tobyho talking head, že nikdy nevyhrál Dundie; Dwight a Angela u kopírky o graffiti; cena Jim Halpert award.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:43:26"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.018",
+   "episode": "ep:s02e01",
+   "kind": "deleted",
+   "text": "Jenna navrhla alternativní konec s polibkem na parkovišti, Greg Daniels ho odmítl.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:51:50"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.019",
+   "episode": "ep:s02e01",
+   "kind": "deleted",
+   "text": "Plánovaná parodie Lose Yourself od Eminema vypadla, protože Eminem nedal svolení.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e01.020",
+   "episode": "ep:s02e01",
+   "kind": "music",
+   "text": "Michael paroduje O.P.P. (Naughty by Nature) a Tiny Dancer (Elton John); při Hottest in the Office zpívá You Sexy Thing (Hot Chocolate).",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e01.021",
+   "episode": "ep:s02e01",
+   "kind": "music",
+   "text": "Dwight doprovází Michaelovu parodii Mambo No. 5 (Lou Bega). Nástroj je rozporný: Wikipedia uvádí zobcovou flétnu, Office Ladies popisují klávesy.",
+   "layer": "canon",
+   "confidence": "X",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ],
+   "subjects": [
+    "cnf:dundies-mambo-instrument"
+   ]
+  },
+  {
+   "id": "ann:s02e01.022",
+   "episode": "ep:s02e01",
+   "kind": "music",
+   "text": "V pozadí jedné scény Michael zpívá (I've Had) The Time of My Life; závěr podle Wikipedie provází Tiny Dancer.",
+   "layer": "canon",
+   "confidence": "C",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e01.023",
+   "episode": "ep:s02e01",
+   "kind": "culture",
+   "text": "Michaelův věštecký výstup s obálkou paroduje Carnaca Johnnyho Carsona; vtip s obálkou byl první vtip Grega Danielse, který napsal jako dítě.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:20:11"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.024",
+   "episode": "ep:s02e01",
+   "kind": "culture",
+   "text": "Fat Halpert jako narážka na Fat Alberta; cena Show Me the Money odkazuje na Jerry Maguire; fun-raiser odkazuje na sbírku po tsunami 2004.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e01.025",
+   "episode": "ep:s02e01",
+   "kind": "costume",
+   "text": "Pam nosí do práce bílé Keds a v kanceláři se přezouvá; Jenna drží boty v úvodním záběru.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:14:25"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.026",
+   "episode": "ep:s02e01",
+   "kind": "costume",
+   "text": "Carellův nový vzhled (fyzička, účes) nahradil gelový styl à la David Brent ze S1.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:15:29"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.027",
+   "episode": "ep:s02e01",
+   "kind": "costume",
+   "text": "Kelly v přechodu: napůl vyčesané vlasy, výraznější rtěnka, halenka s paisley vzorem.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:19:06"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.028",
+   "episode": "ep:s02e01",
+   "kind": "casting",
+   "text": "Zákaz vstupu oznamuje John Bossert ze Chili's, který podle hostitelek nebyl herec; že šlo o franšízanta, přepis nepotvrzuje.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:47:45"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.029",
+   "episode": "ep:s02e01",
+   "kind": "writing",
+   "text": "Greg Daniels chtěl Dundies jako pilot S1; inspirací byly ceny Swampy Awards ze štábu King of the Hill.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e01.030",
+   "episode": "ep:s02e01",
+   "kind": "writing",
+   "text": "Jenna se na roli připravovala tak, že ji B. J. Novak vzal ven, aby se opila.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e01.031",
+   "episode": "ep:s02e01",
+   "kind": "continuity",
+   "text": "Angelino rameno je vidět v autě ve 20:02; Oscar se během pár vteřin přesouvá mezi boxy; Creed se ve 9:53 šťourá v zubech; Angelino protočení očí v 9:58 se stalo memem.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "ep 20:02, 9:53, 9:58"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 20:02, 9:53, 9:58",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   }
+  },
+  {
+   "id": "ann:s02e01.032",
+   "episode": "ep:s02e01",
+   "kind": "trivia",
+   "text": "Chili's v roce 2017 zrušila Pam jedenáctiletý zákaz poté, co Fischer zveřejnila selfie před restaurací.",
+   "layer": "trivia",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e01.033",
+   "episode": "ep:s02e01",
+   "kind": "trivia",
+   "text": "Sledovanost 9,0 milionu diváků, rating 4,3 v kategorii 18 až 49; nejsledovanější epizoda od pilotu.",
+   "layer": "trivia",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:075"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e01.034",
+   "episode": "ep:s02e01",
+   "kind": "trivia",
+   "text": "Všichni herci si své Dundie sošky ponechali.",
+   "layer": "trivia",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:052",
+     "locator": "pod 00:54:26"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:052",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e01.035",
+   "episode": "ep:s02e01",
+   "kind": "superfan",
+   "text": "Superfan verze trvá 32 minut proti zhruba 20 minutám vysílání (o polovinu víc materiálu).",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:080"
+    }
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e01.01",
+   "from": "ep:s02e01",
+   "to": "ep:s01e01",
+   "type": "related",
+   "reason": "Dundie viditelný na Michaelově stole a v titulcích už od S1",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e01.02",
+   "from": "ep:s02e01",
+   "to": "ep:s02e02",
+   "type": "related",
+   "reason": "natočeno dříve, vysíláno později",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e01.03",
+   "from": "ep:s02e01",
+   "to": "ep:s02e04",
+   "type": "related",
+   "reason": "flirt Michael a Ryan měl navazovat na The Fire (pořadí natáčení)",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e01.cb01",
+   "from": "ep:s02e01",
+   "to": "ep:s01e01",
+   "type": "callback",
+   "reason": "Dundie soška z titulků dostává v této epizodě vysvětlení",
+   "layer": "canon",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

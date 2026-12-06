@@ -1,0 +1,60 @@
+{"id": "per:amy-adams", "name": "Amy Adams", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:amy-ryan", "name": "Amy Ryan", "roles": [{"role": "herec"}], "confidence": "B", "evidence": [{"source": "src:104"}]}
+{"id": "per:andy-buckley", "name": "Andy Buckley", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:angela-kinsey", "name": "Angela Kinsey", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:bj-novak", "name": "B. J. Novak", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:brenda-withers", "name": "Brenda Withers", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:brian-baumgartner", "name": "Brian Baumgartner", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:carey-bennett", "name": "Carey Bennett", "roles": [{"role": "costume_designer"}], "confidence": "A", "evidence": [{"source": "src:070"}]}
+{"id": "per:catherine-tate", "name": "Catherine Tate", "roles": [{"role": "herec"}], "confidence": "B", "evidence": [{"source": "src:104"}]}
+{"id": "per:clark-duke", "name": "Clark Duke", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:craig-robinson", "name": "Craig Robinson", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:creed-bratton", "name": "Creed Bratton", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:dave-rogers", "name": "Dave Rogers", "roles": [{"role": "editor"}, {"role": "director"}, {"role": "superfan_supervising_editor"}], "confidence": "A", "evidence": [{"source": "src:073"}]}
+{"id": "per:david-denman", "name": "David Denman", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:david-koechner", "name": "David Koechner", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:delaney-ruth-farrell", "name": "Delaney Ruth Farrell", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:devon-abner", "name": "Devon Abner", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:donald-lee-harris", "name": "Donald Lee Harris", "roles": [{"role": "production_designer", "seasons": ["sea:s01"]}], "evidence": [{"source": "src:002"}], "confidence": "B"}
+{"id": "per:ed-helms", "name": "Ed Helms", "roles": [{"role": "herec"}], "confidence": "B", "evidence": [{"source": "src:104"}]}
+{"id": "per:ellie-kemper", "name": "Ellie Kemper", "roles": [{"role": "herec"}], "confidence": "B", "evidence": [{"source": "src:104"}]}
+{"id": "per:greg-daniels", "name": "Greg Daniels", "roles": [{"role": "showrunner", "seasons": ["sea:s01", "sea:s02", "sea:s03", "sea:s04", "sea:s09"]}], "evidence": [{"source": "src:001"}], "confidence": "C", "note": "S1 až S4 a S9 podle obecně uváděných údajů, S5 až S8 jiní showrunneři; ověřit per řada"}
+{"id": "per:hayley-daniels", "name": "Hayley Daniels", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:hugh-dane", "name": "Hugh Dane", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:jake-lacy", "name": "Jake Lacy", "roles": [{"role": "herec"}], "confidence": "B", "evidence": [{"source": "src:104"}]}
+{"id": "per:james-spader", "name": "James Spader", "roles": [{"role": "herec"}], "confidence": "B", "evidence": [{"source": "src:104"}]}
+{"id": "per:jazz-raycole", "name": "Jazz Raycole", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:jeff-beck", "name": "Jeff Beck", "roles": [{"role": "set_designer"}], "evidence": [{"source": "src:028"}], "confidence": "C"}
+{"id": "per:jenna-fischer", "name": "Jenna Fischer", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:john-krasinski", "name": "John Krasinski", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:kate-flannery", "name": "Kate Flannery", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:ken-howard", "name": "Ken Howard", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:ken-kwapis", "name": "Ken Kwapis", "roles": [{"role": "director"}], "evidence": [{"source": "src:001"}, {"source": "src:015"}], "confidence": "A"}
+{"id": "per:kent-zbornak", "name": "Kent Zbornak", "roles": [{"role": "line_producer"}], "confidence": "A", "evidence": [{"source": "src:068"}]}
+{"id": "per:kim-ferry", "name": "Kim Ferry", "roles": [{"role": "hair_department_head"}], "confidence": "A", "evidence": [{"source": "src:061"}]}
+{"id": "per:lance-krall", "name": "Lance Krall", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:leslie-david-baker", "name": "Leslie David Baker", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:marcus-york", "name": "Marcus York", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:marilyn-brett", "name": "Marilyn Brett", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:matt-flynn", "name": "Matt Flynn", "roles": [{"role": "art_director"}, {"role": "production_designer", "seasons": ["sea:s09"]}], "evidence": [{"source": "src:003"}, {"source": "src:013"}], "confidence": "A"}
+{"id": "per:melora-hardin", "name": "Melora Hardin", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:michael-gallenberg", "name": "Michael Gallenberg", "roles": [{"role": "production_designer", "from": "sea:s02", "to": "sea:s09"}], "evidence": [{"source": "src:021"}, {"source": "src:040"}, {"source": "src:013"}], "confidence": "A"}
+{"id": "per:mike-schur", "name": "Mike Schur", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:mindy-kaling", "name": "Mindy Kaling", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:nancy-carell", "name": "Nancy Carell", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:oscar-nunez", "name": "Oscar Nunez", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:paul-lieberstein", "name": "Paul Lieberstein", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:phil-shea", "name": "Philip D. Shea", "roles": [{"role": "property_master"}], "evidence": [{"source": "src:003"}, {"source": "src:040"}], "confidence": "A"}
+{"id": "per:phyllis-smith", "name": "Phyllis Smith", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:rainn-wilson", "name": "Rainn Wilson", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:randall-einhorn", "name": "Randall Einhorn", "roles": [{"role": "cinematographer"}, {"role": "director"}], "evidence": [{"source": "src:022"}], "confidence": "A"}
+{"id": "per:rashida-jones", "name": "Rashida Jones", "roles": [{"role": "herec"}], "confidence": "B", "evidence": [{"source": "src:104"}]}
+{"id": "per:rob-riggle", "name": "Rob Riggle", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:robert-r-shafer", "name": "Robert R Shafer", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:sean-farrell", "name": "Sean Farrell", "roles": [{"role": "on_set_dresser"}], "evidence": [{"source": "src:040"}, {"source": "src:017"}], "confidence": "A"}
+{"id": "per:spencer-daniels", "name": "Spencer Daniels", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:steve-carell", "name": "Steve Carell", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:steve-rostine", "name": "Steve Rostine", "roles": [{"role": "set_decorator", "from": "sea:s01"}], "evidence": [{"source": "src:003"}], "confidence": "A"}
+{"id": "per:tim-meadows", "name": "Tim Meadows", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:tom-chick", "name": "Tom Chick", "roles": [{"role": "actor"}], "confidence": "B", "evidence": []}
+{"id": "per:zach-woods", "name": "Zach Woods", "roles": [{"role": "herec"}], "confidence": "B", "evidence": [{"source": "src:104"}]}

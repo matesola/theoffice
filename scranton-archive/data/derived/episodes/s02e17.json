@@ -1,0 +1,406 @@
+{
+ "episode": {
+  "id": "ep:s02e17",
+  "season": "sea:s02",
+  "number": 17,
+  "overall_number": 23,
+  "title": "Dwight's Speech",
+  "air_date": "2006-03-02",
+  "directors": [
+   "Charles McDougall"
+  ],
+  "writers": [
+   "Paul Lieberstein"
+  ],
+  "production_code": "2017",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e17.dvd",
+   "episode": "ep:s02e17",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e17.nbc",
+   "episode": "ep:s02e17",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e17.superfan",
+   "episode": "ep:s02e17",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": null,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e17",
+  "episode": "ep:s02e17",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:095"
+   }
+  ],
+  "summary": "Dwight získá ocenění Prodejce roku a má přednést projev na regionálním setkání v hotelu. Ze strachu z publika si nechá poradit od Jima, který mu podstrčí text složený z projevu Mussoliniho. Dwight projev přednese s fašistickým zápalem a sál ho nadšeně přijme. Michael mezitím žárlí na pozornost, Pam rozesílá svatební oznámení a v kanceláři probíhá válka o termostat.",
+  "subplots": [
+   "Válka o termostat.",
+   "Pamina svatební oznámení a známky.",
+   "Jim zvažuje dovolenou."
+  ],
+  "key_events": [
+   "Dwightova cena.",
+   "Jimova rada s Mussolinim.",
+   "Projev v hotelu.",
+   "Michael se snaží převzít pozornost."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:creed-bratton",
+   "chr:meredith-palmer"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:hotel-convention"
+  ],
+  "props": [
+   "obj:thermostat",
+   "obj:mussolini-printout",
+   "obj:love-stamps",
+   "obj:michael-safe",
+   "obj:better-scranton-mug"
+  ],
+  "gags": [
+   "gag:jim-pranks-dwight",
+   "gag:thermostat-war"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 8.4,
+  "beats": [
+   {
+    "text": "Dwight získá cenu Salesman of the Year a vystoupí na konferenci.",
+    "source": "src:095",
+    "confidence": "B"
+   }
+  ],
+  "open_questions": [
+   "Počet komparzistů na konferenci (cnf:dwights-speech-extras)."
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e17.001",
+   "episode": "ep:s02e17",
+   "kind": "production",
+   "text": "Konferenční scéna natočena za jediný den v hotelu Universal Studios Sheraton: asi 400 komparzistů a 100 figurín, 47 nastavení kamery.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 00:03:58"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.002",
+   "episode": "ep:s02e17",
+   "kind": "production",
+   "text": "Natáčení v hotelu bylo zrušeno, když Rainn Wilson onemocněl, a štáb točil v kanceláři.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 00:08:34"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.003",
+   "episode": "ep:s02e17",
+   "kind": "set",
+   "text": "Kancelář se držela na 64 až 65 °F hlavně kvůli Stevovi; nejvíc vzduchu šlo do kouta u telefonů.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 00:32:20"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.004",
+   "episode": "ep:s02e17",
+   "kind": "set",
+   "text": "Michaelova mini lednice je ve skutečnosti trezor s čajovou soupravou, plaketami a toaletními potřebami.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 00:25:54"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.005",
+   "episode": "ep:s02e17",
+   "kind": "prop",
+   "text": "Jimův hrnek Together we build a better Scranton pochází ze skutečného projektu revitalizace centra.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 00:23:00"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.006",
+   "episode": "ep:s02e17",
+   "kind": "improv",
+   "text": "Rainn improvizoval talking head o selhání v hláskovací soutěži; Angela improvizovala hrdý úsměv během projevu.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 00:27:19"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.007",
+   "episode": "ep:s02e17",
+   "kind": "deleted",
+   "text": "Vystřižen přípitek Phyllis v zasedačce a delší procházka hotelem s kostýmovanými fanoušky.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 00:36:16"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.008",
+   "episode": "ep:s02e17",
+   "kind": "music",
+   "text": "Při průchodu konferencí hraje skladba skupiny 2 Unlimited (název skladby přepis neuvádí).",
+   "layer": "canon",
+   "confidence": "C",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 00:49:18"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.009",
+   "episode": "ep:s02e17",
+   "kind": "culture",
+   "text": "Dwightův projev je podle fanouška z Redditu parafrází Mussoliniho projevu v Parmě, s příměsí dalších diktátorů.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 00:46:39"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.010",
+   "episode": "ep:s02e17",
+   "kind": "continuity",
+   "text": "Jimova letenka je na 8. června, dva dny před svatbou Pam 10. června.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 01:03:00"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.011",
+   "episode": "ep:s02e17",
+   "kind": "continuity",
+   "text": "Ve firemním zpravodaji je Jan ještě pod jménem Gould.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:068",
+     "locator": "pod 00:25:39"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:068",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e17.012",
+   "episode": "ep:s02e17",
+   "kind": "production",
+   "text": "Wikipedia uvádí přes 500 komparzistů; Office Ladies 400 lidí a 100 figurín.",
+   "layer": "production",
+   "confidence": "X",
+   "evidence": [
+    {
+     "source": "src:095"
+    },
+    {
+     "source": "src:068",
+     "locator": "pod 00:03:58"
+    }
+   ],
+   "added": "2026-12-06",
+   "subjects": [
+    "cnf:dwights-speech-extras"
+   ]
+  },
+  {
+   "id": "ann:s02e17.013",
+   "episode": "ep:s02e17",
+   "kind": "culture",
+   "text": "Reference: Good Morning, Vietnam.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:095"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e17.01",
+   "from": "ep:s02e17",
+   "to": "ep:s02e16",
+   "type": "related",
+   "reason": "Dwight a jeho úspěchy",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e17.02",
+   "from": "ep:s02e17",
+   "to": "ep:s02e21",
+   "type": "related",
+   "reason": "Jimův lístek na 8. června",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

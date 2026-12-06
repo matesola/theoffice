@@ -1,0 +1,464 @@
+{
+ "episode": {
+  "id": "ep:s02e03",
+  "season": "sea:s02",
+  "number": 3,
+  "overall_number": 9,
+  "title": "Office Olympics",
+  "air_date": "2005-10-04",
+  "directors": [
+   "Paul Feig"
+  ],
+  "writers": [
+   "Michael Schur"
+  ],
+  "production_code": "2004",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e03.dvd",
+   "episode": "ep:s02e03",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e03.nbc",
+   "episode": "ep:s02e03",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e03.superfan",
+   "episode": "ep:s02e03",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": 34,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e03",
+  "episode": "ep:s02e03",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:076"
+   }
+  ],
+  "summary": "Michael s Dwightem odjíždějí kupovat Michaelův byt a Jim, kterému v kanceláři chybí práce i výzva, s Pam zorganizuje kancelářské olympijské hry z obyčejných pracovních rituálů. Medaile jsou z víček od jogurtu a kancelářských sponek. Michael během podpisu hypotéky propadne panice, ale s pomocí Dwighta byt nakonec koupí. Po návratu se nechá dojmout improvizovaným slavnostním ceremoniálem a medaili, kterou mu kolegové věnují.",
+  "subplots": [
+   "Michael a realitní makléřka Carol Stills.",
+   "Dwight a Michael zvažují společné bydlení (rozšířeno v Superfan verzi).",
+   "Dwightův bratranec Mose poprvé zmíněn a na fotce."
+  ],
+  "key_events": [
+   "Vznik disciplín (Flonkerton, Dunder Mifflin Pentathlon a další).",
+   "Podpis kupní smlouvy na byt.",
+   "Závěrečný ceremoniál s medailí pro Michaela."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:creed-bratton",
+   "chr:meredith-palmer",
+   "chr:carol-stills",
+   "chr:toby-flenderson"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:michael-condo"
+  ],
+  "props": [
+   "obj:yogurt-lid-medals",
+   "obj:olympiad-sign",
+   "obj:michael-sebring"
+  ],
+  "gags": [
+   "gag:mose",
+   "gag:jim-boredom-games"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 8.3,
+  "viewers_note": "Repríza 4,3 mil.",
+  "beats": [
+   {
+    "text": "Michael a Dwight jedou koupit byt; ostatní v kanceláři pořádají olympiádu se hrami Dunderball a Hateball.",
+    "source": "src:076",
+    "confidence": "B"
+   }
+  ]
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e03.001",
+   "episode": "ep:s02e03",
+   "kind": "writing",
+   "text": "Inspirací byly skutečné kancelářské olympiády u seriálu King of the Hill; připravili je asistenti (Tim Croston a další dva), scenáristé se účastnili.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:03:59"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.002",
+   "episode": "ep:s02e03",
+   "kind": "production",
+   "text": "Pro obsazení to byla první spolupráce s režisérem Paulem Feigem.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:09:43"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.003",
+   "episode": "ep:s02e03",
+   "kind": "production",
+   "text": "Natáčelo se v létě, ale postavy nosí kabáty; palubní deska Sebringu ukazuje 91 °F.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:39:09"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.004",
+   "episode": "ep:s02e03",
+   "kind": "set",
+   "text": "Michaelova kuchyň v bytě byla později znovu použita jako Janin byt v Dinner Party.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:23:04"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.005",
+   "episode": "ep:s02e03",
+   "kind": "set",
+   "text": "Jimův spořič obrazovky ukazuje opuštěný ostrov; na stole fotka Krasinského synovce s miminkem.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:32:06"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 1:48",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.006",
+   "episode": "ep:s02e03",
+   "kind": "set",
+   "text": "Oscar má na stole fotku se psem a na přepážce mezi Angelou a Kevinem lísteček.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:35:04"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 4:52",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.007",
+   "episode": "ep:s02e03",
+   "kind": "prop",
+   "text": "Nápad na medaile z víček připisuje Paul Feig propsovému Philovi (Phil Shea); Jenna sestavila část medailí.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:25:19"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.008",
+   "episode": "ep:s02e03",
+   "kind": "prop",
+   "text": "Nápis Games of the First Dunder Mifflin Olympiad napsala ručně Jenna Fischer.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:48:38"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.009",
+   "episode": "ep:s02e03",
+   "kind": "improv",
+   "text": "Michaelův pláč při ceremoniálu byla volba Steva Carella, kterou Feig ponechal.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:54:04"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.010",
+   "episode": "ep:s02e03",
+   "kind": "improv",
+   "text": "Flonkerton byl scénářem dán, jen hraný jako improvizace.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:49:49"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.011",
+   "episode": "ep:s02e03",
+   "kind": "casting",
+   "text": "Realitní makléřku Carol Stills hraje Nancy Carell, manželka Steva Carella.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:09:36"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.012",
+   "episode": "ep:s02e03",
+   "kind": "casting",
+   "text": "Na fotce Mose je scenárista Mike Schur.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:07:15"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 7:23",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.013",
+   "episode": "ep:s02e03",
+   "kind": "continuity",
+   "text": "Dwight zde zdědil šedesátiakrovou farmu po prarodičích; v S9 The Farm ji odkazuje teta. Rozpor v kánonu.",
+   "layer": "canon",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:054",
+     "locator": "pod 00:43:57"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:054",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e03.014",
+   "episode": "ep:s02e03",
+   "kind": "superfan",
+   "text": "Superfan verze má 34 minut a přidává závěrečný ceremoniál a úvahy o společném bydlení Michaela a Dwighta.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:081"
+    }
+   ]
+  },
+  {
+   "id": "ann:s02e03.015",
+   "episode": "ep:s02e03",
+   "kind": "culture",
+   "text": "Reference: Risky Business, Mr. Bill, olympiáda 1984; vymyšlené hry Dunderball a Hateball.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:076"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e03.016",
+   "episode": "ep:s02e03",
+   "kind": "music",
+   "text": "Michael si brouká olympijskou fanfáru; při vyhlášení zazní americká hymna.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:076"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e03.01",
+   "from": "ep:s02e03",
+   "to": "ep:s02e19",
+   "type": "related",
+   "reason": "Carol Stills se vrací",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e03.02",
+   "from": "ep:s02e03",
+   "to": "ep:s04e13",
+   "type": "related",
+   "reason": "kuchyň z Michaelova bytu znovu použita jako Janin byt v Dinner Party",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

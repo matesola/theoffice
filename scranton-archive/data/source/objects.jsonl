@@ -1,0 +1,120 @@
+{"id": "obj:accounting-partition", "name": "Přepážka v účetním shluku", "kind": "furniture", "confidence": "B", "evidence": [{"source": "src:017"}], "note": "Sklo nebo plast neověřeno; papír proti odleskům"}
+{"id": "obj:angela-ornaments", "name": "Angeliny ozdoby (plastový kompozit)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:061"}]}
+{"id": "obj:baby-jazz-poster", "name": "Plakát s miminky hrajícími jazz", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:061"}]}
+{"id": "obj:baby-ruth", "name": "Tyčinky Baby Ruth", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:060"}]}
+{"id": "obj:bank-desks", "name": "bank desks", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:003"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:better-scranton-mug", "name": "Hrnek Together we build a better Scranton", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:068"}]}
+{"id": "obj:british-flag-michael", "name": "Britská vlajka na Michaelově stole", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:059"}]}
+{"id": "obj:brunettis-mug", "name": "Žlutý hrnek Brunetti's", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:070"}]}
+{"id": "obj:bubble-wrap-cast", "name": "Sádra z bublinkové fólie", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:063"}]}
+{"id": "obj:captain-hat", "name": "Kapitánská čepice", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:062"}]}
+{"id": "obj:casino-tables", "name": "casino tables", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:072"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:ceiling-tile", "name": "Panel kazetového podhledu", "kind": "decor", "confidence": "B", "evidence": [{"source": "src:061"}]}
+{"id": "obj:cheese-pita", "name": "Sýrová pita", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:055"}]}
+{"id": "obj:chilis-coupon", "name": "Kupon do Chili's", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:056"}]}
+{"id": "obj:christmas-tree-giant", "name": "Obří vánoční stromek", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:061"}]}
+{"id": "obj:coat-rack", "name": "Věšák u recepce", "kind": "furniture", "confidence": "B", "evidence": [{"source": "src:069"}], "note": "Kabáty a svetry jako sezónní kontinuita"}
+{"id": "obj:coat-rack-umbrella", "name": "Věšák a deštník (Pamin gag)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:072"}]}
+{"id": "obj:coke-can", "name": "Plechovka coly", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:070"}]}
+{"id": "obj:commitment-poster", "name": "Plakát Commitment", "kind": "decor", "confidence": "B", "evidence": [{"source": "src:061"}]}
+{"id": "obj:communicate-poster", "name": "Tabule Communicate", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:071"}]}
+{"id": "obj:complaint-box", "name": "complaint box", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:071"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:computer", "name": "Počítač s internetem", "kind": "electronics", "confidence": "B", "evidence": [{"source": "src:008"}], "note": "Typ monitorů neověřen"}
+{"id": "obj:conference-table", "name": "Konferenční stůl (obvykle odstraněn)", "kind": "furniture", "confidence": "B", "evidence": [{"source": "src:070"}]}
+{"id": "obj:copier", "name": "Kopírka", "kind": "electronics", "confidence": "B", "evidence": [{"source": "src:017"}], "note": "Často porouchaná; účetní stáli v Casino Night za ní"}
+{"id": "obj:corn-husk-doll-kit", "name": "Pomůcky na panenky z kukuřičného šustí", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:017"}]}
+{"id": "obj:crew-name-plaques", "name": "Plakety se jmény štábu", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:071"}]}
+{"id": "obj:crew-names-props", "name": "crew names props", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:016"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:desk-phone", "name": "Stolní telefon", "kind": "electronics", "confidence": "C", "evidence": [], "note": "Model neověřen"}
+{"id": "obj:desk-standard", "name": "Pracovní stůl (bankovní, s credenzou, upravený)", "kind": "furniture", "confidence": "B", "evidence": [{"source": "src:003"}], "note": "Všechny stoly identické [src:065]"}
+{"id": "obj:dm-sign-foam", "name": "Cedule Dunder Mifflin z pěnové desky", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:059"}]}
+{"id": "obj:dog-poster", "name": "Plakát se psem Will love for food", "kind": "decor", "confidence": "B", "evidence": [{"source": "src:017"}]}
+{"id": "obj:dundie", "name": "dundie", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:011"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:dundie-bowler-hat", "name": "Dundie: buřinka (Kelly)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:052"}]}
+{"id": "obj:dundie-weightlifter", "name": "Dundie: vzpěrač bez činky (Kevin)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:052"}]}
+{"id": "obj:durosport-6000", "name": "Prism DuroSport-6000", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:063"}]}
+{"id": "obj:dwight-bobblehead", "name": "Dwightův bobblehead (BobbleMaker)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:067"}]}
+{"id": "obj:dwight-heirloom-tux", "name": "Dwightův zděděný smoking", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:072"}]}
+{"id": "obj:dwight-hollow-book", "name": "Dwightova vydlabaná kniha", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:055"}]}
+{"id": "obj:dwight-raise-binder", "name": "Dwightovy desky k žádosti o přidání", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:059"}]}
+{"id": "obj:dwight-stock-family-photo", "name": "Dwightova fotobanková rodinná fotka", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:017"}]}
+{"id": "obj:edward-r-meow", "name": "Loutka Edward R. Meow", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:017"}]}
+{"id": "obj:evite", "name": "Evite pozvánka", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:060"}]}
+{"id": "obj:fake-magic-thumb", "name": "Falešný kouzelnický palec", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:064"}]}
+{"id": "obj:feather-duster", "name": "Prachovka na kartotéce u Phyllis", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:064"}]}
+{"id": "obj:filing-cabinet", "name": "Kartotéka", "kind": "furniture", "confidence": "B", "evidence": [{"source": "src:064"}], "note": "U Phyllisina stolu; Stanley u kartotéky [src:057]"}
+{"id": "obj:fitness-orb", "name": "Fitness míč", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:059"}]}
+{"id": "obj:fluorescent-fixture", "name": "Stropní zářivkové svítidlo", "kind": "electronics", "confidence": "B", "evidence": [{"source": "src:022"}]}
+{"id": "obj:foreman-grill", "name": "foreman grill", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:063"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:forklift", "name": "Vysokozdvižný vozík", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:066"}]}
+{"id": "obj:froggy-101-stickers", "name": "froggy 101 stickers", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:003"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:fundle-bundle-tape", "name": "Kazeta Fundle Bundle", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:017"}]}
+{"id": "obj:grape-soda", "name": "Hroznová limonáda", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:064"}]}
+{"id": "obj:herrs-chips", "name": "herrs chips", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:003"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:james-dean-poster", "name": "Plakát James Dean", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:069"}]}
+{"id": "obj:jethro-tull-dvd", "name": "Jethro Tull DVD box (výhra Rock 107)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:065"}]}
+{"id": "obj:jim-bulletin-board", "name": "Jimova nástěnka (voodoo panenka Roye)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:060"}]}
+{"id": "obj:jim-pam-ipod", "name": "iPod se sdílenými sluchátky", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:058"}]}
+{"id": "obj:joint", "name": "Zbytek jointu", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:070"}]}
+{"id": "obj:karate-rules-poster", "name": "Plakát Desatero karate", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:057"}]}
+{"id": "obj:local-notepads", "name": "local notepads", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:044"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:love-stamps", "name": "Známky LOVE", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:068"}]}
+{"id": "obj:magic-8-ball-green", "name": "Zelená kouzelná osmička se znakem dolaru", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:055"}]}
+{"id": "obj:mail-cart", "name": "Poštovní vozík", "kind": "furniture", "confidence": "B", "evidence": [{"source": "src:058"}]}
+{"id": "obj:michael-blowup-doll", "name": "Nafukovací panna s Michaelovou tváří", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:053"}]}
+{"id": "obj:michael-carpet", "name": "michael carpet", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:020"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:michael-desk-billiards", "name": "Minikulečník na Michaelově stole", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:053"}]}
+{"id": "obj:michael-mouth-tie", "name": "Kravata s ústy", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:058"}]}
+{"id": "obj:michael-neon-sign", "name": "michael neon sign", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:003"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:michael-safe", "name": "Michaelova mini lednice, ve skutečnosti trezor", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:068"}]}
+{"id": "obj:michael-sebring", "name": "Michaelův Chrysler Sebring kabriolet (pronajatý)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:054"}]}
+{"id": "obj:michael-two-head-costume", "name": "Kostým se dvěma hlavami", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:056"}]}
+{"id": "obj:mini-fridge-prize", "name": "Mini lednice od Vance Refrigeration", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:072"}]}
+{"id": "obj:mussolini-printout", "name": "Výtisk Mussoliniho projevu", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:068"}]}
+{"id": "obj:nickels-bag", "name": "Pytlík niklů", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:062"}]}
+{"id": "obj:night-swept-cologne", "name": "Kolínská Night Swept (smyšlená)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:069"}]}
+{"id": "obj:office-chair", "name": "Kancelářská židle", "kind": "furniture", "confidence": "C", "evidence": [], "note": "Typ a barva neověřeny"}
+{"id": "obj:olympiad-sign", "name": "Nápis Games of the First Dunder Mifflin Olympiad", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:054"}]}
+{"id": "obj:oven-mitt", "name": "oven mitt", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:061"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:packer-vanity-plate", "name": "SPZ WLHUNG", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:053"}]}
+{"id": "obj:packing-peanuts", "name": "Vycpávkový polystyren", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:066"}]}
+{"id": "obj:pam-candy-dish", "name": "Pamina miska s bonbony", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:017"}]}
+{"id": "obj:pdr-book", "name": "Physicians' Desk Reference", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:074"}]}
+{"id": "obj:penguins-jersey", "name": "Dres Wilkes-Barre/Scranton Penguins", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:069"}]}
+{"id": "obj:petty-cash-postit", "name": "Pamin lísteček na Angelině monitoru", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:065"}]}
+{"id": "obj:photoshopped-group-photo", "name": "Fotomontáž kolektivu", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:071"}]}
+{"id": "obj:phyllis-disposable-camera", "name": "Phyllisin jednorázový fotoaparát", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:057"}]}
+{"id": "obj:phyllis-knitting-basket", "name": "Košík na pletení u Phyllis", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:061"}]}
+{"id": "obj:phyllis-teddy-bear", "name": "Phyllisin obří medvěd", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:067"}]}
+{"id": "obj:plastic-fruit-vending", "name": "Plastové ovoce na automatu", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:070"}]}
+{"id": "obj:prepaid-calling-cards", "name": "Předplacené telefonní karty", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:069"}]}
+{"id": "obj:pumpkin", "name": "Dýně (Devon)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:056"}]}
+{"id": "obj:reception-desk", "name": "Recepční pult, zaoblený", "kind": "furniture", "confidence": "B", "evidence": [{"source": "src:018"}]}
+{"id": "obj:reception-lamp", "name": "Lampa na recepci", "kind": "furniture", "confidence": "B", "evidence": [{"source": "src:070"}]}
+{"id": "obj:reception-plant", "name": "Květina na recepci", "kind": "decor", "confidence": "B", "evidence": [{"source": "src:017"}], "note": "Objevuje se v průběhu řady"}
+{"id": "obj:reception-plaque", "name": "Plaketa za lampou na recepci", "kind": "decor", "confidence": "B", "evidence": [{"source": "src:070"}]}
+{"id": "obj:reception-sofa", "name": "Sedačka na recepci", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:063"}]}
+{"id": "obj:refrigerator", "name": "Lednice v kuchyňce", "kind": "electronics", "confidence": "B", "evidence": [{"source": "src:064"}]}
+{"id": "obj:scranton-times", "name": "Scranton Times", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:066"}]}
+{"id": "obj:security-badge-prank", "name": "Dwightův prank odznak", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:071"}]}
+{"id": "obj:sheriff-uniform", "name": "Šerifská uniforma", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:070"}]}
+{"id": "obj:shredder", "name": "Skartovačka", "kind": "electronics", "confidence": "B", "evidence": [{"source": "src:017"}], "note": "Původní nefungovala, použita jiná"}
+{"id": "obj:spencers-giant-pencil", "name": "Obří tužka ze Spencer's", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:053"}]}
+{"id": "obj:suggestion-box", "name": "suggestion box", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:059"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:teapot-jim-pam", "name": "teapot jim pam", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:037"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:teapot-jim-pam.contents", "name": "teapot jim pam.contents", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:037"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:teapot-note", "name": "teapot note", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:039"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:thermostat", "name": "Termostat", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:068"}]}
+{"id": "obj:threat-level-midnight-poster", "name": "Plakát Threat Level Midnight (kresby Grega Danielse)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:058"}]}
+{"id": "obj:threat-level-midnight-script", "name": "threat level midnight script", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:058"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:toaster-oven", "name": "toaster oven", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:077"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:toby-desk-photo", "name": "toby desk photo", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:017"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:uncle-sam-doll", "name": "Panenka Strýčka Sama (účetní)", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:017"}]}
+{"id": "obj:vending-machine", "name": "Automat (Herr's chipsy, plastové ovoce nahoře)", "kind": "electronics", "confidence": "B", "evidence": [{"source": "src:003"}]}
+{"id": "obj:vending-machine-dwight-items", "name": "Dwightovy věci v automatu", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:062"}]}
+{"id": "obj:video-ipod", "name": "video ipod", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:061"}], "note": "Popis v season-02/props.md (v0.1)"}
+{"id": "obj:wedding-guest-list", "name": "Pamin seznam svatebních hostů", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:067"}]}
+{"id": "obj:window-backdrop", "name": "Tištěná okenní kulisa (sezónní varianty)", "kind": "decor", "confidence": "B", "evidence": [{"source": "src:062"}]}
+{"id": "obj:worlds-best-boss-mug", "name": "Hrnek World's Best Boss", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:064"}]}
+{"id": "obj:yellow-duck-jim", "name": "Žlutá kachnička pod Jimovým monitorem", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:055"}]}
+{"id": "obj:yogurt-lid-medals", "name": "yogurt lid medals", "kind": "prop", "confidence": "B", "evidence": [{"source": "src:054"}], "note": "Popis v season-02/props.md (v0.1)"}

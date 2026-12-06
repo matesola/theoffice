@@ -1,0 +1,83 @@
+{
+ "episode": {
+  "id": "ep:s01e01",
+  "season": "sea:s01",
+  "number": 1,
+  "overall_number": 1,
+  "title": "Pilot",
+  "air_date": "2005-03-24",
+  "directors": [
+   "Ken Kwapis"
+  ],
+  "writers": [
+   "Greg Daniels (adaptace Ricky Gervais & Stephen Merchant)"
+  ],
+  "production_code": "1001",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   },
+   {
+    "source": "src:105"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s01e01.nbc",
+   "episode": "ep:s01e01",
+   "type": "nbc",
+   "runtime_min": null
+  }
+ ],
+ "content": {
+  "id": "epc:s01e01",
+  "episode": "ep:s01e01",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:106"
+   }
+  ],
+  "summary": "Dokumentaristé přijíždějí do pobočky Dunder Mifflin ve Scrantonu. Michael Scott se snaží budit dojem veselého pracoviště, i když hrozí propouštění. Nastupuje brigádník Ryan Howard a Jim Halpert dál dělá naschvály Dwightu Schrutovi, k Pamině pobavení.",
+  "subplots": [],
+  "key_events": [],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard"
+  ],
+  "locations": [
+   "loc:dm-scranton"
+  ],
+  "props": [],
+  "gags": [],
+  "viewers_us_m": 11.23,
+  "note": "Souhrn přeložen a zkrácen z tabulky epizod Wikipedie.",
+  "added": "2026-12-06"
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s01e01.001",
+   "episode": "ep:s01e01",
+   "kind": "prop",
+   "text": "Kreslený vtip na polici za Jimovou hlavou na konci pilotu: hostitelky neznají původ a tipují, že ho tam přilepil někdo od rekvizit.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:112",
+     "locator": "pod 00:03:02"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": []
+}

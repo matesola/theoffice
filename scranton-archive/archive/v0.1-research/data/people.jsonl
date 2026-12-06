@@ -1,0 +1,10 @@
+{"id": "per:donald-lee-harris", "name": "Donald Lee Harris", "roles": [{"role": "production_designer", "seasons": ["sea:s01"]}], "evidence": [{"source": "src:002"}], "confidence": "B"}
+{"id": "per:michael-gallenberg", "name": "Michael Gallenberg", "roles": [{"role": "production_designer", "from": "sea:s02", "to": "sea:s09"}], "evidence": [{"source": "src:021"}, {"source": "src:040"}, {"source": "src:013"}], "confidence": "A"}
+{"id": "per:matt-flynn", "name": "Matt Flynn", "roles": [{"role": "art_director"}, {"role": "production_designer", "seasons": ["sea:s09"]}], "evidence": [{"source": "src:003"}, {"source": "src:013"}], "confidence": "A"}
+{"id": "per:steve-rostine", "name": "Steve Rostine", "roles": [{"role": "set_decorator", "from": "sea:s01"}], "evidence": [{"source": "src:003"}], "confidence": "A"}
+{"id": "per:phil-shea", "name": "Philip D. Shea", "roles": [{"role": "property_master"}], "evidence": [{"source": "src:003"}, {"source": "src:040"}], "confidence": "A"}
+{"id": "per:sean-farrell", "name": "Sean Farrell", "roles": [{"role": "on_set_dresser"}], "evidence": [{"source": "src:040"}, {"source": "src:017"}], "confidence": "A"}
+{"id": "per:jeff-beck", "name": "Jeff Beck", "roles": [{"role": "set_designer"}], "evidence": [{"source": "src:028"}], "confidence": "C"}
+{"id": "per:randall-einhorn", "name": "Randall Einhorn", "roles": [{"role": "cinematographer"}, {"role": "director"}], "evidence": [{"source": "src:022"}], "confidence": "A"}
+{"id": "per:ken-kwapis", "name": "Ken Kwapis", "roles": [{"role": "director"}], "evidence": [{"source": "src:001"}, {"source": "src:015"}], "confidence": "A"}
+{"id": "per:greg-daniels", "name": "Greg Daniels", "roles": [{"role": "showrunner", "seasons": ["sea:s01", "sea:s02", "sea:s03", "sea:s04", "sea:s09"]}], "evidence": [{"source": "src:001"}], "confidence": "C", "note": "S1 až S4 a S9 podle obecně uváděných údajů, S5 až S8 jiní showrunneři; ověřit per řada"}

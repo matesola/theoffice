@@ -1,0 +1,399 @@
+{
+ "episode": {
+  "id": "ep:s02e12",
+  "season": "sea:s02",
+  "number": 12,
+  "overall_number": 18,
+  "title": "The Injury",
+  "air_date": "2006-01-12",
+  "directors": [
+   "Bryan Gordon"
+  ],
+  "writers": [
+   "Mindy Kaling"
+  ],
+  "production_code": "2011",
+  "confidence": "A",
+  "evidence": [
+   {
+    "source": "src:001"
+   }
+  ],
+  "series": "ser:the-office-us"
+ },
+ "versions": [
+  {
+   "id": "ver:s02e12.dvd",
+   "episode": "ep:s02e12",
+   "type": "dvd",
+   "runtime_min": null,
+   "note": "Universal, Region 1, vydáno 2006-09-12 [src:001]. Strukturu bonusů ověřit."
+  },
+  {
+   "id": "ver:s02e12.nbc",
+   "episode": "ep:s02e12",
+   "type": "nbc",
+   "runtime_min": null
+  },
+  {
+   "id": "ver:s02e12.superfan",
+   "episode": "ep:s02e12",
+   "type": "superfan",
+   "platform": "peacock",
+   "runtime_min": null,
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:031"
+    },
+    {
+     "source": "src:081"
+    }
+   ],
+   "release_date": null,
+   "note": "Datum vydání Superfan S2 je rozporné (2021-04-25 vs 2021-07-18), viz rozpor cnf:superfan-s2-release.",
+   "assembled_by": "per:dave-rogers"
+  }
+ ],
+ "content": {
+  "id": "epc:s02e12",
+  "episode": "ep:s02e12",
+  "layer": "interpretation",
+  "confidence": "B",
+  "evidence": [
+   {
+    "source": "src:001"
+   },
+   {
+    "source": "src:091"
+   }
+  ],
+  "summary": "Michael si ráno popálí nohu o gril George Foreman a vyžaduje, aby se o něj kancelář starala. Dwight, který pro Michaela spěchal, při tom havaruje autem do sloupu a utrpí otřes mozku, který se projevuje nečekanou laskavostí k Pam. Michael uspořádá v zasedačce poradu o postižení, které se zúčastní i Billy Merchant, správce budovy na vozíku. Nakonec Jim a Michael vezou Dwighta do nemocnice v Meredithině dodávce.",
+  "subplots": [
+   "Dwight s otřesem mozku je laskavý k Pam; Jim žárlí.",
+   "Ryan shání pro Michaela jamy.",
+   "Michael versus Billy Merchant."
+  ],
+  "key_events": [
+   "Michaelova noha na grilu.",
+   "Dwightova havárie.",
+   "Porada o postižení.",
+   "Cesta do nemocnice."
+  ],
+  "characters": [
+   "chr:michael-scott",
+   "chr:dwight-schrute",
+   "chr:jim-halpert",
+   "chr:pam-beesly",
+   "chr:ryan-howard",
+   "chr:angela-martin",
+   "chr:oscar-martinez",
+   "chr:kevin-malone",
+   "chr:billy-merchant",
+   "chr:stanley-hudson",
+   "chr:phyllis-lapin",
+   "chr:kelly-kapoor",
+   "chr:creed-bratton",
+   "chr:meredith-palmer",
+   "chr:toby-flenderson"
+  ],
+  "locations": [
+   "loc:dm-scranton",
+   "loc:dm-scranton.conference",
+   "loc:dm-scranton.reception",
+   "loc:hospital"
+  ],
+  "props": [
+   "obj:foreman-grill",
+   "obj:bubble-wrap-cast",
+   "obj:durosport-6000",
+   "obj:reception-sofa"
+  ],
+  "gags": [
+   "gag:dwight-michael-devotion",
+   "gag:michael-needs-attention"
+  ],
+  "note": "Autorský souhrn redakce Atlasu podle synopsí a podcastů; nutná kontrola proti epizodě (T0).",
+  "viewers_us_m": 10.3
+ },
+ "gold": null,
+ "annotations": [
+  {
+   "id": "ann:s02e12.001",
+   "episode": "ep:s02e12",
+   "kind": "production",
+   "text": "Natáčeno v listopadu 2005; Steve Carell byl při úvodním telefonátu skutečně na druhé straně, mimo záběr.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:063"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.002",
+   "episode": "ep:s02e12",
+   "kind": "set",
+   "text": "Zasedačka je velmi malá a s celým obsazením přeplněná.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:063"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.003",
+   "episode": "ep:s02e12",
+   "kind": "set",
+   "text": "Pamin stůl: srdíčkový polštář, červený valentýnský medvídek, kartička na jógu od Angely, tři lístečky a hračka typu Newtonova kyvadla.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:063",
+     "locator": "ep ~0:37"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 0:37",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.004",
+   "episode": "ep:s02e12",
+   "kind": "set",
+   "text": "Sedačka z recepce je přenesená do zasedačky jako Michaelova postel.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:063",
+     "locator": "ep 5:44"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 5:44",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.005",
+   "episode": "ep:s02e12",
+   "kind": "prop",
+   "text": "Prism DuroSport-6000 (Royův dárek) je smyšlený přehrávač; scenáristé k němu vytvořili falešné weby.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:063",
+     "locator": "ep ~5:50"
+    }
+   ],
+   "timecode": {
+    "version": "ver:unknown",
+    "raw": "ep 5:47",
+    "note": "čas z epizody, jak ho citují hostitelky; verze neurčena"
+   },
+   "verification": {
+    "status": "C",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.006",
+   "episode": "ep:s02e12",
+   "kind": "prop",
+   "text": "Rainn ve scéně skutečně psal Dwight; rekvizitou byl falešný dokument, na kterém nezáleželo, jakou klávesu stiskne.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:063"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.007",
+   "episode": "ep:s02e12",
+   "kind": "improv",
+   "text": "Ve scénáři nebyl Michaelův výrůstek na lokti, Country Crock ani druhý pád na toaletě; Dwightova replika na pohovce byla mimo scénář, autora přepis neuvádí.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:063"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.008",
+   "episode": "ep:s02e12",
+   "kind": "deleted",
+   "text": "Vystřiženo: Jim a Michael sledují v čekárně telenovelu. Původní scénář měl Dwighta zvednout telefon; zda vznikl alternativní konec, přepis neříká.",
+   "layer": "production",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:063"
+    }
+   ],
+   "verification": {
+    "status": "P",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.009",
+   "episode": "ep:s02e12",
+   "kind": "casting",
+   "text": "Billyho Merchanta hraje Marcus York.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:063"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.010",
+   "episode": "ep:s02e12",
+   "kind": "costume",
+   "text": "Angela má poprvé v seriálu rozpuštěné vlasy.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:063"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.011",
+   "episode": "ep:s02e12",
+   "kind": "writing",
+   "text": "Pracovní název byl My Grilled Foot.",
+   "layer": "production",
+   "confidence": "A",
+   "evidence": [
+    {
+     "source": "src:063"
+    }
+   ],
+   "verification": {
+    "status": "C",
+    "against": "src:063",
+    "method": "Druhé čtení plného přepisu Office Ladies s požadavkem na časový kód (WO004); citace se neukládají.",
+    "date": "2026-12-06"
+   }
+  },
+  {
+   "id": "ann:s02e12.012",
+   "episode": "ep:s02e12",
+   "kind": "trivia",
+   "text": "S 10,3 mil. diváků to byla v době premiéry nejsledovanější epizoda seriálu.",
+   "layer": "trivia",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:091"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ann:s02e12.013",
+   "episode": "ep:s02e12",
+   "kind": "culture",
+   "text": "Reference: filmy Toma Hankse, Chuck E. Cheese.",
+   "layer": "canon",
+   "confidence": "B",
+   "evidence": [
+    {
+     "source": "src:091"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ],
+ "relations": [
+  {
+   "id": "rel:s02e12.01",
+   "from": "ep:s02e12",
+   "to": "ep:s02e14",
+   "type": "related",
+   "reason": "bublinková fólie se vrací",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  },
+  {
+   "id": "rel:s02e12.02",
+   "from": "ep:s02e12",
+   "to": "ep:s02e11",
+   "type": "related",
+   "reason": "Roy dává Pam dárek po zásnubním datu",
+   "layer": "interpretation",
+   "confidence": "C",
+   "evidence": []
+  }
+ ]
+}

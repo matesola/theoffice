@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://matesola.com/toa/schema/translation.schema.json",
+  "title": "translation",
+  "type": "object",
+  "required": [
+    "ref",
+    "field",
+    "lang",
+    "text",
+    "status",
+    "source_lang",
+    "source_hash"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "ref": {
+      "type": "string",
+      "pattern": "^(ser|sea|ep|ver|story|chr|per|org|loc|lst|layout|shell|plc|occ|obj|app|evt|rel|emp|gag|mus|ref|err|ann|epc|gold|thy|col|src|clm|cnf|wsr|web|node):[a-z0-9][a-z0-9.\\-]*$"
+    },
+    "field": {
+      "type": "string",
+      "pattern": "^[a-z_]+(\\[[0-9]+\\](\\.[a-z_]+)?)?$"
+    },
+    "lang": {
+      "enum": [
+        "en",
+        "cs"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "reviewed",
+        "approved"
+      ]
+    },
+    "source_lang": {
+      "enum": [
+        "cs",
+        "en"
+      ]
+    },
+    "source_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{12}$"
+    },
+    "translator": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "updated": {
+      "type": "string"
+    }
+  }
+}
